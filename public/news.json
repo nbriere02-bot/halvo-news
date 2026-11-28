@@ -1,125 +1,80 @@
 {
-  "generatedAt": "27/11/2026 17:20 UTC",
+  "generatedAt": "28/11/2026 16:03 UTC",
   "items": [
+    {
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "summary": "Tether a investi 10 millions de dollars supplémentaires dans des actions de Bitdeer après avoir maintenu ses positions malgré une chute de 87 % de leur valeur.",
+      "summaries": {
+        "fr": "Tether a investi 10 millions de dollars supplémentaires dans des actions de Bitdeer après avoir maintenu ses positions malgré une chute de 87 % de leur valeur.",
+        "en": "Tether added $10 million in Bitdeer stock after holding through an 87% drop in value.",
+        "es": "Tether invirtió 10 millones de dólares adicionales en acciones de Bitdeer tras mantener sus posiciones a pesar de una caída del 87 % en su valor.",
+        "de": "Tether hat nach einem Wertverlust von 87 % weitere 10 Millionen US-Dollar in Bitdeer-Aktien investiert.",
+        "pt-BR": "A Tether investiu mais US$ 10 milhões em ações da Bitdeer após manter suas posições apesar de uma queda de 87% no valor.",
+        "hi": "टेथर ने बिटडियर के स्टॉक में 87% की गिरावट के बावजूद अपनी होल्डिंग बनाए रखने के बाद 10 मिलियन डॉलर और निवेश किया।"
+      },
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+      "publishedAt": "Sat, 28 Nov 2026 16:01:54 +0000"
+    },
+    {
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "summary": "Bybit publie un rapport post-mortem sur un piratage de 1,4 milliard de dollars, mais le document reste confidentiel et inaccessible au public.",
+      "summaries": {
+        "fr": "Bybit publie un rapport post-mortem sur un piratage de 1,4 milliard de dollars, mais le document reste confidentiel et inaccessible au public.",
+        "en": "Bybit releases a postmortem report on a $1.4 billion hack, but the document remains confidential and unavailable to the public.",
+        "es": "Bybit publica un informe post-mortem sobre un hackeo de 1.400 millones de dólares, pero el documento sigue siendo confidencial e inaccesible al público.",
+        "de": "Bybit veröffentlicht einen Post-Mortem-Bericht zu einem Hack im Wert von 1,4 Milliarden Dollar, doch das Dokument bleibt vertraulich und der Öffentlichkeit nicht zugänglich.",
+        "pt-BR": "Bybit divulga um relatório post-mortem sobre um hack de 1,4 bilhão de dólares, mas o documento permanece confidencial e inacessível ao público.",
+        "hi": "बायबिट ने 1.4 बिलियन डॉलर के हैक पर एक पोस्टमॉर्टम रिपोर्ट जारी की है, लेकिन यह दस्तावेज़ गोपनीय रखा गया है और जनता के लिए उपलब्ध नहीं है।"
+      },
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000"
+    },
+    {
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "summary": "Un vétéran des actifs numériques exprime des doutes sur la valeur du Bitcoin en raison du marché baissier prolongé.",
+      "summaries": {
+        "fr": "Un vétéran des actifs numériques exprime des doutes sur la valeur du Bitcoin en raison du marché baissier prolongé.",
+        "en": "A digital asset veteran questions Bitcoin's value due to the prolonged bear market.",
+        "es": "Un veterano de activos digitales cuestiona el valor de Bitcoin debido al prolongado mercado bajista.",
+        "de": "Ein Veteran digitaler Vermögenswerte zweifelt aufgrund des anhaltenden Bärenmarktes am Wert von Bitcoin.",
+        "pt-BR": "Um veterano de ativos digitais questiona o valor do Bitcoin devido ao mercado baixista prolongado.",
+        "hi": "डिजिटल संपत्ति के एक अनुभवी विशेषज्ञ ने लंबे समय तक चले मंदी के बाजार के कारण बिटकॉइन के मूल्य पर सवाल उठाए हैं।"
+      },
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+      "publishedAt": "Sat, 28 Nov 2026 13:02:18 +0000"
+    },
+    {
+      "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "summary": "Le token crypto WLFI, lié à Donald Trump, a chuté de 50 % pour atteindre un niveau record.",
+      "summaries": {
+        "fr": "Le token crypto WLFI, lié à Donald Trump, a chuté de 50 % pour atteindre un niveau record.",
+        "en": "The Trump-linked crypto token WLFI has plunged 50% to record lows.",
+        "es": "El token cripto WLFI, vinculado a Trump, ha caído un 50 % hasta mínimos históricos.",
+        "de": "Der mit Trump verbundene Krypto-Token WLFI ist um 50 % auf ein Rekordtief gefallen.",
+        "pt-BR": "O token de criptomoeda WLFI, ligado a Trump, caiu 50% para mínimas históricas.",
+        "hi": "ट्रंप से जुड़ा क्रिप्टो टोकन डब्ल्यूएलएफआई 50% गिरकर रिकॉर्ड निचले स्तर पर पहुंच गया है।"
+      },
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "publishedAt": "Sat, 28 Nov 2026 09:32:51 +0000"
+    },
     {
       "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
       "summary": "Kalshi se tourne vers les petites entreprises alors que des batailles juridiques menacent ses prévisions sur les paris sportifs.",
       "summaries": {
         "fr": "Kalshi se tourne vers les petites entreprises alors que des batailles juridiques menacent ses prévisions sur les paris sportifs.",
-        "en": "Kalshi shifts focus to small businesses as legal battles threaten its sports betting forecasts.",
+        "en": "Kalshi pivots to small businesses as legal battles threaten its sports betting forecasts.",
         "es": "Kalshi se enfoca en pequeñas empresas mientras batallas legales amenazan sus pronósticos sobre apuestas deportivas.",
-        "de": "Kalshi wendet sich an kleine Unternehmen, da rechtliche Auseinandersetzungen seine Prognosen für Sportwetten gefährden.",
+        "de": "Kalshi wendet sich kleinen Unternehmen zu, da rechtliche Auseinandersetzungen seine Sportwetten-Prognosen gefährden.",
         "pt-BR": "Kalshi volta-se para pequenas empresas enquanto batalhas jurídicas ameaçam suas previsões sobre apostas esportivas.",
-        "hi": "कानूनी लड़ाइयों के कारण खेल सट्टेबाजी पर पूर्वानुमान खतरे में पड़ने पर कल्शी छोटे व्यवसायों की ओर रुख कर रहा है।"
+        "hi": "काशी छोटे व्यवसायों की ओर रुख कर रहा है क्योंकि कानूनी लड़ाइयाँ खेल सट्टेबाजी पर उसके पूर्वानुमानों को खतरे में डाल रही हैं।"
       },
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "url": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
       "publishedAt": "Fri, 27 Nov 2026 13:19:10 +0000"
-    },
-    {
-      "title": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
-      "summary": "Un 'death cross' approche pour le Bitcoin, un signal technique analysé à travers 13 occurrences passées pour en évaluer l'impact.",
-      "summaries": {
-        "fr": "Un 'death cross' approche pour le Bitcoin, un signal technique analysé à travers 13 occurrences passées pour en évaluer l'impact.",
-        "en": "A Bitcoin 'death cross' is approaching, with past 13 occurrences analyzed to assess its potential impact.",
-        "es": "Se acerca un 'death cross' para Bitcoin, analizando las 13 ocasiones anteriores para evaluar su posible impacto.",
-        "de": "Ein 'Death Cross' beim Bitcoin steht bevor, wobei die Auswirkungen der 13 vorherigen Fälle analysiert werden.",
-        "pt-BR": "Um 'death cross' do Bitcoin está se aproximando, com análise das 13 ocorrências anteriores para avaliar seu impacto.",
-        "hi": "बिटकॉइन के लिए 'डेथ क्रॉस' आ रहा है, पिछले 13 मामलों का विश्लेषण इसके संभावित प्रभाव को समझने के लिए किया जा रहा है।"
-      },
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
-      "publishedAt": "Fri, 27 Nov 2026 12:16:07 +0000"
-    },
-    {
-      "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
-      "summary": "Bitcoin semble prêt à mettre fin à une série de sept semaines consécutives de baisse, tout en restant à la traîne par rapport au rebond des marchés actions.",
-      "summaries": {
-        "fr": "Bitcoin semble prêt à mettre fin à une série de sept semaines consécutives de baisse, tout en restant à la traîne par rapport au rebond des marchés actions.",
-        "en": "Bitcoin appears set to end a seven-week losing streak, though it continues to lag behind the stock market rebound.",
-        "es": "Bitcoin parece estar a punto de poner fin a una racha de siete semanas consecutivas de pérdidas, aunque sigue rezagado respecto al rebote del mercado bursátil.",
-        "de": "Bitcoin scheint eine siebenwöchige Verlustserie zu beenden, bleibt jedoch hinter der Erholung der Aktienmärkte zurück.",
-        "pt-BR": "O Bitcoin parece pronto para encerrar uma sequência de sete semanas de perdas, embora ainda esteja atrás da recuperação do mercado de ações.",
-        "hi": "बिटकॉइन सात सप्ताह की गिरावट की श्रृंखला को समाप्त करने के करीब है, हालांकि यह शेयर बाजार की रिकवरी से पीछे है।"
-      },
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
-      "publishedAt": "Fri, 27 Nov 2026 11:45:47 +0000"
-    },
-    {
-      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-      "summary": "Les gains récents de Bitcoin lors de Thanksgiving ont été de courte durée, avec une correction rapide des prix.",
-      "summaries": {
-        "fr": "Les gains récents de Bitcoin lors de Thanksgiving ont été de courte durée, avec une correction rapide des prix.",
-        "en": "Bitcoin's recent Thanksgiving gains proved short-lived, as prices quickly corrected.",
-        "es": "Las ganancias recientes de Bitcoin durante el Día de Acción de Gracias resultaron efímeras, con una rápida corrección de precios.",
-        "de": "Bitcoins jüngste Gewinne zum Thanksgiving-Fest erwiesen sich als kurzlebig, da die Preise schnell korrigierten.",
-        "pt-BR": "Os ganhos recentes do Bitcoin no feriado de Ação de Graças foram passageiros, com uma rápida correção nos preços.",
-        "hi": "थैंक्सगिविंग के दौरान बिटकॉइन के हालिया लाभ अस्थायी साबित हुए, क्योंकि कीमतों में तेजी से सुधार हुआ।"
-      },
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-      "publishedAt": "Fri, 27 Nov 2026 11:34:37 +0000"
-    },
-    {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "summary": "La prochaine dirigeante de la BCE privilégie les dépôts bancaires tokenisés plutôt que les stablecoins et le Bitcoin pour les paiements numériques.",
-      "summaries": {
-        "fr": "La prochaine dirigeante de la BCE privilégie les dépôts bancaires tokenisés plutôt que les stablecoins et le Bitcoin pour les paiements numériques.",
-        "en": "The next ECB chief favors tokenized bank deposits over stablecoins and Bitcoin for digital payments.",
-        "es": "La próxima jefa del BCE prefiere los depósitos bancarios tokenizados sobre las stablecoins y el Bitcoin para pagos digitales.",
-        "de": "Die nächste EZB-Chefin bevorzugt tokenisierte Bankeinlagen gegenüber Stablecoins und Bitcoin für digitale Zahlungen.",
-        "pt-BR": "A próxima chefe do BCE prefere depósitos bancários tokenizados em vez de stablecoins e Bitcoin para pagamentos digitais.",
-        "hi": "ईसीबी की अगली प्रमुख डिजिटल भुगतान के लिए स्टेबलकॉइन और बिटकॉइन की तुलना में टोकनाइज्ड बैंक जमा को प्राथमिकता देती हैं।"
-      },
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-      "publishedAt": "Fri, 27 Nov 2026 11:22:42 +0000"
-    },
-    {
-      "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-      "summary": "Le prix du Bitcoin est tombé sous 59 000 $ à l'ouverture de Wall Street, tandis que les actions technologiques et l'or progressaient.",
-      "summaries": {
-        "fr": "Le prix du Bitcoin est tombé sous 59 000 $ à l'ouverture de Wall Street, tandis que les actions technologiques et l'or progressaient.",
-        "en": "Bitcoin's price fell below $59,000 at the Wall Street open as tech stocks and gold rose.",
-        "es": "El precio de Bitcoin cayó por debajo de los 59.000 $ al abrir Wall Street, mientras las acciones tecnológicas y el oro subían.",
-        "de": "Der Bitcoin-Preis fiel unter 59.000 $ zur Eröffnung an der Wall Street, während Tech-Aktien und Gold stiegen.",
-        "pt-BR": "O preço do Bitcoin caiu abaixo de US$ 59 mil na abertura de Wall Street, enquanto ações de tecnologia e ouro subiram.",
-        "hi": "वॉल स्ट्रीट के खुलने पर बिटकॉइन की कीमत 59,000 डॉलर से नीचे गिर गई, जबकि टेक स्टॉक्स और सोना बढ़े।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 27 Nov 2026 16:48:51 +0000"
-    },
-    {
-      "title": "What was Coinbase worth while Nasdaq was closed?",
-      "summary": "Un acheteur a payé 106,24 USDC par action Coinbase pendant la fermeture du Nasdaq pour Thanksgiving, reflétant une valorisation variable selon le moment de référence.",
-      "summaries": {
-        "fr": "Un acheteur a payé 106,24 USDC par action Coinbase pendant la fermeture du Nasdaq pour Thanksgiving, reflétant une valorisation variable selon le moment de référence.",
-        "en": "A Thanksgiving buyer paid 106.24 USDC per Coinbase share while Nasdaq was closed, reflecting a valuation that varied depending on prior reference points.",
-        "es": "Un comprador pagó 106,24 USDC por acción de Coinbase durante el cierre del Nasdaq por Acción de Gracias, reflejando una valoración que dependía del momento de referencia previo.",
-        "de": "Ein Käufer zahlte 106,24 USDC pro Coinbase-Aktie während der Nasdaq über Thanksgiving geschlossen war, was je nach vorherigem Referenzzeitpunkt eine unterschiedliche Bewertung widerspiegelte.",
-        "pt-BR": "Um comprador pagou 106,24 USDC por ação da Coinbase enquanto a Nasdaq estava fechada no feriado de Ação de Graças, refletindo uma avaliação que variava conforme o ponto de referência anterior.",
-        "hi": "नैस्डैक के बंद होने के दौरान थैंक्सगिविंग पर एक खरीदार ने कॉइनबेस के प्रति शेयर 106.24 USDC का भुगतान किया, जिसकी मूल्यांकन पिछले संदर्भ समय पर निर्भर करती थी।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 27 Nov 2026 14:40:54 +0000"
-    },
-    {
-      "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-      "summary": "Binance prévoit de lancer un programme de tokenisation d'introductions en bourse après une approbation réglementaire, et recrute pour des rôles liés aux marchés de capitaux propres.",
-      "summaries": {
-        "fr": "Binance prévoit de lancer un programme de tokenisation d'introductions en bourse après une approbation réglementaire, et recrute pour des rôles liés aux marchés de capitaux propres.",
-        "en": "Binance plans to launch a tokenized IPO program following regulatory approval and is hiring for equity capital markets roles.",
-        "es": "Binance lanzará un programa de OPI tokenizadas tras aprobación regulatoria y está contratando para roles en mercados de capital accionario.",
-        "de": "Binance plant nach regulatorischer Genehmigung ein tokenisiertes Börsengang-Programm und stellt für Eigenkapitalmarkt-Rollen ein.",
-        "pt-BR": "Binance vai lançar um programa de IPO tokenizado após aprovação regulatória e está contratando para funções em mercados de capital próprio.",
-        "hi": "विनियामक अनुमोदन के बाद बिनेंस टोकनाइज्ड आईपीओ कार्यक्रम शुरू करने की योजना बना रहा है और इक्विटी पूंजी बाजार भूमिकाओं के लिए भर्ती कर रहा है।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 27 Nov 2026 13:44:00 +0000"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -129,27 +84,72 @@
         "en": "Summary of daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3, and crypto regulation.",
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
-        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
-        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन पर प्रभाव डालने वाली दैनिक घटनाओं का सारांश।"
+        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulamentação de criptomoedas.",
+        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन पर प्रभाव डालने वाली दैनिक घटनाओं और रुझानों का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 27 Nov 2026 13:28:26 +0000"
+      "publishedAt": "Sat, 28 Nov 2026 13:55:00 +0000"
     },
     {
-      "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-      "summary": "La Bourse brésilienne reporte le lancement d'un stablecoin adossé à des actifs réels, en collaboration avec six grandes institutions financières, à début 2027.",
+      "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
+      "summary": "Justin Sun demande le retrait de la cotation du token WLFI, lié à la famille Trump, et exhorte les plateformes à alerter et restreindre les dépôts.",
       "summaries": {
-        "fr": "La Bourse brésilienne reporte le lancement d'un stablecoin adossé à des actifs réels, en collaboration avec six grandes institutions financières, à début 2027.",
-        "en": "Brazil’s stock exchange delays the launch of a real-backed stablecoin, developed with six major financial institutions, to early 2027.",
-        "es": "La bolsa de Brasil pospone el lanzamiento de un stablecoin respaldado por activos reales, en colaboración con seis grandes instituciones financieras, para principios de 2027.",
-        "de": "Die brasilianische Börse verschiebt den Start eines durch reale Vermögenswerte gedeckten Stablecoins, der mit sechs großen Finanzinstituten entwickelt wird, auf Anfang 2027.",
-        "pt-BR": "A bolsa de valores do Brasil adia o lançamento de um stablecoin lastreado em ativos reais, em parceria com seis grandes instituições financeiras, para o início de 2027.",
-        "hi": "ब्राज़ील का स्टॉक एक्सचेंज छह प्रमुख वित्तीय संस्थानों के साथ मिलकर एक वास्तविक संपत्तियों द्वारा समर्थित स्टेबलकॉइन के लॉन्च को 2027 की पहली तिमाही तक स्थगित कर रहा है।"
+        "fr": "Justin Sun demande le retrait de la cotation du token WLFI, lié à la famille Trump, et exhorte les plateformes à alerter et restreindre les dépôts.",
+        "en": "Justin Sun requests the delisting of the Trump family-linked WLFI token and urges exchanges to issue warnings and restrict deposits.",
+        "es": "Justin Sun solicita la eliminación del token WLFI, vinculado a la familia Trump, y pide a las plataformas que emitan advertencias y restrinjan depósitos.",
+        "de": "Justin Sun fordert die Delistung des mit der Trump-Familie verbundenen WLFI-Tokens und drängt Börsen, Warnungen auszugeben und Einzahlungen einzuschränken.",
+        "pt-BR": "Justin Sun pede a remoção do token WLFI, ligado à família Trump, e solicita que as exchanges emitam alertas e restrinjam depósitos.",
+        "hi": "जस्टिन सन ने ट्रंप परिवार से जुड़े WLFI टोकन को डीलिस्ट करने की मांग की और एक्सचेंजों से चेतावनियाँ जारी करने और जमा पर प्रतिबंध लगाने का आग्रह किया।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 27 Nov 2026 12:39:54 +0000"
+      "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 28 Nov 2026 13:28:00 +0000"
+    },
+    {
+      "title": "ASEAN+3 agrees on initiative to explore crypto payments cooperation",
+      "summary": "Les pays de l'ASEAN+3 ont convenu d'une initiative pour explorer la coopération sur les paiements en cryptomonnaies, en étudiant l'interconnexion des réseaux de paiement numériques et l'harmonisation des régulations.",
+      "summaries": {
+        "fr": "Les pays de l'ASEAN+3 ont convenu d'une initiative pour explorer la coopération sur les paiements en cryptomonnaies, en étudiant l'interconnexion des réseaux de paiement numériques et l'harmonisation des régulations.",
+        "en": "ASEAN+3 countries have agreed on an initiative to explore cooperation on crypto payments, examining the interconnectivity of digital payment networks and regulatory alignment.",
+        "es": "Los países de ASEAN+3 acordaron una iniciativa para explorar la cooperación en pagos con criptomonedas, analizando la interconexión de redes de pago digitales y la armonización regulatoria.",
+        "de": "Die ASEAN+3-Länder haben eine Initiative zur Erforschung der Zusammenarbeit bei Krypto-Zahlungen vereinbart, bei der die Vernetzung digitaler Zahlungsnetzwerke und die Angleichung von Vorschriften geprüft werden.",
+        "pt-BR": "Os países da ASEAN+3 concordaram com uma iniciativa para explorar a cooperação em pagamentos com criptomoedas, examinando a interconexão de redes de pagamento digitais e o alinhamento regulatório.",
+        "hi": "आसियान+3 देशों ने क्रिप्टो भुगतान में सहयोग की संभावनाओं का पता लगाने के लिए एक पहल पर सहमति व्यक्त की है, जिसमें डिजिटल भुगतान नेटवर्क की अंतर्संबद्धता और विनियामक सामंजस्य की जांच की जाएगी।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 28 Nov 2026 10:31:00 +0000"
+    },
+    {
+      "title": "Binance plans Asia hub in Bhutan, receives preliminary approval",
+      "summary": "Binance prévoit d'établir un hub en Asie au Bhoutan après avoir reçu une approbation préliminaire, renforçant son expansion depuis le lancement d'un système de paiement touristique basé sur la crypto en 2025.",
+      "summaries": {
+        "fr": "Binance prévoit d'établir un hub en Asie au Bhoutan après avoir reçu une approbation préliminaire, renforçant son expansion depuis le lancement d'un système de paiement touristique basé sur la crypto en 2025.",
+        "en": "Binance plans to establish an Asia hub in Bhutan after receiving preliminary approval, strengthening its expansion following the launch of a crypto-powered tourism payment system in 2025.",
+        "es": "Binance planea establecer un centro en Asia en Bután tras recibir una aprobación preliminar, reforzando su expansión tras el lanzamiento de un sistema de pagos turísticos basado en cripto en 2025.",
+        "de": "Binance plant einen Asien-Hub in Bhutan nach vorläufiger Genehmigung und baut damit seine Expansion aus, nachdem 2025 ein kryptobasiertes Tourismus-Zahlungssystem eingeführt wurde.",
+        "pt-BR": "A Binance planeja estabelecer um hub na Ásia no Butão após receber aprovação preliminar, reforçando sua expansão desde o lançamento de um sistema de pagamentos turísticos baseado em cripto em 2025.",
+        "hi": "बिनेंस को भूटान में एशिया हब स्थापित करने के लिए प्रारंभिक मंजूरी मिली है, जो 2025 में क्रिप्टो-आधारित पर्यटन भुगतान प्रणाली शुरू करने के बाद अपनी विस्तार योजना को मजबूत करता है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 28 Nov 2026 07:43:00 +0000"
+    },
+    {
+      "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
+      "summary": "Franklin Templeton intègre le token natif de Hyperliquid dans son ETF indiciel crypto, alors que les produits d'investissement spot américains atteignent 266,5 millions de dollars d'actifs sous gestion.",
+      "summaries": {
+        "fr": "Franklin Templeton intègre le token natif de Hyperliquid dans son ETF indiciel crypto, alors que les produits d'investissement spot américains atteignent 266,5 millions de dollars d'actifs sous gestion.",
+        "en": "Franklin Templeton includes Hyperliquid’s native token in its crypto index ETF as US spot investment products reach $266.5 million in assets under management.",
+        "es": "Franklin Templeton incorpora el token nativo de Hyperliquid en su ETF de índice cripto, mientras los productos de inversión spot en EE.UU. alcanzan 266,5 millones de dólares en activos bajo gestión.",
+        "de": "Franklin Templeton nimmt den nativen Token von Hyperliquid in seinen Krypto-Index-ETF auf, während US-Spot-Investmentprodukte 266,5 Millionen Dollar an verwaltetem Vermögen erreichen.",
+        "pt-BR": "Franklin Templeton inclui o token nativo da Hyperliquid em seu ETF de índice cripto, enquanto produtos de investimento spot nos EUA atingem US$ 266,5 milhões em ativos sob gestão.",
+        "hi": "फ्रैंकलिन टेम्पलटन ने अपने क्रिप्टो इंडेक्स ईटीएफ में हाइपरलिक्विड के नेटिव टोकन को शामिल किया है, जबकि अमेरिका के स्पॉट निवेश उत्पादों ने प्रबंधन के तहत 266.5 मिलियन डॉलर की संपत्ति प्राप्त की है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 27 Nov 2026 21:15:29 +0000"
     }
   ]
 }
