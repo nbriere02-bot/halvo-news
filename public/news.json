@@ -1,95 +1,95 @@
 {
-  "generatedAt": "02/12/2026 04:11 UTC",
+  "generatedAt": "03/12/2026 08:49 UTC",
   "items": [
     {
-      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-      "summary": "Une commission du Sénat américain a approuvé les nominations de Donald Trump pour la SEC, étape avant leur confirmation définitive.",
+      "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+      "summary": "Les États-Unis ont émis un avertissement sur la sécurité de l'IA qui pourrait mettre à l'épreuve la cryptographie sous-jacente au Bitcoin.",
       "summaries": {
-        "fr": "Une commission du Sénat américain a approuvé les nominations de Donald Trump pour la SEC, étape avant leur confirmation définitive.",
-        "en": "A U.S. Senate committee has approved Donald Trump's SEC nominees, moving them closer to final confirmation.",
-        "es": "Un comité del Senado de EE.UU. aprobó las nominaciones de Donald Trump para la SEC, avanzando hacia su confirmación final.",
-        "de": "Ein Ausschuss des US-Senats hat die SEC-Kandidaten von Donald Trump gebilligt, was ihre endgültige Bestätigung näher bringt.",
-        "pt-BR": "Um comitê do Senado dos EUA aprovou as indicações de Donald Trump para a SEC, avançando para a confirmação final.",
-        "hi": "अमेरिकी सीनेट की एक समिति ने डोनाल्ड ट्रम्प के एसईसी उम्मीदवारों को मंजूरी दी, जिससे उनकी अंतिम पुष्टि की दिशा में कदम बढ़ा।"
+        "fr": "Les États-Unis ont émis un avertissement sur la sécurité de l'IA qui pourrait mettre à l'épreuve la cryptographie sous-jacente au Bitcoin.",
+        "en": "The U.S. issued an AI security warning that may challenge the cryptographic foundations of Bitcoin.",
+        "es": "Estados Unidos emitió una advertencia de seguridad sobre IA que podría poner a prueba la criptografía del Bitcoin.",
+        "de": "Die USA haben eine KI-Sicherheitswarnung herausgegeben, die die kryptografischen Grundlagen von Bitcoin testen könnte.",
+        "pt-BR": "Os EUA emitiram um alerta de segurança sobre IA que pode testar a criptografia por trás do Bitcoin.",
+        "hi": "अमेरिका ने एक एआई सुरक्षा चेतावनी जारी की है जो बिटकॉइन की गणितीय सुरक्षा को परख सकती है।"
       },
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-      "publishedAt": "Tue, 01 Dec 2026 22:21:42 +0000"
+      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+      "publishedAt": "Thu, 03 Dec 2026 07:28:07 +0000"
     },
     {
-      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-      "summary": "Le token WLFI connaît une hausse après que World Liberty Financial, soutenu par Trump, a rompu ses liens avec le pool de prêt Dolomite.",
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+      "summary": "Japan's Next Technology a vendu 1 300 bitcoins en huit jours pour financer ses travaux en intelligence artificielle.",
       "summaries": {
-        "fr": "Le token WLFI connaît une hausse après que World Liberty Financial, soutenu par Trump, a rompu ses liens avec le pool de prêt Dolomite.",
-        "en": "The WLFI token surges as Trump-backed World Liberty Financial severs ties with the Dolomite lending pool.",
-        "es": "El token WLFI sube tras la ruptura de World Liberty Financial, respaldado por Trump, con el pool de préstamos Dolomite.",
-        "de": "Der WLFI-Token steigt, nachdem die von Trump unterstützte World Liberty Financial die Verbindung zum Dolomite-Kreditpool abgebrochen hat.",
-        "pt-BR": "O token WLFI sobe após a World Liberty Financial, apoiada por Trump, romper laços com o pool de empréstimos Dolomite.",
-        "hi": "ट्रम्प द्वारा समर्थित वर्ल्ड लिबर्टी फाइनेंशियल द्वारा डोलोमाइट लेंडिंग पूल से संबंध तोड़ने के बाद WLFI टोकन में उछाल आया है।"
+        "fr": "Japan's Next Technology a vendu 1 300 bitcoins en huit jours pour financer ses travaux en intelligence artificielle.",
+        "en": "Japan's Next Technology sold 1,300 bitcoins in eight days to fund its artificial intelligence projects.",
+        "es": "Japan's Next Technology vendió 1.300 bitcoins en ocho días para financiar sus proyectos de inteligencia artificial.",
+        "de": "Japan's Next Technology hat innerhalb von acht Tagen 1.300 Bitcoins verkauft, um seine KI-Projekte zu finanzieren.",
+        "pt-BR": "Japan's Next Technology vendeu 1.300 bitcoins em oito dias para financiar seus projetos de inteligência artificial.",
+        "hi": "जापान की नेक्स्ट टेक्नोलॉजी ने आठ दिनों में 1,300 बिटकॉइन बेचकर अपनी कृत्रिम बुद्धिमत्ता परियोजनाओं के लिए धन जुटाया।"
       },
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-      "publishedAt": "Tue, 01 Dec 2026 16:50:53 +0000"
+      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+      "publishedAt": "Thu, 03 Dec 2026 06:46:21 +0000"
     },
     {
-      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-      "summary": "Un cadre de Binance aurait géré des fonds liés à des trafiquants de drogue après un accord de 4,3 milliards de dollars avec les États-Unis.",
+      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+      "summary": "Le Bitcoin chute sous les 57 000 dollars en raison de craintes liées à l'informatique quantique et de spéculations sur une hausse des taux de la Fed de 50 points de base.",
       "summaries": {
-        "fr": "Un cadre de Binance aurait géré des fonds liés à des trafiquants de drogue après un accord de 4,3 milliards de dollars avec les États-Unis.",
-        "en": "A Binance executive reportedly handled funds linked to drug traffickers after a $4.3 billion U.S. settlement.",
-        "es": "Un ejecutivo de Binance manejó fondos vinculados a narcotraficantes tras un acuerdo de 4.300 millones de dólares con EE.UU.",
-        "de": "Ein Binance-Manager soll nach einer 4,3-Milliarden-Dollar-Einigung mit den USA Gelder von Drogenhändlern verwaltet haben.",
-        "pt-BR": "Um executivo da Binance lidou com fundos ligados a traficantes de drogas após acordo de US$ 4,3 bilhões com os EUA.",
-        "hi": "4.3 अरब डॉलर के अमेरिकी समझौते के बाद बिनेंस के एक अधिकारी ने नशीली दवाओं के तस्करों से जुड़े फंड्स को संभाला: रिपोर्ट"
+        "fr": "Le Bitcoin chute sous les 57 000 dollars en raison de craintes liées à l'informatique quantique et de spéculations sur une hausse des taux de la Fed de 50 points de base.",
+        "en": "Bitcoin drops below $57,000 due to quantum computing fears and renewed speculation about a 50-basis-point Fed rate hike.",
+        "es": "El Bitcoin cae por debajo de los 57.000 dólares por temores a la computación cuántica y renovadas especulaciones sobre un aumento de 50 puntos básicos en los tipos de la Fed.",
+        "de": "Bitcoin fällt unter 57.000 Dollar aufgrund von Befürchtungen bezüglich Quantencomputing und erneuten Spekulationen über eine Zinserhöhung der Fed um 50 Basispunkte.",
+        "pt-BR": "O Bitcoin cai abaixo de US$ 57.000 devido a temores relacionados à computação quântica e novas especulações sobre um aumento de 50 pontos-base na taxa de juros pelo Fed.",
+        "hi": "बिटकॉइन क्वांटम कंप्यूटिंग के डर और फेड द्वारा ब्याज दरों में 50 आधार अंक की वृद्धि की नई अटकलों के कारण 57,000 डॉलर से नीचे गिर गया।"
       },
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-      "publishedAt": "Tue, 01 Dec 2026 16:17:59 +0000"
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+      "publishedAt": "Thu, 03 Dec 2026 05:45:09 +0000"
     },
     {
-      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-      "summary": "Le PDG de Nvidia, Jensen Huang, minimise les préoccupations concernant l'espionnage lié à la Chine avant une réunion à huis clos avec le Congrès américain.",
+      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+      "summary": "Trump Media a accordé à son prêteur en bitcoins le droit de vendre les cryptomonnaies garantissant un prêt de 200 millions de dollars.",
       "summaries": {
-        "fr": "Le PDG de Nvidia, Jensen Huang, minimise les préoccupations concernant l'espionnage lié à la Chine avant une réunion à huis clos avec le Congrès américain.",
-        "en": "Nvidia CEO Jensen Huang downplays China spy concerns ahead of a closed-door meeting with the US Congress.",
-        "es": "El CEO de Nvidia, Jensen Huang, resta importancia a las preocupaciones sobre espionaje relacionado con China antes de una reunión a puerta cerrada con el Congreso de EE.UU.",
-        "de": "Nvidia-CEO Jensen Huang spielt Bedenken hinsichtlich Spionage durch China vor einem nicht-öffentlichen Treffen mit dem US-Kongress herunter.",
-        "pt-BR": "O CEO da Nvidia, Jensen Huang, minimiza preocupações sobre espionagem relacionada à China antes de uma reunião a portas fechadas com o Congresso dos EUA.",
-        "hi": "एनवीडिया के सीईओ जेन्सेन हुआंग ने अमेरिकी कांग्रेस के साथ बंद दरवाजे की बैठक से पहले चीन से जुड़ी जासूसी चिंताओं को कम महत्व दिया।"
+        "fr": "Trump Media a accordé à son prêteur en bitcoins le droit de vendre les cryptomonnaies garantissant un prêt de 200 millions de dollars.",
+        "en": "Trump Media granted its bitcoin lender the right to sell the cryptocurrencies backing a $200 million loan.",
+        "es": "Trump Media otorgó a su prestamista de bitcoins el derecho de vender las criptomonedas que respaldan un préstamo de 200 millones de dólares.",
+        "de": "Trump Media hat seinem Bitcoin-Kreditgeber das Recht eingeräumt, die Kryptowährungen zu verkaufen, die einen Kredit über 200 Millionen Dollar besichern.",
+        "pt-BR": "Trump Media concedeu ao seu credor de bitcoin o direito de vender as criptomoedas que garantem um empréstimo de 200 milhões de dólares.",
+        "hi": "ट्रंप मीडिया ने अपने बिटकॉइन ऋणदाता को 20 करोड़ डॉलर के ऋण को समर्थन देने वाली क्रिप्टोकरेंसी बेचने का अधिकार दिया।"
       },
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-      "publishedAt": "Tue, 01 Dec 2026 15:38:03 +0000"
+      "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+      "publishedAt": "Thu, 03 Dec 2026 05:14:43 +0000"
     },
     {
-      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-      "summary": "Le stablecoin en dollar de Ripple dépasse celui lié à Trump, accumulant une avance de 280 millions de dollars en capitalisation.",
+      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+      "summary": "Le conseiller général de Nvidia a contredit les déclarations de son PDG, Jensen Huang, lors d'une audition devant le Congrès américain.",
       "summaries": {
-        "fr": "Le stablecoin en dollar de Ripple dépasse celui lié à Trump, accumulant une avance de 280 millions de dollars en capitalisation.",
-        "en": "Ripple’s dollar stablecoin surpasses the Trump-linked equivalent, building a $280 million lead in market capitalization.",
-        "es": "El stablecoin en dólares de Ripple supera al vinculado a Trump, acumulando una ventaja de 280 millones de dólares en capitalización.",
-        "de": "Ripples Dollar-Stablecoin überholt das Trump-gebundene Äquivalent und baut einen Vorsprung von 280 Millionen Dollar auf.",
-        "pt-BR": "O stablecoin em dólar da Ripple ultrapassa o equivalente ligado a Trump, acumulando uma liderança de 280 milhões de dólares em capitalização.",
-        "hi": "रिपल का डॉलर स्टेबलकॉइन ट्रम्प से जुड़े समकक्ष को पीछे छोड़ते हुए 280 मिलियन डॉलर की बढ़त बना चुका है।"
+        "fr": "Le conseiller général de Nvidia a contredit les déclarations de son PDG, Jensen Huang, lors d'une audition devant le Congrès américain.",
+        "en": "Nvidia's General Counsel contradicted statements made by CEO Jensen Huang during a U.S. Congressional hearing.",
+        "es": "El asesor general de Nvidia contradijo las declaraciones de su CEO, Jensen Huang, durante una audiencia en el Congreso de EE.UU.",
+        "de": "Der General Counsel von Nvidia widersprach Aussagen von CEO Jensen Huang während einer Anhörung vor dem US-Kongress.",
+        "pt-BR": "O consultor geral da Nvidia contradisse declarações do CEO Jensen Huang durante uma audiência no Congresso dos EUA.",
+        "hi": "नVIDIA के जनरल काउंसल ने कांग्रेस के सामने सीईओ जेन्सेन हुआंग की बातों का खंडन किया।"
       },
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-      "publishedAt": "Tue, 01 Dec 2026 15:06:18 +0000"
+      "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+      "publishedAt": "Thu, 03 Dec 2026 04:32:15 +0000"
     },
     {
-      "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-      "summary": "Amazon lance son premier modèle d'IA open-weight, Ergo, pour concurrencer des acteurs chinois comme DeepSeek, Moonshot et Alibaba.",
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+      "summary": "Le Bitcoin est brièvement passé sous les 56 000 $ après une chute provoquant 580 millions de dollars de liquidations, avant de rebondir au-dessus de 57 000 $.",
       "summaries": {
-        "fr": "Amazon lance son premier modèle d'IA open-weight, Ergo, pour concurrencer des acteurs chinois comme DeepSeek, Moonshot et Alibaba.",
-        "en": "Amazon releases its first open-weight AI model, Ergo, to compete with Chinese players like DeepSeek, Moonshot, and Alibaba.",
-        "es": "Amazon lanza su primer modelo de IA de pesos abiertos, Ergo, para competir con actores chinos como DeepSeek, Moonshot y Alibaba.",
-        "de": "Amazon bringt sein erstes Open-Weight-KI-Modell Ergo auf den Markt, um mit chinesischen Akteuren wie DeepSeek, Moonshot und Alibaba zu konkurrieren.",
-        "pt-BR": "A Amazon lança seu primeiro modelo de IA de pesos abertos, Ergo, para competir com players chineses como DeepSeek, Moonshot e Alibaba.",
-        "hi": "अमेज़न ने अपना पहला ओपन-वेट एआई मॉडल, एर्गो, लॉन्च किया है ताकि डीपसीक, मूनशॉट और अलीबाबा जैसे चीनी प्रतिस्पर्धियों के साथ मुकाबला किया जा सके।"
+        "fr": "Le Bitcoin est brièvement passé sous les 56 000 $ après une chute provoquant 580 millions de dollars de liquidations, avant de rebondir au-dessus de 57 000 $.",
+        "en": "Bitcoin briefly dropped below $56K, triggering $580 million in liquidations, before rebounding above $57,000.",
+        "es": "Bitcoin cayó brevemente por debajo de los 56.000 $, provocando liquidaciones por 580 millones de dólares, antes de recuperarse por encima de los 57.000 $.",
+        "de": "Bitcoin fiel kurzzeitig unter 56.000 $, löste Liquidationen in Höhe von 580 Millionen Dollar aus und erholte sich dann über 57.000 $.",
+        "pt-BR": "O Bitcoin caiu brevemente abaixo de US$ 56 mil, gerando US$ 580 milhões em liquidações, antes de se recuperar acima de US$ 57 mil.",
+        "hi": "बिटकॉइन अस्थायी रूप से $56K से नीचे गिर गया, जिससे $580 मिलियन की लिक्विडेशन हुई, फिर $57,000 से ऊपर वापस आया।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 02 Dec 2026 01:42:59 +0000"
+      "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 03 Dec 2026 08:21:03 +0000"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -99,42 +99,57 @@
         "en": "Summary of daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3, and crypto regulation.",
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
-        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulamentação de criptomoedas.",
-        "hi": "क्रिप्टोकरेंसी में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और नियमन पर प्रभाव डालने वाली दैनिक घटनाओं और रुझानों का सारांश।"
+        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
+        "hi": "क्रिप्टोकरेंसी में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और नियमन पर प्रभाव डालने वाली दैनिक घटनाओं का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 01 Dec 2026 22:48:37 +0000"
+      "publishedAt": "Thu, 03 Dec 2026 06:00:00 +0000"
     },
     {
-      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
-      "summary": "La Fed craint que ses règles sur les stablecoins ne soient pas prêtes à temps pour la date d'entrée en vigueur de la loi GENIUS, contrairement à d'autres régulateurs américains.",
+      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+      "summary": "Patrick Witt, ancien conseiller crypto de la Maison Blanche, n'exclut pas une relance partielle du projet de loi CLARITY, bien que les chances restent faibles.",
       "summaries": {
-        "fr": "La Fed craint que ses règles sur les stablecoins ne soient pas prêtes à temps pour la date d'entrée en vigueur de la loi GENIUS, contrairement à d'autres régulateurs américains.",
-        "en": "The Fed warns its stablecoin rules may not be finalized in time for the GENIUS Act’s January 18 effective date, unlike other US regulators.",
-        "es": "La Fed advierte que sus normas sobre stablecoins podrían no estar listas a tiempo para la fecha de entrada en vigor de la Ley GENIUS, a diferencia de otros reguladores estadounidenses.",
-        "de": "Die Fed warnt, dass ihre Stablecoin-Regeln möglicherweise nicht rechtzeitig zum Inkrafttreten des GENIUS Act am 18. Januar fertig sein könnten, anders als andere US-Aufsichtsbehörden.",
-        "pt-BR": "A Fed alerta que suas regras sobre stablecoins podem não estar prontas a tempo para a data de vigência do Ato GENIUS, ao contrário de outros reguladores dos EUA.",
-        "hi": "फेड ने चेतावनी दी है कि स्टेबलकॉइन नियम जनवरी 18 को GENIUS अधिनियम की प्रभावी तिथि तक तैयार नहीं हो सकते, जबकि अन्य अमेरिकी नियामक समय पर हैं।"
+        "fr": "Patrick Witt, ancien conseiller crypto de la Maison Blanche, n'exclut pas une relance partielle du projet de loi CLARITY, bien que les chances restent faibles.",
+        "en": "Patrick Witt, a former White House crypto adviser, leaves open the possibility of partially reviving the stalled CLARITY Act, though chances remain slim.",
+        "es": "Patrick Witt, exasesor de cripto de la Casa Blanca, no descarta revivir parcialmente el proyecto de ley CLARITY estancado, aunque las posibilidades son bajas.",
+        "de": "Patrick Witt, ehemaliger Krypto-Berater des Weißen Hauses, schließt eine teilweise Wiederbelebung des ins Stocken geratenen CLARITY-Gesetzes nicht aus, obwohl die Chancen gering sind.",
+        "pt-BR": "Patrick Witt, ex-assessor de cripto da Casa Branca, não descarta reviver parcialmente o projeto de lei CLARITY parado, embora as chances sejam baixas.",
+        "hi": "पूर्व व्हाइट हाउस क्रिप्टो सलाहकार पैट्रिक विट ने रुके हुए CLARITY अधिनियम को आंशिक रूप से पुनर्जीवित करने की संभावना को खारिज नहीं किया, हालांकि संभावनाएं कम हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 01 Dec 2026 22:25:41 +0000"
+      "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 03 Dec 2026 05:46:06 +0000"
     },
     {
-      "title": "Binance admits delay in firing executive over suspicious transfers",
-      "summary": "Binance reconnaît un retard dans le licenciement d'un cadre après des transferts suspects, affirmant avoir enquêté, restreint son compte et coopéré avec les autorités.",
+      "title": "California becomes 14th state to sue Kalshi over sports contracts",
+      "summary": "La Californie devient le 14ème État à poursuivre Kalshi pour ses contrats liés aux paris sportifs, rejoignant d'autres États dans des actions civiles contre l'entreprise.",
       "summaries": {
-        "fr": "Binance reconnaît un retard dans le licenciement d'un cadre après des transferts suspects, affirmant avoir enquêté, restreint son compte et coopéré avec les autorités.",
-        "en": "Binance admits to a delay in firing an executive over suspicious transfers, stating it investigated, restricted the account, and cooperated with law enforcement.",
-        "es": "Binance admite un retraso en el despido de un ejecutivo por transferencias sospechosas, afirmando que investigó, restringió la cuenta y cooperó con las autoridades.",
-        "de": "Binance räumt eine Verzögerung bei der Entlassung eines leitenden Angestellten wegen verdächtiger Transfers ein und erklärt, man habe ermittelt, das Konto gesperrt und mit den Behörden zusammengearbeitet.",
-        "pt-BR": "A Binance admite atraso na demissão de um executivo por transferências suspeitas, afirmando ter investigado, restringido a conta e cooperado com as autoridades.",
-        "hi": "बिनेंस ने संदिग्ध ट्रांसफरों को लेकर एक कार्यकारी को निकालने में देरी स्वीकार की, यह कहते हुए कि उसने जांच की, खाते को प्रतिबंधित किया और कानून प्रवर्तन के साथ सहयोग किया।"
+        "fr": "La Californie devient le 14ème État à poursuivre Kalshi pour ses contrats liés aux paris sportifs, rejoignant d'autres États dans des actions civiles contre l'entreprise.",
+        "en": "California has become the 14th state to sue Kalshi over its sports betting contracts, joining other states in civil actions against the company.",
+        "es": "California se convierte en el decimocuarto estado en demandar a Kalshi por sus contratos de apuestas deportivas, sumándose a otras acciones civiles en su contra.",
+        "de": "Kalifornien ist der 14. Bundesstaat, der Kalshi wegen seiner Sportwettenverträge verklagt und schließt sich anderen zivilrechtlichen Klagen gegen das Unternehmen an.",
+        "pt-BR": "A Califórnia se tornou o 14º estado a processar a Kalshi por seus contratos de apostas esportivas, juntando-se a outras ações civis contra a empresa.",
+        "hi": "कैलिफोर्निया खेल सट्टेबाजी अनुबंधों को लेकर कल्शी के खिलाफ मुकदमा दायर करने वाला 14वां राज्य बन गया है, जो कंपनी के खिलाफ अन्य नागरिक मामलों में शामिल हो गया है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 01 Dec 2026 22:13:01 +0000"
+      "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 03 Dec 2026 01:41:54 +0000"
+    },
+    {
+      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+      "summary": "ApeCoin chute de 18% après qu'un exploitant a transformé 1 APE en 9,9 millions de dollars, dépassant l'offre fixe prévue selon le PDG de Yuga Labs.",
+      "summaries": {
+        "fr": "ApeCoin chute de 18% après qu'un exploitant a transformé 1 APE en 9,9 millions de dollars, dépassant l'offre fixe prévue selon le PDG de Yuga Labs.",
+        "en": "ApeCoin fell 18% after an exploiter turned 1 APE into $9.9M, pushing circulating supply beyond its permanent fixed cap, per Yuga Labs CEO.",
+        "es": "ApeCoin cayó un 18% después de que un explotador convirtiera 1 APE en 9,9 millones de dólares, superando el suministro fijo permanente según el CEO de Yuga Labs.",
+        "de": "ApeCoin fiel um 18%, nachdem ein Angreifer 1 APE in 9,9 Millionen Dollar umwandelte und damit die feste Umlaufmenge überschritt, so der Yuga Labs CEO.",
+        "pt-BR": "ApeCoin caiu 18% após um invasor transformar 1 APE em US$ 9,9 milhões, ultrapassando o fornecimento fixo permanente, segundo o CEO da Yuga Labs.",
+        "hi": "एपकॉइन 18% गिर गया जब एक शोषक ने 1 एपीई को 9.9 मिलियन डॉलर में बदल दिया, जिससे युगा लैब्स के सीईओ के अनुसार स्थायी निश्चित आपूर्ति को पार कर गया।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 02 Dec 2026 23:19:29 +0000"
     }
   ]
 }
