@@ -1,95 +1,20 @@
 {
-  "generatedAt": "03/12/2026 08:49 UTC",
+  "generatedAt": "04/12/2026 15:46 UTC",
   "items": [
     {
-      "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
-      "summary": "Les États-Unis ont émis un avertissement sur la sécurité de l'IA qui pourrait mettre à l'épreuve la cryptographie sous-jacente au Bitcoin.",
+      "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+      "summary": "Hyperliquid prévoit de publier une proposition technique post-quantique au premier trimestre 2027 pour renforcer la sécurité face aux menaces des ordinateurs quantiques.",
       "summaries": {
-        "fr": "Les États-Unis ont émis un avertissement sur la sécurité de l'IA qui pourrait mettre à l'épreuve la cryptographie sous-jacente au Bitcoin.",
-        "en": "The U.S. issued an AI security warning that may challenge the cryptographic foundations of Bitcoin.",
-        "es": "Estados Unidos emitió una advertencia de seguridad sobre IA que podría poner a prueba la criptografía del Bitcoin.",
-        "de": "Die USA haben eine KI-Sicherheitswarnung herausgegeben, die die kryptografischen Grundlagen von Bitcoin testen könnte.",
-        "pt-BR": "Os EUA emitiram um alerta de segurança sobre IA que pode testar a criptografia por trás do Bitcoin.",
-        "hi": "अमेरिका ने एक एआई सुरक्षा चेतावनी जारी की है जो बिटकॉइन की गणितीय सुरक्षा को परख सकती है।"
-      },
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-      "publishedAt": "Thu, 03 Dec 2026 07:28:07 +0000"
-    },
-    {
-      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-      "summary": "Japan's Next Technology a vendu 1 300 bitcoins en huit jours pour financer ses travaux en intelligence artificielle.",
-      "summaries": {
-        "fr": "Japan's Next Technology a vendu 1 300 bitcoins en huit jours pour financer ses travaux en intelligence artificielle.",
-        "en": "Japan's Next Technology sold 1,300 bitcoins in eight days to fund its artificial intelligence projects.",
-        "es": "Japan's Next Technology vendió 1.300 bitcoins en ocho días para financiar sus proyectos de inteligencia artificial.",
-        "de": "Japan's Next Technology hat innerhalb von acht Tagen 1.300 Bitcoins verkauft, um seine KI-Projekte zu finanzieren.",
-        "pt-BR": "Japan's Next Technology vendeu 1.300 bitcoins em oito dias para financiar seus projetos de inteligência artificial.",
-        "hi": "जापान की नेक्स्ट टेक्नोलॉजी ने आठ दिनों में 1,300 बिटकॉइन बेचकर अपनी कृत्रिम बुद्धिमत्ता परियोजनाओं के लिए धन जुटाया।"
-      },
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-      "publishedAt": "Thu, 03 Dec 2026 06:46:21 +0000"
-    },
-    {
-      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-      "summary": "Le Bitcoin chute sous les 57 000 dollars en raison de craintes liées à l'informatique quantique et de spéculations sur une hausse des taux de la Fed de 50 points de base.",
-      "summaries": {
-        "fr": "Le Bitcoin chute sous les 57 000 dollars en raison de craintes liées à l'informatique quantique et de spéculations sur une hausse des taux de la Fed de 50 points de base.",
-        "en": "Bitcoin drops below $57,000 due to quantum computing fears and renewed speculation about a 50-basis-point Fed rate hike.",
-        "es": "El Bitcoin cae por debajo de los 57.000 dólares por temores a la computación cuántica y renovadas especulaciones sobre un aumento de 50 puntos básicos en los tipos de la Fed.",
-        "de": "Bitcoin fällt unter 57.000 Dollar aufgrund von Befürchtungen bezüglich Quantencomputing und erneuten Spekulationen über eine Zinserhöhung der Fed um 50 Basispunkte.",
-        "pt-BR": "O Bitcoin cai abaixo de US$ 57.000 devido a temores relacionados à computação quântica e novas especulações sobre um aumento de 50 pontos-base na taxa de juros pelo Fed.",
-        "hi": "बिटकॉइन क्वांटम कंप्यूटिंग के डर और फेड द्वारा ब्याज दरों में 50 आधार अंक की वृद्धि की नई अटकलों के कारण 57,000 डॉलर से नीचे गिर गया।"
-      },
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-      "publishedAt": "Thu, 03 Dec 2026 05:45:09 +0000"
-    },
-    {
-      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-      "summary": "Trump Media a accordé à son prêteur en bitcoins le droit de vendre les cryptomonnaies garantissant un prêt de 200 millions de dollars.",
-      "summaries": {
-        "fr": "Trump Media a accordé à son prêteur en bitcoins le droit de vendre les cryptomonnaies garantissant un prêt de 200 millions de dollars.",
-        "en": "Trump Media granted its bitcoin lender the right to sell the cryptocurrencies backing a $200 million loan.",
-        "es": "Trump Media otorgó a su prestamista de bitcoins el derecho de vender las criptomonedas que respaldan un préstamo de 200 millones de dólares.",
-        "de": "Trump Media hat seinem Bitcoin-Kreditgeber das Recht eingeräumt, die Kryptowährungen zu verkaufen, die einen Kredit über 200 Millionen Dollar besichern.",
-        "pt-BR": "Trump Media concedeu ao seu credor de bitcoin o direito de vender as criptomoedas que garantem um empréstimo de 200 milhões de dólares.",
-        "hi": "ट्रंप मीडिया ने अपने बिटकॉइन ऋणदाता को 20 करोड़ डॉलर के ऋण को समर्थन देने वाली क्रिप्टोकरेंसी बेचने का अधिकार दिया।"
-      },
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-      "publishedAt": "Thu, 03 Dec 2026 05:14:43 +0000"
-    },
-    {
-      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-      "summary": "Le conseiller général de Nvidia a contredit les déclarations de son PDG, Jensen Huang, lors d'une audition devant le Congrès américain.",
-      "summaries": {
-        "fr": "Le conseiller général de Nvidia a contredit les déclarations de son PDG, Jensen Huang, lors d'une audition devant le Congrès américain.",
-        "en": "Nvidia's General Counsel contradicted statements made by CEO Jensen Huang during a U.S. Congressional hearing.",
-        "es": "El asesor general de Nvidia contradijo las declaraciones de su CEO, Jensen Huang, durante una audiencia en el Congreso de EE.UU.",
-        "de": "Der General Counsel von Nvidia widersprach Aussagen von CEO Jensen Huang während einer Anhörung vor dem US-Kongress.",
-        "pt-BR": "O consultor geral da Nvidia contradisse declarações do CEO Jensen Huang durante uma audiência no Congresso dos EUA.",
-        "hi": "नVIDIA के जनरल काउंसल ने कांग्रेस के सामने सीईओ जेन्सेन हुआंग की बातों का खंडन किया।"
-      },
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-      "publishedAt": "Thu, 03 Dec 2026 04:32:15 +0000"
-    },
-    {
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "summary": "Le Bitcoin est brièvement passé sous les 56 000 $ après une chute provoquant 580 millions de dollars de liquidations, avant de rebondir au-dessus de 57 000 $.",
-      "summaries": {
-        "fr": "Le Bitcoin est brièvement passé sous les 56 000 $ après une chute provoquant 580 millions de dollars de liquidations, avant de rebondir au-dessus de 57 000 $.",
-        "en": "Bitcoin briefly dropped below $56K, triggering $580 million in liquidations, before rebounding above $57,000.",
-        "es": "Bitcoin cayó brevemente por debajo de los 56.000 $, provocando liquidaciones por 580 millones de dólares, antes de recuperarse por encima de los 57.000 $.",
-        "de": "Bitcoin fiel kurzzeitig unter 56.000 $, löste Liquidationen in Höhe von 580 Millionen Dollar aus und erholte sich dann über 57.000 $.",
-        "pt-BR": "O Bitcoin caiu brevemente abaixo de US$ 56 mil, gerando US$ 580 milhões em liquidações, antes de se recuperar acima de US$ 57 mil.",
-        "hi": "बिटकॉइन अस्थायी रूप से $56K से नीचे गिर गया, जिससे $580 मिलियन की लिक्विडेशन हुई, फिर $57,000 से ऊपर वापस आया।"
+        "fr": "Hyperliquid prévoit de publier une proposition technique post-quantique au premier trimestre 2027 pour renforcer la sécurité face aux menaces des ordinateurs quantiques.",
+        "en": "Hyperliquid plans to release a post-quantum technical proposal in Q1 2027 to enhance security against quantum computing threats.",
+        "es": "Hyperliquid planea lanzar una propuesta técnica post-cuántica en el primer trimestre de 2027 para mejorar la seguridad frente a amenazas de computación cuántica.",
+        "de": "Hyperliquid plant, im ersten Quartal 2027 einen technischen Vorschlag für Post-Quanten-Sicherheit zu veröffentlichen, um die Sicherheit gegen Quantencomputing-Bedrohungen zu stärken.",
+        "pt-BR": "A Hyperliquid planeja lançar uma proposta técnica pós-quântica no primeiro trimestre de 2027 para aumentar a segurança contra ameaças de computação quântica.",
+        "hi": "हाइपरलिक्विड क्वांटम कंप्यूटिंग के खतरों से सुरक्षा बढ़ाने के लिए 2027 की पहली तिमाही में एक पोस्ट-क्वांटम तकनीकी प्रस्ताव जारी करने की योजना बना रहा है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 03 Dec 2026 08:21:03 +0000"
+      "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 04 Dec 2026 13:49:00 +0000"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -100,56 +25,131 @@
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
         "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
-        "hi": "क्रिप्टोकरेंसी में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और नियमन पर प्रभाव डालने वाली दैनिक घटनाओं का सारांश।"
+        "hi": "बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन को प्रभावित करने वाली दैनिक प्रवृत्तियों और घटनाओं का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 03 Dec 2026 06:00:00 +0000"
+      "publishedAt": "Fri, 04 Dec 2026 13:27:41 +0000"
     },
     {
-      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-      "summary": "Patrick Witt, ancien conseiller crypto de la Maison Blanche, n'exclut pas une relance partielle du projet de loi CLARITY, bien que les chances restent faibles.",
+      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+      "summary": "BlackRock suggère que le partage des frais des couches 2 (L2) pourrait renforcer la valeur d'Ethereum (ETH) pour ses détenteurs, estimant que l'augmentation de la capacité des blobs ne garantit pas des frais plus élevés pour le réseau principal.",
       "summaries": {
-        "fr": "Patrick Witt, ancien conseiller crypto de la Maison Blanche, n'exclut pas une relance partielle du projet de loi CLARITY, bien que les chances restent faibles.",
-        "en": "Patrick Witt, a former White House crypto adviser, leaves open the possibility of partially reviving the stalled CLARITY Act, though chances remain slim.",
-        "es": "Patrick Witt, exasesor de cripto de la Casa Blanca, no descarta revivir parcialmente el proyecto de ley CLARITY estancado, aunque las posibilidades son bajas.",
-        "de": "Patrick Witt, ehemaliger Krypto-Berater des Weißen Hauses, schließt eine teilweise Wiederbelebung des ins Stocken geratenen CLARITY-Gesetzes nicht aus, obwohl die Chancen gering sind.",
-        "pt-BR": "Patrick Witt, ex-assessor de cripto da Casa Branca, não descarta reviver parcialmente o projeto de lei CLARITY parado, embora as chances sejam baixas.",
-        "hi": "पूर्व व्हाइट हाउस क्रिप्टो सलाहकार पैट्रिक विट ने रुके हुए CLARITY अधिनियम को आंशिक रूप से पुनर्जीवित करने की संभावना को खारिज नहीं किया, हालांकि संभावनाएं कम हैं।"
+        "fr": "BlackRock suggère que le partage des frais des couches 2 (L2) pourrait renforcer la valeur d'Ethereum (ETH) pour ses détenteurs, estimant que l'augmentation de la capacité des blobs ne garantit pas des frais plus élevés pour le réseau principal.",
+        "en": "BlackRock stated that redirecting some Layer 2 (L2) fees could enhance Ethereum's (ETH) value accrual for token holders, arguing that increasing blob capacity wouldn’t necessarily raise fees for the mainnet.",
+        "es": "BlackRock afirmó que redirigir parte de las comisiones de las capas 2 (L2) podría mejorar la acumulación de valor de Ethereum (ETH) para los tenedores, señalando que aumentar la capacidad de los blobs no garantiza mayores comisiones para la red principal.",
+        "de": "BlackRock erklärte, dass die Umleitung einiger Layer-2-Gebühren (L2) die Wertakkumulation von Ethereum (ETH) für Token-Inhaber stärken könnte, und argumentierte, dass eine erhöhte Blob-Kapazität nicht zwangsläufig höhere Gebühren für das Mainnet bedeute.",
+        "pt-BR": "BlackRock afirmou que o redirecionamento de parte das taxas das camadas 2 (L2) poderia melhorar a acumulação de valor do Ethereum (ETH) para os detentores de tokens, argumentando que aumentar a capacidade dos blobs não necessariamente resultaria em taxas mais altas para a mainnet.",
+        "hi": "ब्लैकरॉक ने कहा कि लेयर 2 (L2) फीस का कुछ हिस्सा ईथर (ETH) के मूल्य संचय को मजबूत कर सकता है, यह तर्क देते हुए कि ब्लॉब क्षमता बढ़ाने से एथेरियम मेननेट को अधिक फीस मिलने की गारंटी नहीं होती।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 03 Dec 2026 05:46:06 +0000"
+      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 04 Dec 2026 13:01:00 +0000"
     },
     {
-      "title": "California becomes 14th state to sue Kalshi over sports contracts",
-      "summary": "La Californie devient le 14ème État à poursuivre Kalshi pour ses contrats liés aux paris sportifs, rejoignant d'autres États dans des actions civiles contre l'entreprise.",
+      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "summary": "Gemini envisage de migrer vers Amazon après l'avertissement du PDG de Cloudflare sur la cryptographie utilisée par les portefeuilles Bitcoin.",
       "summaries": {
-        "fr": "La Californie devient le 14ème État à poursuivre Kalshi pour ses contrats liés aux paris sportifs, rejoignant d'autres États dans des actions civiles contre l'entreprise.",
-        "en": "California has become the 14th state to sue Kalshi over its sports betting contracts, joining other states in civil actions against the company.",
-        "es": "California se convierte en el decimocuarto estado en demandar a Kalshi por sus contratos de apuestas deportivas, sumándose a otras acciones civiles en su contra.",
-        "de": "Kalifornien ist der 14. Bundesstaat, der Kalshi wegen seiner Sportwettenverträge verklagt und schließt sich anderen zivilrechtlichen Klagen gegen das Unternehmen an.",
-        "pt-BR": "A Califórnia se tornou o 14º estado a processar a Kalshi por seus contratos de apostas esportivas, juntando-se a outras ações civis contra a empresa.",
-        "hi": "कैलिफोर्निया खेल सट्टेबाजी अनुबंधों को लेकर कल्शी के खिलाफ मुकदमा दायर करने वाला 14वां राज्य बन गया है, जो कंपनी के खिलाफ अन्य नागरिक मामलों में शामिल हो गया है।"
+        "fr": "Gemini envisage de migrer vers Amazon après l'avertissement du PDG de Cloudflare sur la cryptographie utilisée par les portefeuilles Bitcoin.",
+        "en": "Gemini is considering a switch to Amazon after Cloudflare CEO's warning about the cryptography used in Bitcoin wallets.",
+        "es": "Gemini considera cambiar a Amazon tras la advertencia del CEO de Cloudflare sobre la criptografía utilizada en las billeteras de Bitcoin.",
+        "de": "Gemini erwägt einen Wechsel zu Amazon, nachdem der Cloudflare-CEO vor der Kryptographie in Bitcoin-Wallets gewarnt hat.",
+        "pt-BR": "Gemini considera mudar para a Amazon após o alerta do CEO da Cloudflare sobre a criptografia usada em carteiras Bitcoin.",
+        "hi": "क्लाउडफ्लेयर के सीईओ की बिटकॉइन वॉलेट की क्रिप्टोग्राफी पर चेतावनी के बाद जेमिनी अमेज़न पर स्विच करने पर विचार कर रही है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 03 Dec 2026 01:41:54 +0000"
+      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 04 Dec 2026 12:38:40 +0000"
     },
     {
-      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-      "summary": "ApeCoin chute de 18% après qu'un exploitant a transformé 1 APE en 9,9 millions de dollars, dépassant l'offre fixe prévue selon le PDG de Yuga Labs.",
+      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+      "summary": "Le prix du Bitcoin est retombé à 50 000 $ pour la première fois depuis août 2024, avec des pertes réalisées record sur la chaîne.",
       "summaries": {
-        "fr": "ApeCoin chute de 18% après qu'un exploitant a transformé 1 APE en 9,9 millions de dollars, dépassant l'offre fixe prévue selon le PDG de Yuga Labs.",
-        "en": "ApeCoin fell 18% after an exploiter turned 1 APE into $9.9M, pushing circulating supply beyond its permanent fixed cap, per Yuga Labs CEO.",
-        "es": "ApeCoin cayó un 18% después de que un explotador convirtiera 1 APE en 9,9 millones de dólares, superando el suministro fijo permanente según el CEO de Yuga Labs.",
-        "de": "ApeCoin fiel um 18%, nachdem ein Angreifer 1 APE in 9,9 Millionen Dollar umwandelte und damit die feste Umlaufmenge überschritt, so der Yuga Labs CEO.",
-        "pt-BR": "ApeCoin caiu 18% após um invasor transformar 1 APE em US$ 9,9 milhões, ultrapassando o fornecimento fixo permanente, segundo o CEO da Yuga Labs.",
-        "hi": "एपकॉइन 18% गिर गया जब एक शोषक ने 1 एपीई को 9.9 मिलियन डॉलर में बदल दिया, जिससे युगा लैब्स के सीईओ के अनुसार स्थायी निश्चित आपूर्ति को पार कर गया।"
+        "fr": "Le prix du Bitcoin est retombé à 50 000 $ pour la première fois depuis août 2024, avec des pertes réalisées record sur la chaîne.",
+        "en": "Bitcoin's price dropped to $50,000 for the first time since August 2024, with on-chain realized losses hitting all-time highs.",
+        "es": "El precio de Bitcoin cayó a 50.000 $ por primera vez desde agosto de 2024, con pérdidas realizadas en cadena alcanzando máximos históricos.",
+        "de": "Der Bitcoin-Preis fiel erstmals seit August 2024 auf 50.000 $, während die realisierten Verluste auf der Chain Rekordhöhen erreichten.",
+        "pt-BR": "O preço do Bitcoin caiu para US$ 50.000 pela primeira vez desde agosto de 2024, com perdas realizadas na cadeia atingindo recordes históricos.",
+        "hi": "बिटकॉइन की कीमत अगस्त 2024 के बाद पहली बार 50,000 डॉलर पर गिर गई, जबकि ऑन-चेन रियलाइज्ड नुकसान ने रिकॉर्ड ऊंचाई छू ली।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 02 Dec 2026 23:19:29 +0000"
+      "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 04 Dec 2026 10:54:21 +0000"
+    },
+    {
+      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+      "summary": "Les développeurs de Bitcoin Core promettent des propositions contre les menaces quantiques d'ici fin janvier, sous la pression de la NSA, avec des réactions de Vitalik Buterin, Justin Drake et Brian Armstrong.",
+      "summaries": {
+        "fr": "Les développeurs de Bitcoin Core promettent des propositions contre les menaces quantiques d'ici fin janvier, sous la pression de la NSA, avec des réactions de Vitalik Buterin, Justin Drake et Brian Armstrong.",
+        "en": "Bitcoin Core developers commit to delivering quantum-resistant proposals by the end of January, following NSA pressure, with input from Vitalik Buterin, Justin Drake, and Brian Armstrong.",
+        "es": "Los desarrolladores de Bitcoin Core prometen propuestas resistentes a la computación cuántica para finales de enero, tras presión de la NSA, con aportes de Vitalik Buterin, Justin Drake y Brian Armstrong.",
+        "de": "Bitcoin-Core-Entwickler sagen quantenresistente Vorschläge bis Ende Januar zu, nach Druck der NSA, mit Beiträgen von Vitalik Buterin, Justin Drake und Brian Armstrong.",
+        "pt-BR": "Desenvolvedores do Bitcoin Core prometem propostas resistentes a ataques quânticos até o final de janeiro, após pressão da NSA, com contribuições de Vitalik Buterin, Justin Drake e Brian Armstrong.",
+        "hi": "बिटकॉइन कोर डेवलपर्स ने एनएसए के दबाव के बाद जनवरी के अंत तक क्वांटम-प्रतिरोधी प्रस्ताव देने का वादा किया है, जिसमें विटालिक ब्यूटेरिन, जस्टिन ड्रेक और ब्रायन आर्मस्ट्रांग की प्रतिक्रियाएं शामिल हैं।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
+      "publishedAt": "Fri, 04 Dec 2026 13:17:47 +0000"
+    },
+    {
+      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+      "summary": "Metaplanet, une entreprise cotée à Tokyo détenant des bitcoins, envisage de vendre jusqu'à 15 % de ses réserves pour financer des rachats d'actions, alors que le cours du Bitcoin chute à des plus bas de deux ans.",
+      "summaries": {
+        "fr": "Metaplanet, une entreprise cotée à Tokyo détenant des bitcoins, envisage de vendre jusqu'à 15 % de ses réserves pour financer des rachats d'actions, alors que le cours du Bitcoin chute à des plus bas de deux ans.",
+        "en": "Tokyo-listed Bitcoin treasury firm Metaplanet may sell up to 15% of its Bitcoin holdings to fund share buybacks as Bitcoin's price hits two-year lows.",
+        "es": "Metaplanet, una empresa cotizada en Tokio que posee bitcoins, podría vender hasta el 15% de sus reservas para financiar la recompra de acciones, mientras el precio de Bitcoin cae a mínimos de dos años.",
+        "de": "Das in Tokio notierte Bitcoin-Treasury-Unternehmen Metaplanet erwägt, bis zu 15 % seiner Bitcoin-Bestände zu verkaufen, um Aktienrückkäufe zu finanzieren, da der Bitcoin-Kurs auf ein Zweijahrestief fällt.",
+        "pt-BR": "A Metaplanet, empresa listada em Tóquio que detém bitcoins, pode vender até 15% de suas reservas para financiar recompras de ações, enquanto o preço do Bitcoin cai para mínimos de dois anos.",
+        "hi": "टोक्यो में सूचीबद्ध बिटकॉइन ट्रेजरी फर्म मेटाप्लैनेट अपने बिटकॉइन भंडार का 15% तक बेच सकती है ताकि शेयर बायबैक को वित्तपोषित किया जा सके, क्योंकि बिटकॉइन की कीमत दो साल के निचले स्तर पर पहुंच गई है।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+      "publishedAt": "Fri, 04 Dec 2026 12:27:35 +0000"
+    },
+    {
+      "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+      "summary": "Le PDG de Nvidia a reconnu que des puces étaient introduites en contrebande en Chine, tandis que des sénateurs américains l'ont interrogé sur d'éventuels mensonges au Congrès.",
+      "summaries": {
+        "fr": "Le PDG de Nvidia a reconnu que des puces étaient introduites en contrebande en Chine, tandis que des sénateurs américains l'ont interrogé sur d'éventuels mensonges au Congrès.",
+        "en": "Nvidia's CEO admitted chips were being smuggled into China, as U.S. senators questioned him over potential congressional deception.",
+        "es": "El CEO de Nvidia admitió que chips eran contrabandeados a China, mientras senadores estadounidenses lo interrogaron por posible engaño al Congreso.",
+        "de": "Der CEO von Nvidia räumte ein, dass Chips nach China geschmuggelt wurden, während US-Senatoren ihn zu möglicher Täuschung des Kongresses befragten.",
+        "pt-BR": "O CEO da Nvidia admitiu que chips estavam sendo contrabandeados para a China, enquanto senadores dos EUA o interrogaram sobre possível engano ao Congresso.",
+        "hi": "एनवीडिया के सीईओ ने माना कि चिप्स चीन में तस्करी के जरिए भेजे जा रहे थे, जबकि अमेरिकी सीनेटरों ने उन्हें कांग्रेस को धोखा देने के आरोपों पर सवाल किया।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+      "publishedAt": "Fri, 04 Dec 2026 10:36:15 +0000"
+    },
+    {
+      "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+      "summary": "Une récente divulgation d'OpenAI et Anthropic a suscité des craintes sur le chiffrement, mais les experts confirment que le RSA-2048 reste sécurisé.",
+      "summaries": {
+        "fr": "Une récente divulgation d'OpenAI et Anthropic a suscité des craintes sur le chiffrement, mais les experts confirment que le RSA-2048 reste sécurisé.",
+        "en": "Recent disclosures from OpenAI and Anthropic raised encryption concerns, but experts confirm RSA-2048 remains secure.",
+        "es": "Divulgaciones recientes de OpenAI y Anthropic generaron preocupación sobre el cifrado, pero los expertos confirman que RSA-2048 sigue siendo seguro.",
+        "de": "Aktuelle Enthüllungen von OpenAI und Anthropic lösten Verschlüsselungsbedenken aus, doch Experten bestätigen, dass RSA-2048 weiterhin sicher ist.",
+        "pt-BR": "Divulgações recentes da OpenAI e Anthropic geraram preocupações sobre criptografia, mas especialistas confirmam que o RSA-2048 permanece seguro.",
+        "hi": "ओपनएआई और एंथ्रोपिक की हालिया खुलासे ने एन्क्रिप्शन को लेकर चिंता पैदा की, लेकिन विशेषज्ञों ने पुष्टि की कि RSA-2048 अभी भी सुरक्षित है।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+      "publishedAt": "Thu, 03 Dec 2026 22:06:03 +0000"
+    },
+    {
+      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "summary": "Le PDG de Coinbase ordonne d'accélérer la protection post-quantique après un avertissement des services de renseignement américains, tout en assurant que les actifs des clients ne sont pas menacés à court terme.",
+      "summaries": {
+        "fr": "Le PDG de Coinbase ordonne d'accélérer la protection post-quantique après un avertissement des services de renseignement américains, tout en assurant que les actifs des clients ne sont pas menacés à court terme.",
+        "en": "Coinbase CEO directs employees to prioritize post-quantum protections following a U.S. intelligence warning, while assuring customer assets are not immediately at risk.",
+        "es": "El CEO de Coinbase ordena acelerar las protecciones post-cuánticas tras una advertencia de inteligencia estadounidense, asegurando que los activos de los clientes no están en riesgo inmediato.",
+        "de": "Der Coinbase-CEO weist Mitarbeiter an, den Schutz vor Quantencomputern zu beschleunigen, nachdem eine Warnung der US-Geheimdienste die Kryptomärkte verunsicherte, betont aber, dass Kundengelder nicht unmittelbar gefährdet sind.",
+        "pt-BR": "O CEO da Coinbase ordena que os funcionários acelerem as proteções pós-quânticas após um alerta da inteligência dos EUA, garantindo que os ativos dos clientes não estão em risco imediato.",
+        "hi": "अमेरिकी खुफिया चेतावनी के बाद कॉइनबेस के सीईओ ने कर्मचारियों को पोस्ट-क्वांटम सुरक्षा को तेजी से लागू करने का आदेश दिया, जबकि ग्राहकों की संपत्तियों को तत्काल खतरा नहीं बताया।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "publishedAt": "Thu, 03 Dec 2026 21:16:02 +0000"
     }
   ]
 }
