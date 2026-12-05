@@ -1,21 +1,6 @@
 {
-  "generatedAt": "04/12/2026 15:46 UTC",
+  "generatedAt": "05/12/2026 16:13 UTC",
   "items": [
-    {
-      "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
-      "summary": "Hyperliquid prévoit de publier une proposition technique post-quantique au premier trimestre 2027 pour renforcer la sécurité face aux menaces des ordinateurs quantiques.",
-      "summaries": {
-        "fr": "Hyperliquid prévoit de publier une proposition technique post-quantique au premier trimestre 2027 pour renforcer la sécurité face aux menaces des ordinateurs quantiques.",
-        "en": "Hyperliquid plans to release a post-quantum technical proposal in Q1 2027 to enhance security against quantum computing threats.",
-        "es": "Hyperliquid planea lanzar una propuesta técnica post-cuántica en el primer trimestre de 2027 para mejorar la seguridad frente a amenazas de computación cuántica.",
-        "de": "Hyperliquid plant, im ersten Quartal 2027 einen technischen Vorschlag für Post-Quanten-Sicherheit zu veröffentlichen, um die Sicherheit gegen Quantencomputing-Bedrohungen zu stärken.",
-        "pt-BR": "A Hyperliquid planeja lançar uma proposta técnica pós-quântica no primeiro trimestre de 2027 para aumentar a segurança contra ameaças de computação quântica.",
-        "hi": "हाइपरलिक्विड क्वांटम कंप्यूटिंग के खतरों से सुरक्षा बढ़ाने के लिए 2027 की पहली तिमाही में एक पोस्ट-क्वांटम तकनीकी प्रस्ताव जारी करने की योजना बना रहा है।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 13:49:00 +0000"
-    },
     {
       "title": "Here’s what happened in crypto today",
       "summary": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
@@ -29,127 +14,142 @@
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 13:27:41 +0000"
+      "publishedAt": "Sat, 05 Dec 2026 14:31:00 +0000"
     },
     {
-      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-      "summary": "BlackRock suggère que le partage des frais des couches 2 (L2) pourrait renforcer la valeur d'Ethereum (ETH) pour ses détenteurs, estimant que l'augmentation de la capacité des blobs ne garantit pas des frais plus élevés pour le réseau principal.",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "summary": "Binance annonce une mise à niveau post-quantique pour renforcer la sécurité de sa blockchain, incluant une migration des portefeuilles froids et un investissement d'au moins 10 millions de dollars.",
       "summaries": {
-        "fr": "BlackRock suggère que le partage des frais des couches 2 (L2) pourrait renforcer la valeur d'Ethereum (ETH) pour ses détenteurs, estimant que l'augmentation de la capacité des blobs ne garantit pas des frais plus élevés pour le réseau principal.",
-        "en": "BlackRock stated that redirecting some Layer 2 (L2) fees could enhance Ethereum's (ETH) value accrual for token holders, arguing that increasing blob capacity wouldn’t necessarily raise fees for the mainnet.",
-        "es": "BlackRock afirmó que redirigir parte de las comisiones de las capas 2 (L2) podría mejorar la acumulación de valor de Ethereum (ETH) para los tenedores, señalando que aumentar la capacidad de los blobs no garantiza mayores comisiones para la red principal.",
-        "de": "BlackRock erklärte, dass die Umleitung einiger Layer-2-Gebühren (L2) die Wertakkumulation von Ethereum (ETH) für Token-Inhaber stärken könnte, und argumentierte, dass eine erhöhte Blob-Kapazität nicht zwangsläufig höhere Gebühren für das Mainnet bedeute.",
-        "pt-BR": "BlackRock afirmou que o redirecionamento de parte das taxas das camadas 2 (L2) poderia melhorar a acumulação de valor do Ethereum (ETH) para os detentores de tokens, argumentando que aumentar a capacidade dos blobs não necessariamente resultaria em taxas mais altas para a mainnet.",
-        "hi": "ब्लैकरॉक ने कहा कि लेयर 2 (L2) फीस का कुछ हिस्सा ईथर (ETH) के मूल्य संचय को मजबूत कर सकता है, यह तर्क देते हुए कि ब्लॉब क्षमता बढ़ाने से एथेरियम मेननेट को अधिक फीस मिलने की गारंटी नहीं होती।"
+        "fr": "Binance annonce une mise à niveau post-quantique pour renforcer la sécurité de sa blockchain, incluant une migration des portefeuilles froids et un investissement d'au moins 10 millions de dollars.",
+        "en": "Binance announces a post-quantum upgrade to enhance blockchain security, including a cold-wallet migration and at least a $10 million investment.",
+        "es": "Binance anuncia una actualización post-cuántica para reforzar la seguridad de su blockchain, incluyendo la migración de billeteras frías y una inversión de al menos 10 millones de dólares.",
+        "de": "Binance kündigt ein Post-Quantum-Upgrade zur Verbesserung der Blockchain-Sicherheit an, einschließlich einer Migration von Cold Wallets und einer Investition von mindestens 10 Millionen Dollar.",
+        "pt-BR": "Binance anuncia uma atualização pós-quântica para reforçar a segurança da blockchain, incluindo migração de carteiras frias e um investimento de pelo menos 10 milhões de dólares.",
+        "hi": "बिनेंस ने ब्लॉकचेन सुरक्षा को मजबूत करने के लिए पोस्ट-क्वांटम अपग्रेड की घोषणा की, जिसमें कोल्ड-वॉलेट माइग्रेशन और कम से कम 10 मिलियन डॉलर का निवेश शामिल है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 13:01:00 +0000"
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 05 Dec 2026 14:23:00 +0000"
     },
     {
-      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-      "summary": "Gemini envisage de migrer vers Amazon après l'avertissement du PDG de Cloudflare sur la cryptographie utilisée par les portefeuilles Bitcoin.",
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "summary": "Un homme du Bronx est accusé d'avoir volé pour 6 millions de dollars en cryptomonnaies en se faisant passer pour un employé de Coinbase auprès de plus de 50 clients.",
       "summaries": {
-        "fr": "Gemini envisage de migrer vers Amazon après l'avertissement du PDG de Cloudflare sur la cryptographie utilisée par les portefeuilles Bitcoin.",
-        "en": "Gemini is considering a switch to Amazon after Cloudflare CEO's warning about the cryptography used in Bitcoin wallets.",
-        "es": "Gemini considera cambiar a Amazon tras la advertencia del CEO de Cloudflare sobre la criptografía utilizada en las billeteras de Bitcoin.",
-        "de": "Gemini erwägt einen Wechsel zu Amazon, nachdem der Cloudflare-CEO vor der Kryptographie in Bitcoin-Wallets gewarnt hat.",
-        "pt-BR": "Gemini considera mudar para a Amazon após o alerta do CEO da Cloudflare sobre a criptografia usada em carteiras Bitcoin.",
-        "hi": "क्लाउडफ्लेयर के सीईओ की बिटकॉइन वॉलेट की क्रिप्टोग्राफी पर चेतावनी के बाद जेमिनी अमेज़न पर स्विच करने पर विचार कर रही है।"
+        "fr": "Un homme du Bronx est accusé d'avoir volé pour 6 millions de dollars en cryptomonnaies en se faisant passer pour un employé de Coinbase auprès de plus de 50 clients.",
+        "en": "A Bronx man has been charged with stealing $6 million in crypto by impersonating Coinbase support staff, targeting over 50 customers.",
+        "es": "Un hombre del Bronx es acusado de robar 6 millones de dólares en criptomonedas haciéndose pasar por personal de soporte de Coinbase, afectando a más de 50 clientes.",
+        "de": "Ein Mann aus der Bronx wird beschuldigt, durch die Vortäuschung von Coinbase-Supportmitarbeitern Kryptowährungen im Wert von 6 Millionen Dollar von über 50 Kunden gestohlen zu haben.",
+        "pt-BR": "Um homem do Bronx é acusado de roubar US$ 6 milhões em criptomoedas ao se passar por funcionário do suporte da Coinbase, visando mais de 50 clientes.",
+        "hi": "ब्रोंक्स का एक व्यक्ति कथित तौर पर कॉइनबेस के सहायता कर्मचारी बनकर 50 से अधिक ग्राहकों से 6 मिलियन डॉलर की क्रिप्टोकरेंसी चुराने का आरोपी है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 12:38:40 +0000"
+      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 05 Dec 2026 10:23:00 +0000"
     },
     {
-      "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-      "summary": "Le prix du Bitcoin est retombé à 50 000 $ pour la première fois depuis août 2024, avec des pertes réalisées record sur la chaîne.",
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "summary": "Trump Media a transféré 25 millions de dollars pour couvrir un appel de marge sur un prêt garanti par des Bitcoins, selon un rapport.",
       "summaries": {
-        "fr": "Le prix du Bitcoin est retombé à 50 000 $ pour la première fois depuis août 2024, avec des pertes réalisées record sur la chaîne.",
-        "en": "Bitcoin's price dropped to $50,000 for the first time since August 2024, with on-chain realized losses hitting all-time highs.",
-        "es": "El precio de Bitcoin cayó a 50.000 $ por primera vez desde agosto de 2024, con pérdidas realizadas en cadena alcanzando máximos históricos.",
-        "de": "Der Bitcoin-Preis fiel erstmals seit August 2024 auf 50.000 $, während die realisierten Verluste auf der Chain Rekordhöhen erreichten.",
-        "pt-BR": "O preço do Bitcoin caiu para US$ 50.000 pela primeira vez desde agosto de 2024, com perdas realizadas na cadeia atingindo recordes históricos.",
-        "hi": "बिटकॉइन की कीमत अगस्त 2024 के बाद पहली बार 50,000 डॉलर पर गिर गई, जबकि ऑन-चेन रियलाइज्ड नुकसान ने रिकॉर्ड ऊंचाई छू ली।"
+        "fr": "Trump Media a transféré 25 millions de dollars pour couvrir un appel de marge sur un prêt garanti par des Bitcoins, selon un rapport.",
+        "en": "Trump Media transferred $25 million to cover a margin call on a Bitcoin-backed loan, according to a report.",
+        "es": "Trump Media transfirió 25 millones de dólares para cubrir una llamada de margen en un préstamo respaldado por Bitcoin, según un informe.",
+        "de": "Trump Media überwies 25 Millionen Dollar, um einen Margin Call für einen Bitcoin-gesicherten Kredit zu decken, wie ein Bericht zeigt.",
+        "pt-BR": "Trump Media transferiu 25 milhões de dólares para cobrir uma chamada de margem em um empréstimo lastreado em Bitcoin, segundo um relatório.",
+        "hi": "ट्रंप मीडिया ने बिटकॉइन-समर्थित ऋण पर मार्जिन कॉल को कवर करने के लिए 25 मिलियन डॉलर स्थानांतरित किए, जैसा कि एक रिपोर्ट में बताया गया है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 04 Dec 2026 10:54:21 +0000"
+      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sat, 05 Dec 2026 07:46:00 +0000"
     },
     {
-      "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-      "summary": "Les développeurs de Bitcoin Core promettent des propositions contre les menaces quantiques d'ici fin janvier, sous la pression de la NSA, avec des réactions de Vitalik Buterin, Justin Drake et Brian Armstrong.",
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "summary": "Metaplanet envisage de vendre du Bitcoin pour racheter ses actions, réduisant ses réserves mais augmentant la quantité de Bitcoin par action restante.",
       "summaries": {
-        "fr": "Les développeurs de Bitcoin Core promettent des propositions contre les menaces quantiques d'ici fin janvier, sous la pression de la NSA, avec des réactions de Vitalik Buterin, Justin Drake et Brian Armstrong.",
-        "en": "Bitcoin Core developers commit to delivering quantum-resistant proposals by the end of January, following NSA pressure, with input from Vitalik Buterin, Justin Drake, and Brian Armstrong.",
-        "es": "Los desarrolladores de Bitcoin Core prometen propuestas resistentes a la computación cuántica para finales de enero, tras presión de la NSA, con aportes de Vitalik Buterin, Justin Drake y Brian Armstrong.",
-        "de": "Bitcoin-Core-Entwickler sagen quantenresistente Vorschläge bis Ende Januar zu, nach Druck der NSA, mit Beiträgen von Vitalik Buterin, Justin Drake und Brian Armstrong.",
-        "pt-BR": "Desenvolvedores do Bitcoin Core prometem propostas resistentes a ataques quânticos até o final de janeiro, após pressão da NSA, com contribuições de Vitalik Buterin, Justin Drake e Brian Armstrong.",
-        "hi": "बिटकॉइन कोर डेवलपर्स ने एनएसए के दबाव के बाद जनवरी के अंत तक क्वांटम-प्रतिरोधी प्रस्ताव देने का वादा किया है, जिसमें विटालिक ब्यूटेरिन, जस्टिन ड्रेक और ब्रायन आर्मस्ट्रांग की प्रतिक्रियाएं शामिल हैं।"
+        "fr": "Metaplanet envisage de vendre du Bitcoin pour racheter ses actions, réduisant ses réserves mais augmentant la quantité de Bitcoin par action restante.",
+        "en": "Metaplanet may sell Bitcoin to buy back its stock, reducing its treasury holdings but increasing Bitcoin per remaining share.",
+        "es": "Metaplanet podría vender Bitcoin para recomprar sus acciones, reduciendo sus reservas pero aumentando el Bitcoin por acción restante.",
+        "de": "Metaplanet erwägt, Bitcoin zu verkaufen, um eigene Aktien zurückzukaufen, was die Bestände verringert, aber den Bitcoin-Anteil pro verbleibender Aktie erhöht.",
+        "pt-BR": "Metaplanet pode vender Bitcoin para recomprar suas ações, reduzindo suas reservas mas aumentando a quantidade de Bitcoin por ação restante.",
+        "hi": "मेटाप्लैनेट अपने स्टॉक को वापस खरीदने के लिए बिटकॉइन बेच सकता है, जिससे उसके खजाने में कम सिक्के रहेंगे लेकिन शेष प्रत्येक शेयर के पीछे अधिक बिटकॉइन होगा।"
       },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-      "publishedAt": "Fri, 04 Dec 2026 13:17:47 +0000"
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 04 Dec 2026 22:46:06 +0000"
     },
     {
-      "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-      "summary": "Metaplanet, une entreprise cotée à Tokyo détenant des bitcoins, envisage de vendre jusqu'à 15 % de ses réserves pour financer des rachats d'actions, alors que le cours du Bitcoin chute à des plus bas de deux ans.",
+      "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+      "summary": "Les entreprises s'interrogent sur la responsabilité financière des développeurs d'IA si leurs modèles facilitent des cyberattaques, alors que ces attaques deviennent plus accessibles et rapides.",
       "summaries": {
-        "fr": "Metaplanet, une entreprise cotée à Tokyo détenant des bitcoins, envisage de vendre jusqu'à 15 % de ses réserves pour financer des rachats d'actions, alors que le cours du Bitcoin chute à des plus bas de deux ans.",
-        "en": "Tokyo-listed Bitcoin treasury firm Metaplanet may sell up to 15% of its Bitcoin holdings to fund share buybacks as Bitcoin's price hits two-year lows.",
-        "es": "Metaplanet, una empresa cotizada en Tokio que posee bitcoins, podría vender hasta el 15% de sus reservas para financiar la recompra de acciones, mientras el precio de Bitcoin cae a mínimos de dos años.",
-        "de": "Das in Tokio notierte Bitcoin-Treasury-Unternehmen Metaplanet erwägt, bis zu 15 % seiner Bitcoin-Bestände zu verkaufen, um Aktienrückkäufe zu finanzieren, da der Bitcoin-Kurs auf ein Zweijahrestief fällt.",
-        "pt-BR": "A Metaplanet, empresa listada em Tóquio que detém bitcoins, pode vender até 15% de suas reservas para financiar recompras de ações, enquanto o preço do Bitcoin cai para mínimos de dois anos.",
-        "hi": "टोक्यो में सूचीबद्ध बिटकॉइन ट्रेजरी फर्म मेटाप्लैनेट अपने बिटकॉइन भंडार का 15% तक बेच सकती है ताकि शेयर बायबैक को वित्तपोषित किया जा सके, क्योंकि बिटकॉइन की कीमत दो साल के निचले स्तर पर पहुंच गई है।"
+        "fr": "Les entreprises s'interrogent sur la responsabilité financière des développeurs d'IA si leurs modèles facilitent des cyberattaques, alors que ces attaques deviennent plus accessibles et rapides.",
+        "en": "Companies are questioning whether AI developers should bear financial responsibility if their models enable cheaper and faster cyberattacks.",
+        "es": "Las empresas debaten si los desarrolladores de IA deberían asumir responsabilidad financiera si sus modelos facilitan ciberataques más rápidos y baratos.",
+        "de": "Unternehmen fragen sich, ob Entwickler von KI-Modellen finanziell haften sollten, wenn diese günstigere und schnellere Cyberangriffe ermöglichen.",
+        "pt-BR": "Empresas questionam se desenvolvedores de IA devem arcar com responsabilidade financeira caso seus modelos facilitem ataques cibernéticos mais rápidos e baratos.",
+        "hi": "कंपनियाँ सोच रही हैं कि अगर एआई मॉडल सस्ते और तेज़ साइबर हमलों को सक्षम बनाते हैं, तो क्या उनके डेवलपर्स को वित्तीय ज़िम्मेदारी लेनी चाहिए।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-      "publishedAt": "Fri, 04 Dec 2026 12:27:35 +0000"
+      "url": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+      "publishedAt": "Sat, 05 Dec 2026 16:01:02 +0000"
     },
     {
-      "title": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
-      "summary": "Le PDG de Nvidia a reconnu que des puces étaient introduites en contrebande en Chine, tandis que des sénateurs américains l'ont interrogé sur d'éventuels mensonges au Congrès.",
+      "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+      "summary": "Les développeurs accélèrent les mises à niveau post-quantiques pour les cryptomonnaies après des alertes récentes, tandis que certains réseaux plus petits offrent déjà une protection.",
       "summaries": {
-        "fr": "Le PDG de Nvidia a reconnu que des puces étaient introduites en contrebande en Chine, tandis que des sénateurs américains l'ont interrogé sur d'éventuels mensonges au Congrès.",
-        "en": "Nvidia's CEO admitted chips were being smuggled into China, as U.S. senators questioned him over potential congressional deception.",
-        "es": "El CEO de Nvidia admitió que chips eran contrabandeados a China, mientras senadores estadounidenses lo interrogaron por posible engaño al Congreso.",
-        "de": "Der CEO von Nvidia räumte ein, dass Chips nach China geschmuggelt wurden, während US-Senatoren ihn zu möglicher Täuschung des Kongresses befragten.",
-        "pt-BR": "O CEO da Nvidia admitiu que chips estavam sendo contrabandeados para a China, enquanto senadores dos EUA o interrogaram sobre possível engano ao Congresso.",
-        "hi": "एनवीडिया के सीईओ ने माना कि चिप्स चीन में तस्करी के जरिए भेजे जा रहे थे, जबकि अमेरिकी सीनेटरों ने उन्हें कांग्रेस को धोखा देने के आरोपों पर सवाल किया।"
+        "fr": "Les développeurs accélèrent les mises à niveau post-quantiques pour les cryptomonnaies après des alertes récentes, tandis que certains réseaux plus petits offrent déjà une protection.",
+        "en": "Developers are accelerating post-quantum upgrades for cryptocurrencies following recent warnings, with some smaller networks already offering protection.",
+        "es": "Los desarrolladores están acelerando las actualizaciones post-cuánticas para criptomonedas tras advertencias recientes, mientras algunas redes pequeñas ya ofrecen protección.",
+        "de": "Entwickler beschleunigen post-quantum-Upgrades für Kryptowährungen nach jüngsten Warnungen, wobei einige kleinere Netzwerke bereits Schutz bieten.",
+        "pt-BR": "Desenvolvedores estão acelerando atualizações pós-quânticas para criptomoedas após alertas recentes, com algumas redes menores já oferecendo proteção.",
+        "hi": "हाल की चेतावनियों के बाद क्रिप्टोकरेंसी के लिए पोस्ट-क्वांटम अपग्रेड को डेवलपर्स तेजी से आगे बढ़ा रहे हैं, जबकि कुछ छोटे नेटवर्क पहले से ही सुरक्षा प्रदान कर रहे हैं।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-      "publishedAt": "Fri, 04 Dec 2026 10:36:15 +0000"
+      "url": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+      "publishedAt": "Sat, 05 Dec 2026 14:01:04 +0000"
     },
     {
-      "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-      "summary": "Une récente divulgation d'OpenAI et Anthropic a suscité des craintes sur le chiffrement, mais les experts confirment que le RSA-2048 reste sécurisé.",
+      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+      "summary": "L'indice Bitcoin lié à l'accord de prêt de Trump Media est tombé sous le seuil estimé de liquidation, risquant des pertes financières.",
       "summaries": {
-        "fr": "Une récente divulgation d'OpenAI et Anthropic a suscité des craintes sur le chiffrement, mais les experts confirment que le RSA-2048 reste sécurisé.",
-        "en": "Recent disclosures from OpenAI and Anthropic raised encryption concerns, but experts confirm RSA-2048 remains secure.",
-        "es": "Divulgaciones recientes de OpenAI y Anthropic generaron preocupación sobre el cifrado, pero los expertos confirman que RSA-2048 sigue siendo seguro.",
-        "de": "Aktuelle Enthüllungen von OpenAI und Anthropic lösten Verschlüsselungsbedenken aus, doch Experten bestätigen, dass RSA-2048 weiterhin sicher ist.",
-        "pt-BR": "Divulgações recentes da OpenAI e Anthropic geraram preocupações sobre criptografia, mas especialistas confirmam que o RSA-2048 permanece seguro.",
-        "hi": "ओपनएआई और एंथ्रोपिक की हालिया खुलासे ने एन्क्रिप्शन को लेकर चिंता पैदा की, लेकिन विशेषज्ञों ने पुष्टि की कि RSA-2048 अभी भी सुरक्षित है।"
+        "fr": "L'indice Bitcoin lié à l'accord de prêt de Trump Media est tombé sous le seuil estimé de liquidation, risquant des pertes financières.",
+        "en": "Trump Media’s Bitcoin-linked loan index dropped below estimated liquidation levels, potentially triggering financial losses.",
+        "es": "El índice de Bitcoin vinculado al préstamo de Trump Media cayó por debajo del umbral estimado de liquidación, arriesgando pérdidas financieras.",
+        "de": "Der mit dem Kredit von Trump Media verbundene Bitcoin-Index fiel unter die geschätzte Liquidationsschwelle, was finanzielle Verluste auslösen könnte.",
+        "pt-BR": "O índice de Bitcoin ligado ao empréstimo da Trump Media caiu abaixo do nível estimado de liquidação, podendo acarretar perdas financeiras.",
+        "hi": "ट्रंप मीडिया के ऋण समझौते से जुड़ा बिटकॉइन इंडेक्स अनुमानित लिक्विडेशन स्तर से नीचे गिर गया, जिससे वित्तीय नुकसान हो सकता है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-      "publishedAt": "Thu, 03 Dec 2026 22:06:03 +0000"
+      "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+      "publishedAt": "Fri, 04 Dec 2026 22:06:02 +0000"
     },
     {
-      "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-      "summary": "Le PDG de Coinbase ordonne d'accélérer la protection post-quantique après un avertissement des services de renseignement américains, tout en assurant que les actifs des clients ne sont pas menacés à court terme.",
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "summary": "La CFTC autorise les paris sur les résultats sportifs et statistiques de saison, mais interdit les contrats liés aux blessures de joueurs, à l'arbitrage, aux paris en cours de match et aux sports jeunesse.",
       "summaries": {
-        "fr": "Le PDG de Coinbase ordonne d'accélérer la protection post-quantique après un avertissement des services de renseignement américains, tout en assurant que les actifs des clients ne sont pas menacés à court terme.",
-        "en": "Coinbase CEO directs employees to prioritize post-quantum protections following a U.S. intelligence warning, while assuring customer assets are not immediately at risk.",
-        "es": "El CEO de Coinbase ordena acelerar las protecciones post-cuánticas tras una advertencia de inteligencia estadounidense, asegurando que los activos de los clientes no están en riesgo inmediato.",
-        "de": "Der Coinbase-CEO weist Mitarbeiter an, den Schutz vor Quantencomputern zu beschleunigen, nachdem eine Warnung der US-Geheimdienste die Kryptomärkte verunsicherte, betont aber, dass Kundengelder nicht unmittelbar gefährdet sind.",
-        "pt-BR": "O CEO da Coinbase ordena que os funcionários acelerem as proteções pós-quânticas após um alerta da inteligência dos EUA, garantindo que os ativos dos clientes não estão em risco imediato.",
-        "hi": "अमेरिकी खुफिया चेतावनी के बाद कॉइनबेस के सीईओ ने कर्मचारियों को पोस्ट-क्वांटम सुरक्षा को तेजी से लागू करने का आदेश दिया, जबकि ग्राहकों की संपत्तियों को तत्काल खतरा नहीं बताया।"
+        "fr": "La CFTC autorise les paris sur les résultats sportifs et statistiques de saison, mais interdit les contrats liés aux blessures de joueurs, à l'arbitrage, aux paris en cours de match et aux sports jeunesse.",
+        "en": "The CFTC allows betting on game outcomes and season stats but bans contracts tied to player injuries, officiating, in-game props, and youth sports.",
+        "es": "La CFTC permite apuestas sobre resultados de partidos y estadísticas de temporada, pero prohíbe contratos relacionados con lesiones de jugadores, arbitraje, apuestas en vivo y deportes juveniles.",
+        "de": "Die CFTC erlaubt Wetten auf Spielergebnisse und Saisondaten, verbietet jedoch Verträge zu Spielerverletzungen, Schiedsrichterentscheidungen, In-Game-Wetten und Jugendsport.",
+        "pt-BR": "A CFTC permite apostas em resultados de jogos e estatísticas da temporada, mas proíbe contratos relacionados a lesões de jogadores, arbitragem, apostas durante o jogo e esportes juvenis.",
+        "hi": "सीएफटीसी खेल के परिणामों और सीज़न आँकड़ों पर दांव लगाने की अनुमति देती है, लेकिन खिलाड़ियों की चोटों, रेफरींग, खेल के दौरान सट्टेबाजी और युवा खेलों से जुड़े अनुबंधों पर रोक लगाती है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-      "publishedAt": "Thu, 03 Dec 2026 21:16:02 +0000"
+      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+      "publishedAt": "Fri, 04 Dec 2026 21:05:03 +0000"
+    },
+    {
+      "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "summary": "ARK Invest a augmenté ses investissements dans Coinbase, Circle et un ETF Bitcoin pour 37 millions de dollars malgré un marché crypto en baisse, en lien avec des craintes liées aux avancées en cryptographie.",
+      "summaries": {
+        "fr": "ARK Invest a augmenté ses investissements dans Coinbase, Circle et un ETF Bitcoin pour 37 millions de dollars malgré un marché crypto en baisse, en lien avec des craintes liées aux avancées en cryptographie.",
+        "en": "ARK Invest increased its holdings in Coinbase, Circle, and a Bitcoin ETF by $37 million amid a crypto market downturn due to cryptography advancements concerns.",
+        "es": "ARK Invest incrementó sus inversiones en Coinbase, Circle y un ETF de Bitcoin por 37 millones de dólares a pesar de la caída del mercado crypto, vinculada a avances en criptografía.",
+        "de": "ARK Invest erhöhte seine Beteiligungen an Coinbase, Circle und einem Bitcoin-ETF um 37 Millionen Dollar trotz eines Krypto-Marktcrashs aufgrund von Fortschritten in der Kryptographie.",
+        "pt-BR": "ARK Invest aumentou seus investimentos em Coinbase, Circle e um ETF de Bitcoin em 37 milhões de dólares apesar da queda do mercado de cripto, relacionada a avanços em criptografia.",
+        "hi": "क्रिप्टो बाजार में गिरावट के बावजूद, आर्क इन्वेस्ट ने कॉइनबेस, सर्कल और बिटकॉइन ईटीएफ में 37 मिलियन डॉलर का निवेश बढ़ाया, जो क्रिप्टोग्राफी में प्रगति से जुड़ा है।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+      "publishedAt": "Fri, 04 Dec 2026 20:06:06 +0000"
     }
   ]
 }
