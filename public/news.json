@@ -1,155 +1,80 @@
 {
-  "generatedAt": "07/12/2026 20:38 UTC",
+  "generatedAt": "08/12/2026 19:26 UTC",
   "items": [
     {
-      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
-      "summary": "L'opérateur de marché de prédiction Kalshi demande à la Cour suprême de suspendre une affaire sur les paris sportifs, arguant que de nouvelles règles de la CFTC pourraient résoudre un désaccord entre les tribunaux américains.",
+      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+      "summary": "Le département du Travail américain établit de nouvelles règles pour encadrer l'inclusion des cryptomonnaies dans les plans d'épargne retraite 401(k), définissant les responsabilités des fiduciaires.",
       "summaries": {
-        "fr": "L'opérateur de marché de prédiction Kalshi demande à la Cour suprême de suspendre une affaire sur les paris sportifs, arguant que de nouvelles règles de la CFTC pourraient résoudre un désaccord entre les tribunaux américains.",
-        "en": "Prediction market operator Kalshi asks the Supreme Court to pause a sports betting case, arguing new CFTC rules could resolve a split among US courts over state regulation of sports event contracts.",
-        "es": "El operador de mercados de predicción Kalshi solicita a la Corte Suprema que posponga un caso sobre apuestas deportivas, argumentando que nuevas reglas de la CFTC podrían resolver una división entre tribunales estadounidenses.",
-        "de": "Der Prognosemarkt-Betreiber Kalshi bittet den Supreme Court, einen Fall zu Sportwetten auszusetzen, da neue CFTC-Regeln einen Streit zwischen US-Gerichten über die Regulierung von Sportereignisverträgen klären könnten.",
-        "pt-BR": "O operador de mercado de previsões Kalshi pede à Suprema Corte que adie um caso sobre apostas esportivas, argumentando que novas regras da CFTC poderiam resolver uma divisão entre tribunais dos EUA.",
-        "hi": "भविष्यवाणी बाजार संचालक कल्शी ने सुप्रीम कोर्ट से खेल सट्टेबाजी मामले को स्थगित करने का अनुरोध किया है, यह तर्क देते हुए कि CFTC के नए नियम अमेरिकी अदालतों के बीच खेल आयोजन अनुबंधों के विनियमन पर मतभेद को सुलझा सकते हैं।"
+        "fr": "Le département du Travail américain établit de nouvelles règles pour encadrer l'inclusion des cryptomonnaies dans les plans d'épargne retraite 401(k), définissant les responsabilités des fiduciaires.",
+        "en": "The US Labor Department sets new guidelines for including cryptocurrencies in 401(k) retirement plans, outlining fiduciary responsibilities.",
+        "es": "El Departamento de Trabajo de EE.UU. establece nuevas normas para incluir criptomonedas en planes de jubilación 401(k), definiendo responsabilidades fiduciarias.",
+        "de": "Das US-Arbeitsministerium legt neue Richtlinien für die Aufnahme von Kryptowährungen in 401(k)-Altersvorsorgepläne fest und definiert treuhänderische Pflichten.",
+        "pt-BR": "O Departamento de Trabalho dos EUA estabelece novas regras para a inclusão de criptomoedas em planos de aposentadoria 401(k), definindo responsabilidades dos fiduciários.",
+        "hi": "अमेरिकी श्रम विभाग ने 401(k) रिटायरमेंट प्लान में क्रिप्टोकरेंसी को शामिल करने के लिए नए दिशानिर्देश जारी किए, जिसमें फिड्यूशियरी जिम्मेदारियों को परिभाषित किया गया है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 07 Dec 2026 20:21:25 +0000"
+      "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 18:14:25 +0000"
     },
     {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "summary": "BlackRock et Fidelity soutiennent un plan pour protéger Bitcoin des attaques quantiques en implémentant des signatures post-quantiques sur son réseau.",
+      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+      "summary": "Le Bitcoin se stabilise autour de 47 000 $ alors que les traders attendent le ton de la Fed sur les taux d'intérêt, avec un risque de volatilité accru en raison d'une liquidité réduite.",
       "summaries": {
-        "fr": "BlackRock et Fidelity soutiennent un plan pour protéger Bitcoin des attaques quantiques en implémentant des signatures post-quantiques sur son réseau.",
-        "en": "BlackRock and Fidelity are backing a plan to protect Bitcoin from quantum attacks by implementing post-quantum signatures on its network.",
-        "es": "BlackRock y Fidelity respaldan un plan para proteger Bitcoin de ataques cuánticos mediante la implementación de firmas post-cuánticas en su red.",
-        "de": "BlackRock und Fidelity unterstützen einen Plan, um Bitcoin vor Quantenangriffen zu schützen, indem post-quantum Signaturen im Netzwerk implementiert werden.",
-        "pt-BR": "BlackRock e Fidelity apoiam um plano para proteger o Bitcoin de ataques quânticos, implementando assinaturas pós-quânticas em sua rede.",
-        "hi": "ब्लैकरॉक और फिडेलिटी बिटकॉइन को क्वांटम हमलों से बचाने के लिए एक योजना का समर्थन कर रहे हैं, जिसमें इसके नेटवर्क पर पोस्ट-क्वांटम हस्ताक्षर लागू किए जाएंगे।"
+        "fr": "Le Bitcoin se stabilise autour de 47 000 $ alors que les traders attendent le ton de la Fed sur les taux d'intérêt, avec un risque de volatilité accru en raison d'une liquidité réduite.",
+        "en": "Bitcoin consolidates near $47K as traders await the Fed’s tone on interest rates, with thin liquidity potentially amplifying volatility.",
+        "es": "Bitcoin se consolida cerca de los 47.000 $ mientras los traders esperan el tono de la Fed sobre las tasas de interés, con liquidez reducida que podría aumentar la volatilidad.",
+        "de": "Bitcoin konsolidiert sich bei etwa 47.000 $, während Händler auf den Ton der Fed zu den Zinssätzen warten; geringe Liquidität könnte die Volatilität verstärken.",
+        "pt-BR": "O Bitcoin se consolida perto de US$ 47 mil enquanto traders aguardam o tom do Fed sobre as taxas de juros, com liquidez reduzida podendo amplificar a volatilidade.",
+        "hi": "बिटकॉइन 47,000 डॉलर के पास मजबूत हो रहा है जबकि ट्रेडर्स फेड के ब्याज दरों पर रुख का इंतजार कर रहे हैं; कम तरलता अस्थिरता को बढ़ा सकती है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 07 Dec 2026 19:56:18 +0000"
+      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 17:01:59 +0000"
     },
     {
-      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-      "summary": "Le cofondateur de Binance, CZ, a plaidé pour des échéances claires en matière de sécurité quantique, avertissant que les restrictions sur la recherche en IA n'offriraient qu'un délai limité pour se préparer.",
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+      "summary": "La SEC américaine propose des règles pour intégrer les services crypto aux activités des courtiers et négociants en valeurs mobilières.",
       "summaries": {
-        "fr": "Le cofondateur de Binance, CZ, a plaidé pour des échéances claires en matière de sécurité quantique, avertissant que les restrictions sur la recherche en IA n'offriraient qu'un délai limité pour se préparer.",
-        "en": "Binance co-founder CZ urged clear quantum security deadlines, warning that AI research restrictions would only provide limited time to prepare.",
-        "es": "El cofundador de Binance, CZ, instó a establecer plazos claros para la seguridad cuántica, advirtiendo que las restricciones en la investigación de IA solo darían un tiempo limitado para prepararse.",
-        "de": "Binance-Mitgründer CZ forderte klare Fristen für Quantensicherheit und warnte, dass Einschränkungen der KI-Forschung nur begrenzte Zeit zur Vorbereitung bieten würden.",
-        "pt-BR": "O cofundador da Binance, CZ, pediu prazos claros para segurança quântica, alertando que restrições à pesquisa em IA dariam apenas um tempo limitado para se preparar.",
-        "hi": "बिनेंस के सह-संस्थापक सीजेड ने क्वांटम सुरक्षा के लिए स्पष्ट समयसीमाओं की मांग की, चेतावनी दी कि एआई अनुसंधान पर प्रतिबंध कंपनियों को तैयारी के लिए केवल सीमित समय देगा।"
+        "fr": "La SEC américaine propose des règles pour intégrer les services crypto aux activités des courtiers et négociants en valeurs mobilières.",
+        "en": "The US SEC proposes rules to integrate crypto services with traditional broker-dealer activities.",
+        "es": "La SEC de EE.UU. propone normas para integrar los servicios de cripto con las actividades de corredores y distribuidores de valores.",
+        "de": "Die US-SEC schlägt Regeln vor, um Krypto-Dienstleistungen in die Aktivitäten von Brokern und Händlern zu integrieren.",
+        "pt-BR": "A SEC dos EUA propõe regras para integrar serviços de cripto às atividades de corretoras e distribuidoras de valores mobiliários.",
+        "hi": "अमेरिकी एसईसी ने क्रिप्टो सेवाओं को ब्रोकर-डीलर गतिविधियों के साथ एकीकृत करने के लिए नियम प्रस्तावित किए हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 07 Dec 2026 18:29:37 +0000"
+      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 16:18:59 +0000"
     },
     {
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "summary": "Le Bitcoin reste en dessous de 50 000 $ alors que l'action Tesla chute après l'échec des discussions de fusion avec SpaceX.",
+      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+      "summary": "Des acteurs majeurs comme BlackRock et Coinbase soutiennent une méthode résistante aux ordinateurs quantiques pour dépenser des bitcoins, soulevant la question de la gestion des anciennes clés vulnérables.",
       "summaries": {
-        "fr": "Le Bitcoin reste en dessous de 50 000 $ alors que l'action Tesla chute après l'échec des discussions de fusion avec SpaceX.",
-        "en": "Bitcoin hovers below $50K as Tesla stock declines following the collapse of SpaceX merger talks.",
-        "es": "Bitcoin se mantiene por debajo de los 50.000 $ mientras las acciones de Tesla caen tras el fracaso de las negociaciones de fusión con SpaceX.",
-        "de": "Bitcoin bleibt unter 50.000 $, während die Tesla-Aktie nach dem Scheitern der Fusionsgespräche mit SpaceX fällt.",
-        "pt-BR": "Bitcoin permanece abaixo de US$ 50 mil enquanto as ações da Tesla caem após o fracasso das negociações de fusão com a SpaceX.",
-        "hi": "स्पेसएक्स विलय वार्ता विफल होने के बाद टेस्ला के शेयर गिरने से बिटकॉइन 50,000 डॉलर से नीचे बना हुआ है।"
+        "fr": "Des acteurs majeurs comme BlackRock et Coinbase soutiennent une méthode résistante aux ordinateurs quantiques pour dépenser des bitcoins, soulevant la question de la gestion des anciennes clés vulnérables.",
+        "en": "Major players like BlackRock and Coinbase are backing a quantum-resistant method for spending Bitcoin, raising questions about handling vulnerable old keys.",
+        "es": "Grandes actores como BlackRock y Coinbase respaldan un método resistente a computadoras cuánticas para gastar Bitcoin, planteando dudas sobre el manejo de claves antiguas vulnerables.",
+        "de": "Große Akteure wie BlackRock und Coinbase unterstützen eine quantenresistente Methode für Bitcoin-Transaktionen und werfen Fragen zur Handhabung veralteter, anfälliger Schlüssel auf.",
+        "pt-BR": "Grandes players como BlackRock e Coinbase apoiam um método resistente a computadores quânticos para gastar Bitcoin, levantando questões sobre o gerenciamento de chaves antigas vulneráveis.",
+        "hi": "ब्लैकरॉक और कॉइनबेस जैसी बड़ी कंपनियाँ बिटकॉइन खर्च करने के लिए क्वांटम-प्रतिरोधी तरीके का समर्थन कर रही हैं, जिससे पुरानी कमजोर चाबियों के प्रबंधन पर सवाल उठ रहे हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 07 Dec 2026 17:17:35 +0000"
+      "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 15:43:28 +0000"
     },
     {
-      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "summary": "La société mère du NYSE, ICE, autorisera l'USDC comme garantie pour les contrats à terme crypto à partir du 21 décembre, permettant des appels de marge quasi instantanés en dehors des heures bancaires classiques.",
+      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+      "summary": "Les piratages de cryptomonnaies ont presque triplé, l'IA jouant un rôle croissant dans la détection des failles de sécurité, selon Immunefi, avec 37 vulnérabilités critiques identifiées en novembre.",
       "summaries": {
-        "fr": "La société mère du NYSE, ICE, autorisera l'USDC comme garantie pour les contrats à terme crypto à partir du 21 décembre, permettant des appels de marge quasi instantanés en dehors des heures bancaires classiques.",
-        "en": "ICE, the parent company of NYSE, will allow USDC as collateral for crypto futures starting December 21, enabling near-real-time margin calls outside traditional banking hours.",
-        "es": "ICE, matriz de NYSE, permitirá el uso de USDC como garantía para futuros de cripto a partir del 21 de diciembre, facilitando llamadas de margen casi en tiempo real fuera del horario bancario tradicional.",
-        "de": "ICE, die Muttergesellschaft der NYSE, wird ab dem 21. Dezember USDC als Sicherheit für Krypto-Futures zulassen und ermöglicht nahezu Echtzeit-Margenaufrufe außerhalb der regulären Bankzeiten.",
-        "pt-BR": "A ICE, controladora da NYSE, permitirá o uso do USDC como garantia para futuros de cripto a partir de 21 de dezembro, possibilitando chamadas de margem quase em tempo real fora do horário bancário tradicional.",
-        "hi": "एनवाईएसई की मूल कंपनी आईसीई, 21 दिसंबर से क्रिप्टो फ्यूचर्स के लिए यूएसडीसी को कोलैटरल के रूप में अनुमति देगी, जिससे पारंपरिक बैंकिंग घंटों के बाहर लगभग रीयल-टाइम मार्जिन कॉल संभव हो सकेगा।"
+        "fr": "Les piratages de cryptomonnaies ont presque triplé, l'IA jouant un rôle croissant dans la détection des failles de sécurité, selon Immunefi, avec 37 vulnérabilités critiques identifiées en novembre.",
+        "en": "Crypto hacks have nearly tripled as AI increasingly aids in detecting security flaws, with Immunefi reporting 37 critical vulnerabilities in November.",
+        "es": "Los hackeos de criptomonedas casi se han triplicado, ya que la IA ayuda cada vez más a detectar fallos de seguridad, con 37 vulnerabilidades críticas reportadas por Immunefi en noviembre.",
+        "de": "Krypto-Hacks haben sich fast verdreifacht, da KI zunehmend bei der Erkennung von Sicherheitslücken hilft, wobei Immunefi im November 37 kritische Schwachstellen meldete.",
+        "pt-BR": "Os hacks de criptomoedas quase triplicaram, com a IA desempenhando um papel crescente na detecção de falhas de segurança, segundo a Immunefi, que relatou 37 vulnerabilidades críticas em novembro.",
+        "hi": "क्रिप्टो हैक्स लगभग तीन गुना बढ़ गए हैं, क्योंकि एआई सुरक्षा खामियों का पता लगाने में बढ़ती भूमिका निभा रहा है, इम्यूनफी ने नवंबर में 37 गंभीर कमजोरियों की रिपोर्ट की।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 07 Dec 2026 16:52:29 +0000"
-    },
-    {
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "summary": "Binance a transféré plus de 340 000 BTC vers de nouveaux portefeuilles et engagé 10 millions de dollars pour renforcer la sécurité face aux menaces liées à l'IA et à l'informatique quantique.",
-      "summaries": {
-        "fr": "Binance a transféré plus de 340 000 BTC vers de nouveaux portefeuilles et engagé 10 millions de dollars pour renforcer la sécurité face aux menaces liées à l'IA et à l'informatique quantique.",
-        "en": "Binance transferred over 340,000 BTC to new wallets and committed $10 million to bolster crypto security against AI and quantum computing threats.",
-        "es": "Binance trasladó más de 340,000 BTC a nuevas billeteras y destinó 10 millones de dólares para mejorar la seguridad frente a amenazas de IA y computación cuántica.",
-        "de": "Binance hat über 340.000 BTC in neue Wallets übertragen und 10 Millionen Dollar zugesagt, um die Kryptobranche gegen Bedrohungen durch KI und Quantencomputing zu wappnen.",
-        "pt-BR": "Binance transferiu mais de 340.000 BTC para novas carteiras e destinou 10 milhões de dólares para proteger o setor cripto contra ameaças de IA e computação quântica.",
-        "hi": "बिनेंस ने 340,000 से अधिक बीटीसी को नए वॉलेट में स्थानांतरित किया और एआई और क्वांटम कंप्यूटिंग के खतरों से निपटने के लिए क्रिप्टो उद्योग को मजबूत करने के लिए 10 मिलियन डॉलर देने का वादा किया।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "publishedAt": "Mon, 07 Dec 2026 20:33:41 +0000"
-    },
-    {
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "summary": "Nestlé enquête sur une violation de données après des pirates réclamant 80 millions de dollars en Bitcoin ou Monero, menaçant de divulguer des informations internes.",
-      "summaries": {
-        "fr": "Nestlé enquête sur une violation de données après des pirates réclamant 80 millions de dollars en Bitcoin ou Monero, menaçant de divulguer des informations internes.",
-        "en": "Nestlé investigates a data breach after hackers demand $80 million in Bitcoin or Monero, threatening to leak internal data.",
-        "es": "Nestlé investiga una brecha de datos tras el pedido de hackers de 80 millones de dólares en Bitcoin o Monero, amenazando con filtrar información interna.",
-        "de": "Nestlé untersucht einen Datenverstoß, nachdem Hacker 80 Millionen Dollar in Bitcoin oder Monero forderten und mit der Veröffentlichung interner Daten drohten.",
-        "pt-BR": "Nestlé investiga uma violação de dados após hackers exigirem 80 milhões de dólares em Bitcoin ou Monero, ameaçando vazar informações internas.",
-        "hi": "नेस्टले हैकर्स द्वारा 80 मिलियन डॉलर की बिटकॉइन या मोनेरो की मांग के बाद डेटा उल्लंघन की जांच कर रहा है, जो आंतरिक डेटा लीक करने की धमकी दे रहे हैं।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "publishedAt": "Mon, 07 Dec 2026 19:33:43 +0000"
-    },
-    {
-      "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
-      "summary": "Les actions de Nvidia chutent après la révélation d'un accord secret en Chine et une plainte d'actionnaires contre le retour de Jensen Huang au poste de PDG, aggravée par des faiblesses comptables.",
-      "summaries": {
-        "fr": "Les actions de Nvidia chutent après la révélation d'un accord secret en Chine et une plainte d'actionnaires contre le retour de Jensen Huang au poste de PDG, aggravée par des faiblesses comptables.",
-        "en": "Nvidia shares drop following a disclosed secret China deal and a shareholder lawsuit over Jensen Huang’s return as CEO, compounded by accounting weaknesses.",
-        "es": "Las acciones de Nvidia caen tras revelarse un acuerdo secreto en China y una demanda de accionistas por el regreso de Jensen Huang como CEO, agravado por debilidades contables.",
-        "de": "Nvidia-Aktien fallen nach Enthüllung eines geheimen China-Geschäfts und einer Klage von Aktionären gegen die Rückkehr von Jensen Huang als CEO, verschärft durch bilanzielle Schwächen.",
-        "pt-BR": "As ações da Nvidia despencam após acordo secreto na China ser revelado e acionistas processarem o retorno de Jensen Huang como CEO, agravado por fragilidades contábeis.",
-        "hi": "एनवीडिया के शेयरों में गिरावट आई क्योंकि चीन में एक गुप्त सौदा सामने आया और जेन्सेन हुआंग की सीईओ के रूप में वापसी पर बोर्ड के खिलाफ शेयरधारकों ने मुकदमा दायर किया, साथ ही लेखांकन कमजोरियों का भी खुलासा हुआ।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
-      "publishedAt": "Mon, 07 Dec 2026 19:02:09 +0000"
-    },
-    {
-      "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-      "summary": "L'échec des discussions de fusion entre Tesla et SpaceX laisse 1,4 milliard de dollars en Bitcoin répartis entre les deux entreprises, alors que le marché crypto reste volatile.",
-      "summaries": {
-        "fr": "L'échec des discussions de fusion entre Tesla et SpaceX laisse 1,4 milliard de dollars en Bitcoin répartis entre les deux entreprises, alors que le marché crypto reste volatile.",
-        "en": "The collapse of Tesla and SpaceX merger talks leaves $1.4 billion in Bitcoin split between the two firms amid a struggling crypto market.",
-        "es": "El fracaso de las negociaciones de fusión entre Tesla y SpaceX deja 1.400 millones de dólares en Bitcoin divididos entre ambas empresas en un mercado cripto inestable.",
-        "de": "Nach dem Scheitern der Fusionsgespräche zwischen Tesla und SpaceX bleiben 1,4 Milliarden Dollar in Bitcoin auf beide Unternehmen verteilt, während der Kryptomarkt schwächelt.",
-        "pt-BR": "O fracasso das negociações de fusão entre Tesla e SpaceX deixa US$ 1,4 bilhão em Bitcoin dividido entre as duas empresas em meio a um mercado cripto instável.",
-        "hi": "टेस्ला और स्पेसएक्स के विलय वार्ता के विफल होने के बाद, 1.4 अरब डॉलर का बिटकॉइन दोनों कंपनियों के बीच बंटा हुआ है, जबकि क्रिप्टो बाजार में अस्थिरता बनी हुई है।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-      "publishedAt": "Mon, 07 Dec 2026 18:16:03 +0000"
-    },
-    {
-      "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-      "summary": "Le consortium Bitcoin Security, incluant BlackRock, Coinbase et Galaxy, soutient financièrement et teste un plan pour intégrer des signatures post-quantiques à Bitcoin, en respectant son processus de développement ouvert.",
-      "summaries": {
-        "fr": "Le consortium Bitcoin Security, incluant BlackRock, Coinbase et Galaxy, soutient financièrement et teste un plan pour intégrer des signatures post-quantiques à Bitcoin, en respectant son processus de développement ouvert.",
-        "en": "The Bitcoin Security Consortium, including BlackRock, Coinbase, and Galaxy, is funding and testing a plan to integrate post-quantum signatures into Bitcoin while respecting its open development process.",
-        "es": "El Consorcio de Seguridad de Bitcoin, que incluye a BlackRock, Coinbase y Galaxy, financia y prueba un plan para integrar firmas post-cuánticas en Bitcoin, respetando su proceso de desarrollo abierto.",
-        "de": "Das Bitcoin Security Consortium, darunter BlackRock, Coinbase und Galaxy, finanziert und testet einen Plan zur Integration post-quantum Signaturen in Bitcoin, unter Wahrung des offenen Entwicklungsprozesses.",
-        "pt-BR": "O Bitcoin Security Consortium, incluindo BlackRock, Coinbase e Galaxy, está financiando e testando um plano para integrar assinaturas pós-quânticas ao Bitcoin, respeitando seu processo de desenvolvimento aberto.",
-        "hi": "बिटकॉइन सिक्योरिटी कंसोर्टियम, जिसमें ब्लैकरॉक, कॉइनबेस और गैलेक्सी शामिल हैं, बिटकॉइन में पोस्ट-क्वांटम हस्ताक्षर जोड़ने की योजना को वित्तपोषित और परीक्षण कर रहा है, जबकि इसके खुले विकास प्रक्रिया का सम्मान करता है।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
-      "publishedAt": "Mon, 07 Dec 2026 17:46:04 +0000"
+      "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 08 Dec 2026 15:29:27 +0000"
     }
   ]
 }
