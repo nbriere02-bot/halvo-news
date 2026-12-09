@@ -1,80 +1,155 @@
 {
-  "generatedAt": "08/12/2026 19:26 UTC",
+  "generatedAt": "09/12/2026 22:13 UTC",
   "items": [
     {
-      "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-      "summary": "Le département du Travail américain établit de nouvelles règles pour encadrer l'inclusion des cryptomonnaies dans les plans d'épargne retraite 401(k), définissant les responsabilités des fiduciaires.",
+      "title": "Cypherpunk moves to shore up share price with reverse stock split",
+      "summary": "Cypherpunk, entreprise liée à Zcash, annonce un regroupement d'actions pour soutenir le cours de son action, en baisse de 41 % sur un mois et proche du seuil minimal de Nasdaq.",
       "summaries": {
-        "fr": "Le département du Travail américain établit de nouvelles règles pour encadrer l'inclusion des cryptomonnaies dans les plans d'épargne retraite 401(k), définissant les responsabilités des fiduciaires.",
-        "en": "The US Labor Department sets new guidelines for including cryptocurrencies in 401(k) retirement plans, outlining fiduciary responsibilities.",
-        "es": "El Departamento de Trabajo de EE.UU. establece nuevas normas para incluir criptomonedas en planes de jubilación 401(k), definiendo responsabilidades fiduciarias.",
-        "de": "Das US-Arbeitsministerium legt neue Richtlinien für die Aufnahme von Kryptowährungen in 401(k)-Altersvorsorgepläne fest und definiert treuhänderische Pflichten.",
-        "pt-BR": "O Departamento de Trabalho dos EUA estabelece novas regras para a inclusão de criptomoedas em planos de aposentadoria 401(k), definindo responsabilidades dos fiduciários.",
-        "hi": "अमेरिकी श्रम विभाग ने 401(k) रिटायरमेंट प्लान में क्रिप्टोकरेंसी को शामिल करने के लिए नए दिशानिर्देश जारी किए, जिसमें फिड्यूशियरी जिम्मेदारियों को परिभाषित किया गया है।"
+        "fr": "Cypherpunk, entreprise liée à Zcash, annonce un regroupement d'actions pour soutenir le cours de son action, en baisse de 41 % sur un mois et proche du seuil minimal de Nasdaq.",
+        "en": "Cypherpunk, a Zcash-related company, announces a reverse stock split to bolster its share price, which has dropped 41% over the past month and is nearing Nasdaq’s minimum bid requirement.",
+        "es": "Cypherpunk, empresa vinculada a Zcash, anuncia una división inversa de acciones para impulsar su precio, que ha caído un 41 % en el último mes y se acerca al requisito mínimo de Nasdaq.",
+        "de": "Cypherpunk, ein mit Zcash verbundenes Unternehmen, kündigt einen umgekehrten Aktiensplit an, um den Aktienkurs zu stützen, der im letzten Monat um 41 % gefallen ist und sich der Mindestgebotsanforderung der Nasdaq nähert.",
+        "pt-BR": "A Cypherpunk, empresa ligada ao Zcash, anuncia um desdobramento reverso de ações para sustentar seu preço, que caiu 41% no último mês e se aproxima do requisito mínimo de lance da Nasdaq.",
+        "hi": "ज़कैश से जुड़ी कंपनी साइफरपंक ने अपने शेयर मूल्य को समर्थन देने के लिए रिवर्स स्टॉक स्प्लिट की घोषणा की है, जो पिछले महीने में 41% गिरकर नैस्डैक की न्यूनतम बोली आवश्यकता के करीब पहुंच गया है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 08 Dec 2026 18:14:25 +0000"
+      "url": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 09 Dec 2026 21:19:34 +0000"
     },
     {
-      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-      "summary": "Le Bitcoin se stabilise autour de 47 000 $ alors que les traders attendent le ton de la Fed sur les taux d'intérêt, avec un risque de volatilité accru en raison d'une liquidité réduite.",
+      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+      "summary": "La sénatrice Lummis suggère que le CLARITY Act, actuellement bloqué, pourrait servir de modèle pour la régulation fédérale des actifs numériques aux États-Unis.",
       "summaries": {
-        "fr": "Le Bitcoin se stabilise autour de 47 000 $ alors que les traders attendent le ton de la Fed sur les taux d'intérêt, avec un risque de volatilité accru en raison d'une liquidité réduite.",
-        "en": "Bitcoin consolidates near $47K as traders await the Fed’s tone on interest rates, with thin liquidity potentially amplifying volatility.",
-        "es": "Bitcoin se consolida cerca de los 47.000 $ mientras los traders esperan el tono de la Fed sobre las tasas de interés, con liquidez reducida que podría aumentar la volatilidad.",
-        "de": "Bitcoin konsolidiert sich bei etwa 47.000 $, während Händler auf den Ton der Fed zu den Zinssätzen warten; geringe Liquidität könnte die Volatilität verstärken.",
-        "pt-BR": "O Bitcoin se consolida perto de US$ 47 mil enquanto traders aguardam o tom do Fed sobre as taxas de juros, com liquidez reduzida podendo amplificar a volatilidade.",
-        "hi": "बिटकॉइन 47,000 डॉलर के पास मजबूत हो रहा है जबकि ट्रेडर्स फेड के ब्याज दरों पर रुख का इंतजार कर रहे हैं; कम तरलता अस्थिरता को बढ़ा सकती है।"
+        "fr": "La sénatrice Lummis suggère que le CLARITY Act, actuellement bloqué, pourrait servir de modèle pour la régulation fédérale des actifs numériques aux États-Unis.",
+        "en": "Senator Lummis suggests the stalled CLARITY Act could serve as a blueprint for federal digital asset regulation in the U.S.",
+        "es": "La senadora Lummis sugiere que la ley CLARITY, actualmente estancada, podría servir como modelo para la regulación federal de activos digitales en EE.UU.",
+        "de": "Senatorin Lummis schlägt vor, dass der ins Stocken geratene CLARITY Act als Blaupause für die bundesstaatliche Regulierung digitaler Vermögenswerte in den USA dienen könnte.",
+        "pt-BR": "A senadora Lummis sugere que o CLARITY Act, atualmente parado, poderia servir como modelo para a regulamentação federal de ativos digitais nos EUA.",
+        "hi": "सीनेटर लुमिस ने सुझाव दिया कि रुका हुआ CLARITY अधिनियम अमेरिका में डिजिटल संपत्तियों के संघीय विनियमन के लिए एक खाका के रूप में इस्तेमाल किया जा सकता है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 08 Dec 2026 17:01:59 +0000"
+      "url": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 09 Dec 2026 20:54:53 +0000"
     },
     {
-      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
-      "summary": "La SEC américaine propose des règles pour intégrer les services crypto aux activités des courtiers et négociants en valeurs mobilières.",
+      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+      "summary": "La Fed a augmenté les taux d'intérêt de 25 points de base et prévoit de nouvelles hausses d'ici 2027, ce qui suscite l'attention des investisseurs en crypto.",
       "summaries": {
-        "fr": "La SEC américaine propose des règles pour intégrer les services crypto aux activités des courtiers et négociants en valeurs mobilières.",
-        "en": "The US SEC proposes rules to integrate crypto services with traditional broker-dealer activities.",
-        "es": "La SEC de EE.UU. propone normas para integrar los servicios de cripto con las actividades de corredores y distribuidores de valores.",
-        "de": "Die US-SEC schlägt Regeln vor, um Krypto-Dienstleistungen in die Aktivitäten von Brokern und Händlern zu integrieren.",
-        "pt-BR": "A SEC dos EUA propõe regras para integrar serviços de cripto às atividades de corretoras e distribuidoras de valores mobiliários.",
-        "hi": "अमेरिकी एसईसी ने क्रिप्टो सेवाओं को ब्रोकर-डीलर गतिविधियों के साथ एकीकृत करने के लिए नियम प्रस्तावित किए हैं।"
+        "fr": "La Fed a augmenté les taux d'intérêt de 25 points de base et prévoit de nouvelles hausses d'ici 2027, ce qui suscite l'attention des investisseurs en crypto.",
+        "en": "The Federal Reserve raised interest rates by 25 basis points and projected further hikes through 2027, drawing attention from crypto investors.",
+        "es": "La Fed aumentó las tasas de interés en 25 puntos básicos y proyecta más alzas hasta 2027, lo que atrae la atención de los inversores en cripto.",
+        "de": "Die US-Notenbank hat die Zinssätze um 25 Basispunkte erhöht und weitere Erhöhungen bis 2027 prognostiziert, was Krypto-Investoren aufmerksam verfolgen.",
+        "pt-BR": "O Federal Reserve aumentou as taxas de juros em 25 pontos-base e projeta mais altas até 2027, chamando a atenção dos investidores em cripto.",
+        "hi": "फेडरल रिजर्व ने ब्याज दरों में 25 आधार अंक की वृद्धि की और 2027 तक और बढ़ोतरी की संभावना जताई, जिससे क्रिप्टो निवेशकों का ध्यान आकर्षित हुआ।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 08 Dec 2026 16:18:59 +0000"
+      "url": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 09 Dec 2026 19:05:45 +0000"
     },
     {
-      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-      "summary": "Des acteurs majeurs comme BlackRock et Coinbase soutiennent une méthode résistante aux ordinateurs quantiques pour dépenser des bitcoins, soulevant la question de la gestion des anciennes clés vulnérables.",
+      "title": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+      "summary": "Christine Lagarde, présidente de la BCE, affirme que l'euro numérique serait bien supérieur aux stablecoins pour renforcer la souveraineté financière européenne, alors que les discussions réglementaires progressent.",
       "summaries": {
-        "fr": "Des acteurs majeurs comme BlackRock et Coinbase soutiennent une méthode résistante aux ordinateurs quantiques pour dépenser des bitcoins, soulevant la question de la gestion des anciennes clés vulnérables.",
-        "en": "Major players like BlackRock and Coinbase are backing a quantum-resistant method for spending Bitcoin, raising questions about handling vulnerable old keys.",
-        "es": "Grandes actores como BlackRock y Coinbase respaldan un método resistente a computadoras cuánticas para gastar Bitcoin, planteando dudas sobre el manejo de claves antiguas vulnerables.",
-        "de": "Große Akteure wie BlackRock und Coinbase unterstützen eine quantenresistente Methode für Bitcoin-Transaktionen und werfen Fragen zur Handhabung veralteter, anfälliger Schlüssel auf.",
-        "pt-BR": "Grandes players como BlackRock e Coinbase apoiam um método resistente a computadores quânticos para gastar Bitcoin, levantando questões sobre o gerenciamento de chaves antigas vulneráveis.",
-        "hi": "ब्लैकरॉक और कॉइनबेस जैसी बड़ी कंपनियाँ बिटकॉइन खर्च करने के लिए क्वांटम-प्रतिरोधी तरीके का समर्थन कर रही हैं, जिससे पुरानी कमजोर चाबियों के प्रबंधन पर सवाल उठ रहे हैं।"
+        "fr": "Christine Lagarde, présidente de la BCE, affirme que l'euro numérique serait bien supérieur aux stablecoins pour renforcer la souveraineté financière européenne, alors que les discussions réglementaires progressent.",
+        "en": "ECB President Christine Lagarde states that a digital euro would be far superior to stablecoins in strengthening Europe's financial sovereignty as regulatory talks advance.",
+        "es": "Christine Lagarde, presidenta del BCE, afirma que un euro digital sería mucho mejor que las stablecoins para fortalecer la soberanía financiera europea mientras avanzan las conversaciones regulatorias.",
+        "de": "EZB-Präsidentin Christine Lagarde erklärt, dass ein digitaler Euro Stablecoins deutlich überlegen wäre, um die finanzielle Souveränität Europas zu stärken, während die regulatorischen Gespräche voranschreiten.",
+        "pt-BR": "Christine Lagarde, presidente do BCE, afirma que um euro digital seria muito melhor que stablecoins para fortalecer a soberania financeira da Europa, enquanto as discussões regulatórias avançam.",
+        "hi": "ईसीबी की अध्यक्ष क्रिस्टीन लेगार्ड ने कहा कि डिजिटल यूरो स्टेबलकॉइन्स की तुलना में यूरोप की वित्तीय संप्रभुता को मजबूत करने के लिए कहीं बेहतर होगा, जबकि नियामक चर्चाएँ आगे बढ़ रही हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 08 Dec 2026 15:43:28 +0000"
+      "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 09 Dec 2026 18:50:41 +0000"
     },
     {
-      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-      "summary": "Les piratages de cryptomonnaies ont presque triplé, l'IA jouant un rôle croissant dans la détection des failles de sécurité, selon Immunefi, avec 37 vulnérabilités critiques identifiées en novembre.",
+      "title": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+      "summary": "Un projet de loi du Sénat américain vise à restreindre le trading d'initiés pour le personnel militaire et du renseignement, prolonger l'interdiction des CBDC jusqu'en 2031 et fixer des échéances pour la sécurité quantique.",
       "summaries": {
-        "fr": "Les piratages de cryptomonnaies ont presque triplé, l'IA jouant un rôle croissant dans la détection des failles de sécurité, selon Immunefi, avec 37 vulnérabilités critiques identifiées en novembre.",
-        "en": "Crypto hacks have nearly tripled as AI increasingly aids in detecting security flaws, with Immunefi reporting 37 critical vulnerabilities in November.",
-        "es": "Los hackeos de criptomonedas casi se han triplicado, ya que la IA ayuda cada vez más a detectar fallos de seguridad, con 37 vulnerabilidades críticas reportadas por Immunefi en noviembre.",
-        "de": "Krypto-Hacks haben sich fast verdreifacht, da KI zunehmend bei der Erkennung von Sicherheitslücken hilft, wobei Immunefi im November 37 kritische Schwachstellen meldete.",
-        "pt-BR": "Os hacks de criptomoedas quase triplicaram, com a IA desempenhando um papel crescente na detecção de falhas de segurança, segundo a Immunefi, que relatou 37 vulnerabilidades críticas em novembro.",
-        "hi": "क्रिप्टो हैक्स लगभग तीन गुना बढ़ गए हैं, क्योंकि एआई सुरक्षा खामियों का पता लगाने में बढ़ती भूमिका निभा रहा है, इम्यूनफी ने नवंबर में 37 गंभीर कमजोरियों की रिपोर्ट की।"
+        "fr": "Un projet de loi du Sénat américain vise à restreindre le trading d'initiés pour le personnel militaire et du renseignement, prolonger l'interdiction des CBDC jusqu'en 2031 et fixer des échéances pour la sécurité quantique.",
+        "en": "A US Senate bill seeks to restrict insider trading by military and intelligence personnel, extend the CBDC ban until 2031, and set quantum security deadlines.",
+        "es": "Un proyecto de ley del Senado de EE.UU. busca restringir el uso de información privilegiada por parte de personal militar y de inteligencia, extender la prohibición de los CBDC hasta 2031 y establecer plazos para la seguridad cuántica.",
+        "de": "Ein US-Senatsgesetz zielt darauf ab, Insiderhandel durch Militär- und Geheimdienstmitarbeiter einzuschränken, das CBDC-Verbot bis 2031 zu verlängern und Fristen für Quantensicherheit festzulegen.",
+        "pt-BR": "Um projeto de lei do Senado dos EUA busca restringir o uso de informações privilegiadas por militares e agentes de inteligência, estender a proibição de CBDCs até 2031 e definir prazos para segurança quântica.",
+        "hi": "अमेरिकी सीनेट का एक विधेयक सैन्य और खुफिया कर्मियों द्वारा इनसाइडर ट्रेडिंग को प्रतिबंधित करने, सीबीडीसी पर प्रतिबंध को 2031 तक बढ़ाने और क्वांटम सुरक्षा के लिए समयसीमा निर्धारित करने का प्रयास कर रहा है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 08 Dec 2026 15:29:27 +0000"
+      "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 09 Dec 2026 18:21:30 +0000"
+    },
+    {
+      "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+      "summary": "Le président de la Fed estime que les gains de productivité liés à l'IA n'empêcheront pas de nouvelles hausses de taux à court terme.",
+      "summaries": {
+        "fr": "Le président de la Fed estime que les gains de productivité liés à l'IA n'empêcheront pas de nouvelles hausses de taux à court terme.",
+        "en": "The Fed Chair believes AI-driven productivity gains will not prevent further interest rate hikes in the near term.",
+        "es": "El presidente de la Fed considera que los avances en productividad por IA no evitarán nuevas subidas de tasas a corto plazo.",
+        "de": "Der Fed-Vorsitzende glaubt, dass Produktivitätssteigerungen durch KI kurzfristig keine weiteren Zinserhöhungen verhindern werden.",
+        "pt-BR": "O presidente do Fed acredita que os ganhos de produtividade pela IA não impedirão novos aumentos de juros em curto prazo.",
+        "hi": "फेड अध्यक्ष का मानना है कि एआई से उत्पादकता में वृद्धि अल्पावधि में ब्याज दरों में और वृद्धि को नहीं रोकेगी।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+      "publishedAt": "Wed, 09 Dec 2026 21:36:02 +0000"
+    },
+    {
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "summary": "La Fondation Ethereum accélère sa mise à niveau Hegotá au premier trimestre 2027 pour intégrer des portefeuilles résistants aux ordinateurs quantiques et sécuriser son mécanisme de consensus.",
+      "summaries": {
+        "fr": "La Fondation Ethereum accélère sa mise à niveau Hegotá au premier trimestre 2027 pour intégrer des portefeuilles résistants aux ordinateurs quantiques et sécuriser son mécanisme de consensus.",
+        "en": "The Ethereum Foundation is accelerating its Hegotá upgrade to Q1 2027 to introduce quantum-resistant wallets and secure its consensus mechanism.",
+        "es": "La Fundación Ethereum acelera su actualización Hegotá al primer trimestre de 2027 para implementar carteras resistentes a la computación cuántica y asegurar su mecanismo de consenso.",
+        "de": "Die Ethereum Foundation beschleunigt das Hegotá-Upgrade auf das erste Quartal 2027, um quantenresistente Wallets einzuführen und den Konsensmechanismus abzusichern.",
+        "pt-BR": "A Fundação Ethereum está acelerando sua atualização Hegotá para o primeiro trimestre de 2027, visando carteiras resistentes a computadores quânticos e a segurança do mecanismo de consenso.",
+        "hi": "एथेरियम फाउंडेशन ने अपनी हेगोटा अपग्रेड को 2027 की पहली तिमाही तक तेजी से लागू करने की योजना बनाई है, ताकि क्वांटम-प्रतिरोधी वॉलेट तकनीक और नेटवर्क के सहमति तंत्र को सुरक्षित किया जा सके।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+      "publishedAt": "Wed, 09 Dec 2026 20:46:04 +0000"
+    },
+    {
+      "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+      "summary": "La Fondation Solana a réuni 60 acteurs, dont Coinbase, Mastercard et Stripe, pour préparer son réseau à une cryptographie résistante aux ordinateurs quantiques, avec une échéance fixée à 2027.",
+      "summaries": {
+        "fr": "La Fondation Solana a réuni 60 acteurs, dont Coinbase, Mastercard et Stripe, pour préparer son réseau à une cryptographie résistante aux ordinateurs quantiques, avec une échéance fixée à 2027.",
+        "en": "The Solana Foundation has assembled 60 entities, including Coinbase, Mastercard, and Stripe, to transition its network to quantum-resistant cryptography, targeting a 2027 mainnet deadline.",
+        "es": "La Fundación Solana ha reunido a 60 entidades, incluyendo Coinbase, Mastercard y Stripe, para migrar su red a una criptografía resistente a la computación cuántica, con plazo para 2027.",
+        "de": "Die Solana Foundation hat 60 Unternehmen, darunter Coinbase, Mastercard und Stripe, zusammengeschlossen, um das Netzwerk bis 2027 auf quantenresistente Kryptographie umzustellen.",
+        "pt-BR": "A Fundação Solana reuniu 60 entidades, incluindo Coinbase, Mastercard e Stripe, para migrar sua rede para uma criptografia resistente a computadores quânticos, com prazo para 2027.",
+        "hi": "सोलाना फाउंडेशन ने क्वांटम-प्रतिरोधी क्रिप्टोग्राफी की ओर अपनी नेटवर्क को ले जाने के लिए कॉइनबेस, मास्टरकार्ड और स्ट्राइप सहित 60 संस्थाओं को एकत्र किया है, जिसका लक्ष्य 2027 की मुख्य नेट डेडलाइन है।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+      "publishedAt": "Wed, 09 Dec 2026 19:46:03 +0000"
+    },
+    {
+      "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+      "summary": "Coinbase, Ripple et a16z font partie de 83 entreprises crypto s'engageant à publier des feuilles de route post-quantiques, tandis que Casper vise des comptes sécurisés contre les ordinateurs quantiques dès 2027.",
+      "summaries": {
+        "fr": "Coinbase, Ripple et a16z font partie de 83 entreprises crypto s'engageant à publier des feuilles de route post-quantiques, tandis que Casper vise des comptes sécurisés contre les ordinateurs quantiques dès 2027.",
+        "en": "Coinbase, Ripple, and a16z are among 83 crypto firms pledging to publish post-quantum roadmaps, as Casper targets quantum-safe accounts by early 2027.",
+        "es": "Coinbase, Ripple y a16z se encuentran entre 83 empresas de cripto que se comprometen a publicar hojas de ruta post-cuánticas, mientras Casper apunta a cuentas seguras contra computadoras cuánticas para principios de 2027.",
+        "de": "Coinbase, Ripple und a16z gehören zu 83 Krypto-Unternehmen, die sich verpflichten, Roadmaps für die Post-Quanten-Ära zu veröffentlichen, während Casper bereits Anfang 2027 quantensichere Konten anstrebt.",
+        "pt-BR": "Coinbase, Ripple e a16z estão entre 83 empresas de cripto que se comprometem a publicar roteiros pós-quânticos, enquanto a Casper mira em contas seguras contra computadores quânticos no início de 2027.",
+        "hi": "कॉइनबेस, रिपल और ए16जेड उन 83 क्रिप्टो फर्मों में शामिल हैं जिन्होंने पोस्ट-क्वांटम रोडमैप प्रकाशित करने का वादा किया है, जबकि कैस्पर 2027 की शुरुआत में क्वांटम-सुरक्षित खातों को लक्षित कर रहा है।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+      "publishedAt": "Wed, 09 Dec 2026 19:28:03 +0000"
+    },
+    {
+      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+      "summary": "La Réserve fédérale a augmenté les taux d'intérêt de 25 points de base, tandis que le Bitcoin dépasse à nouveau les 50 000 dollars.",
+      "summaries": {
+        "fr": "La Réserve fédérale a augmenté les taux d'intérêt de 25 points de base, tandis que le Bitcoin dépasse à nouveau les 50 000 dollars.",
+        "en": "The Federal Reserve raised interest rates by 25 basis points as Bitcoin once again trades above $50,000.",
+        "es": "La Reserva Federal aumentó las tasas de interés en 25 puntos básicos mientras el Bitcoin vuelve a cotizar por encima de los 50.000 dólares.",
+        "de": "Die US-Notenbank erhöhte die Zinssätze um 25 Basispunkte, während Bitcoin erneut über 50.000 Dollar gehandelt wird.",
+        "pt-BR": "O Federal Reserve aumentou as taxas de juros em 25 pontos-base enquanto o Bitcoin volta a ser negociado acima de US$ 50.000.",
+        "hi": "फ़ेडरल रिज़र्व ने ब्याज दरों में 25 आधार अंक की वृद्धि की, जबकि बिटकॉइन फिर से 50,000 डॉलर से ऊपर कारोबार कर रहा है।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+      "publishedAt": "Wed, 09 Dec 2026 19:10:07 +0000"
     }
   ]
 }
