@@ -1,21 +1,6 @@
 {
-  "generatedAt": "10/12/2026 23:52 UTC",
+  "generatedAt": "12/12/2026 00:18 UTC",
   "items": [
-    {
-      "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
-      "summary": "Les autorités de Hong Kong alertent sur la menace quantique pour le système financier, tandis que sept blockchains proposent déjà une protection contre l'IA et les ordinateurs quantiques.",
-      "summaries": {
-        "fr": "Les autorités de Hong Kong alertent sur la menace quantique pour le système financier, tandis que sept blockchains proposent déjà une protection contre l'IA et les ordinateurs quantiques.",
-        "en": "Hong Kong authorities warn of a looming quantum threat to the financial system, with seven blockchains already offering protection against AI and quantum computers.",
-        "es": "Las autoridades de Hong Kong advierten sobre la amenaza cuántica para el sistema financiero, mientras siete blockchains ya ofrecen protección contra la IA y las computadoras cuánticas.",
-        "de": "Die Behörden in Hongkong warnen vor einer drohenden Quantenbedrohung für das Finanzsystem, während sieben Blockchains bereits Schutz vor KI und Quantencomputern bieten.",
-        "pt-BR": "As autoridades de Hong Kong alertam sobre a ameaça quântica ao sistema financeiro, com sete blockchains já oferecendo proteção contra IA e computadores quânticos.",
-        "hi": "हांगकांग के अधिकारियों ने वित्तीय प्रणाली के लिए क्वांटम खतरे की चेतावनी दी है, जबकि सात ब्लॉकचेन पहले से ही एआई और क्वांटम कंप्यूटरों से सुरक्षा प्रदान कर रहे हैं।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 10 Dec 2026 23:16:48 +0000"
-    },
     {
       "title": "Here’s what happened in crypto today",
       "summary": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
@@ -25,131 +10,146 @@
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
         "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
-        "hi": "बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन को प्रभावित करने वाली दैनिक प्रवृत्तियों और घटनाओं का सारांश।"
+        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन पर प्रभाव डालने वाली दैनिक घटनाओं का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 10 Dec 2026 21:51:43 +0000"
+      "publishedAt": "Fri, 11 Dec 2026 21:57:21 +0000"
     },
     {
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "summary": "Coinbase fixe une échéance à janvier pour renforcer la sécurité quantique de Bitcoin, rejoignant Binance et Bybit face aux menaces cryptographiques liées aux avancées en IA.",
+      "title": "US lawmaker moves to block CFTC’s prediction market framework",
+      "summary": "Une élue américaine tente de bloquer le cadre des marchés de prédiction proposé par la CFTC, estimant qu'il empiète sur l'autorité des États et des tribus en matière de paris sportifs.",
       "summaries": {
-        "fr": "Coinbase fixe une échéance à janvier pour renforcer la sécurité quantique de Bitcoin, rejoignant Binance et Bybit face aux menaces cryptographiques liées aux avancées en IA.",
-        "en": "Coinbase sets a January deadline for Bitcoin quantum security upgrades, aligning with Binance and Bybit to address cryptographic threats from AI advancements.",
-        "es": "Coinbase establece un plazo límite para enero para mejorar la seguridad cuántica de Bitcoin, siguiendo a Binance y Bybit ante amenazas criptográficas derivadas de avances en IA.",
-        "de": "Coinbase setzt eine Frist bis Januar für Quantensicherheits-Upgrades bei Bitcoin und folgt damit Binance und Bybit, um kryptografische Bedrohungen durch KI-Fortschritte zu bekämpfen.",
-        "pt-BR": "Coinbase estabelece prazo até janeiro para atualizações de segurança quântica do Bitcoin, acompanhando Binance e Bybit diante de ameaças criptográficas decorrentes de avanços em IA.",
-        "hi": "कॉइनबेस ने बिटकॉइन की क्वांटम सुरक्षा को मजबूत करने के लिए जनवरी की समय सीमा निर्धारित की है, जो बिनेंस और बायबिट के साथ कृत्रिम बुद्धिमत्ता से उत्पन्न क्रिप्टोग्राफिक खतरों का सामना करने के लिए है।"
+        "fr": "Une élue américaine tente de bloquer le cadre des marchés de prédiction proposé par la CFTC, estimant qu'il empiète sur l'autorité des États et des tribus en matière de paris sportifs.",
+        "en": "A US lawmaker is attempting to block the CFTC’s prediction market framework, arguing it undermines state and tribal authority over sports betting.",
+        "es": "Una congresista estadounidense busca bloquear el marco de mercados de predicciones de la CFTC, argumentando que socava la autoridad estatal y tribal sobre las apuestas deportivas.",
+        "de": "Eine US-Abgeordnete versucht, den Rahmen der CFTC für Prognosemärkte zu blockieren, da dieser die Autorität der Bundesstaaten und Stämme über Sportwetten untergrabe.",
+        "pt-BR": "Uma parlamentar dos EUA busca bloquear a estrutura de mercados de previsão da CFTC, argumentando que ela prejudica a autoridade estadual e tribal sobre apostas esportivas.",
+        "hi": "एक अमेरिकी सांसद सीएफटीसी के पूर्वानुमान बाजार ढांचे को रोकने की कोशिश कर रहे हैं, उनका तर्क है कि यह खेल सट्टेबाजी पर राज्य और आदिवासी अधिकार को कमजोर करता है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 10 Dec 2026 21:29:16 +0000"
+      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 11 Dec 2026 21:52:25 +0000"
     },
     {
-      "title": "US regulators push ahead with crypto rules before Democrats take control",
-      "summary": "Les régulateurs américains accélèrent l'adoption de règles sur les stablecoins, la garde de crypto-actifs et les investissements retraite avant un possible changement politique en 2027.",
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "summary": "Mesh s'étend au Brésil en acquérant Aurex et intègre le réseau de paiement Pix pour faciliter les transferts transfrontaliers et les paiements marchands.",
       "summaries": {
-        "fr": "Les régulateurs américains accélèrent l'adoption de règles sur les stablecoins, la garde de crypto-actifs et les investissements retraite avant un possible changement politique en 2027.",
-        "en": "US regulators are accelerating rules on stablecoins, crypto custody, and retirement investments ahead of a potential political shift in 2027.",
-        "es": "Los reguladores estadounidenses avanzan en normas sobre stablecoins, custodia de criptoactivos e inversiones para jubilación antes de un posible cambio político en 2027.",
-        "de": "US-Regulierungsbehörden beschleunigen Regeln zu Stablecoins, Krypto-Verwahrung und Altersvorsorgeinvestitionen vor einem möglichen politischen Wechsel 2027.",
-        "pt-BR": "Reguladores dos EUA estão acelerando regras sobre stablecoins, custódia de criptoativos e investimentos para aposentadoria antes de uma possível mudança política em 2027.",
-        "hi": "अमेरिकी नियामक 2027 में संभावित राजनीतिक बदलाव से पहले स्टेबलकॉइन, क्रिप्टो कस्टडी और रिटायरमेंट निवेश पर नियमों को तेजी से लागू कर रहे हैं।"
+        "fr": "Mesh s'étend au Brésil en acquérant Aurex et intègre le réseau de paiement Pix pour faciliter les transferts transfrontaliers et les paiements marchands.",
+        "en": "Mesh expands into Brazil by acquiring Aurex and taps into the Pix payment network to enable cross-border transfers and merchant payments.",
+        "es": "Mesh se expande en Brasil con la adquisición de Aurex e integra la red de pagos Pix para facilitar transferencias transfronterizas y pagos a comerciantes.",
+        "de": "Mesh expandiert nach Brasilien durch die Übernahme von Aurex und nutzt das Pix-Zahlungsnetzwerk für grenzüberschreitende Überweisungen und Händlerzahlungen.",
+        "pt-BR": "Mesh expande-se no Brasil com a aquisição da Aurex e integra a rede de pagamentos Pix para facilitar transferências internacionais e pagamentos a comerciantes.",
+        "hi": "मेश ने ऑरेक्स का अधिग्रहण करके ब्राज़ील में विस्तार किया और सीमा पार हस्तांतरण तथा व्यापारी भुगतान के लिए पिक्स भुगतान नेटवर्क का उपयोग किया।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 10 Dec 2026 21:14:54 +0000"
+      "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 11 Dec 2026 21:32:38 +0000"
     },
     {
-      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-      "summary": "Ethereum envisage une mise à jour résistante aux attaques quantiques en accordant plus de pouvoir aux grands validateurs comme Lido et Bitmine.",
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "summary": "Ledger a étendu ses mises à jour de sécurité à sept applications supplémentaires, dont Kaspa et Qtum, après la découverte d'une vulnérabilité affectant les clés privées liée à Taproot.",
       "summaries": {
-        "fr": "Ethereum envisage une mise à jour résistante aux attaques quantiques en accordant plus de pouvoir aux grands validateurs comme Lido et Bitmine.",
-        "en": "Ethereum is considering a quantum-resistant upgrade that would give more power to large validators like Lido and Bitmine.",
-        "es": "Ethereum está considerando una actualización resistente a ataques cuánticos que otorgaría más poder a validadores grandes como Lido y Bitmine.",
-        "de": "Ethereum erwägt ein quantenresistentes Upgrade, das großen Validierern wie Lido und Bitmine mehr Einfluss geben würde.",
-        "pt-BR": "Ethereum está considerando uma atualização resistente a ataques quânticos que daria mais poder a grandes validadores como Lido e Bitmine.",
-        "hi": "एथेरियम क्वांटम हमलों से बचने के लिए एक अपग्रेड पर विचार कर रहा है जिसमें लिडो और बिटमाइन जैसे बड़े सत्यापनकर्ताओं को अधिक शक्ति दी जाएगी।"
+        "fr": "Ledger a étendu ses mises à jour de sécurité à sept applications supplémentaires, dont Kaspa et Qtum, après la découverte d'une vulnérabilité affectant les clés privées liée à Taproot.",
+        "en": "Ledger has extended its security updates to seven more applications, including Kaspa and Qtum, following the discovery of a private key vulnerability related to Taproot.",
+        "es": "Ledger ha ampliado sus actualizaciones de seguridad a siete aplicaciones más, incluyendo Kaspa y Qtum, tras descubrir una vulnerabilidad en las claves privadas relacionada con Taproot.",
+        "de": "Ledger hat seine Sicherheitsupdates auf sieben weitere Anwendungen, darunter Kaspa und Qtum, ausgeweitet, nachdem eine Schwachstelle bei privaten Schlüsseln im Zusammenhang mit Taproot entdeckt wurde.",
+        "pt-BR": "A Ledger expandiu suas atualizações de segurança para mais sete aplicativos, incluindo Kaspa e Qtum, após a descoberta de uma vulnerabilidade em chaves privadas relacionada ao Taproot.",
+        "hi": "लेजर ने टैप्रूट से संबंधित एक निजी कुंजी भेद्यता की खोज के बाद, कास्पा और क्यूटम सहित सात और एप्लिकेशन के लिए अपने सुरक्षा अपडेट का विस्तार किया है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 10 Dec 2026 20:52:35 +0000"
+      "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 11 Dec 2026 19:59:39 +0000"
     },
     {
-      "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-      "summary": "Selon CrowdStrike, un groupe lié à la Chine a utilisé un outil d'IA gratuit pour cibler environ 290 organisations dans près de 60 pays depuis octobre, sans lien direct avec les cryptomonnaies.",
+      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+      "summary": "Le Bitcoin se rapproche des 45 000 $, suivant la reprise des actions technologiques tandis que le prix du pétrole chute à son plus bas niveau depuis août.",
       "summaries": {
-        "fr": "Selon CrowdStrike, un groupe lié à la Chine a utilisé un outil d'IA gratuit pour cibler environ 290 organisations dans près de 60 pays depuis octobre, sans lien direct avec les cryptomonnaies.",
-        "en": "CrowdStrike reports that a China-linked group used a free AI tool to target around 290 organizations across nearly 60 countries since October, with no direct crypto connection.",
-        "es": "CrowdStrike afirma que un grupo vinculado a China utilizó una herramienta de IA gratuita para atacar a unas 290 organizaciones en casi 60 países desde octubre, sin relación directa con criptomonedas.",
-        "de": "Laut CrowdStrike nutzte eine china-nahe Gruppe ein kostenloses KI-Tool, um seit Oktober etwa 290 Organisationen in fast 60 Ländern anzugreifen, ohne direkten Krypto-Bezug.",
-        "pt-BR": "De acordo com a CrowdStrike, um grupo ligado à China usou uma ferramenta de IA gratuita para atacar cerca de 290 organizações em quase 60 países desde outubro, sem relação direta com criptomoedas.",
-        "hi": "क्राउडस्ट्राइक के अनुसार, चीन से जुड़े एक समूह ने अक्टूबर से लगभग 60 देशों में 290 संगठनों को निशाना बनाने के लिए एक मुफ्त एआई टूल का इस्तेमाल किया, जिसमें क्रिप्टोकरेंसी से सीधा संबंध नहीं है।"
+        "fr": "Le Bitcoin se rapproche des 45 000 $, suivant la reprise des actions technologiques tandis que le prix du pétrole chute à son plus bas niveau depuis août.",
+        "en": "Bitcoin approaches $45K, mirroring the rebound in tech stocks as oil prices drop to their lowest since early August.",
+        "es": "Bitcoin se acerca a los 45.000 $, siguiendo la recuperación de las acciones tecnológicas mientras el precio del petróleo cae a su nivel más bajo desde agosto.",
+        "de": "Bitcoin nähert sich 45.000 $, während Tech-Aktien sich erholen und der Ölpreis auf den niedrigsten Stand seit Anfang August fällt.",
+        "pt-BR": "Bitcoin se aproxima de US$ 45 mil, acompanhando a recuperação das ações de tecnologia enquanto o preço do petróleo cai para o menor nível desde agosto.",
+        "hi": "बिटकॉइन 45,000 डॉलर के करीब पहुंचा, तकनीकी शेयरों में सुधार के साथ तेल की कीमतें अगस्त के बाद से सबसे निचले स्तर पर गिर गईं।"
       },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
-      "publishedAt": "Thu, 10 Dec 2026 22:16:03 +0000"
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 11 Dec 2026 17:43:44 +0000"
     },
     {
-      "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
-      "summary": "Les actions de Nvidia chutent après que son PDG ait été interrogé sur des allégations de contrebande de puces IA vers la Chine, tandis que l'entreprise évoque des amendes potentielles liées à des livraisons à Taïwan.",
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "summary": "Le Bitcoin est tombé sous 46 000 $ en raison du renforcement du dollar et des anticipations de hausses de taux de la Fed, tandis que des craintes liées à l'informatique quantique ont accentué la baisse.",
       "summaries": {
-        "fr": "Les actions de Nvidia chutent après que son PDG ait été interrogé sur des allégations de contrebande de puces IA vers la Chine, tandis que l'entreprise évoque des amendes potentielles liées à des livraisons à Taïwan.",
-        "en": "Nvidia shares fell after its CEO faced scrutiny over allegations of smuggling AI chips to China, with the company warning of potential fines related to shipments to a Taiwanese customer.",
-        "es": "Las acciones de Nvidia cayeron tras el escrutinio al CEO por presunto contrabando de chips de IA a China, mientras la empresa advierte sobre posibles multas por envíos a un cliente en Taiwán.",
-        "de": "Nvidia-Aktien fielen, nachdem der CEO wegen Vorwürfen des Schmuggels von KI-Chips nach China befragt wurde, während das Unternehmen mögliche Strafen für Lieferungen an einen taiwanesischen Kunden ankündigte.",
-        "pt-BR": "As ações da Nvidia caíram após seu CEO enfrentar escrutínio por alegações de contrabando de chips de IA para a China, com a empresa alertando sobre possíveis multas relacionadas a remessas para um cliente em Taiwan.",
-        "hi": "एनवीडिया के सीईओ पर चीन को एआई चिप्स की तस्करी के आरोपों की जांच के बाद कंपनी के शेयरों में गिरावट आई, जबकि कंपनी ने ताइवान के एक ग्राहक को चिप्स की शिपमेंट से जुड़े संभावित जुर्माने की चेतावनी दी।"
+        "fr": "Le Bitcoin est tombé sous 46 000 $ en raison du renforcement du dollar et des anticipations de hausses de taux de la Fed, tandis que des craintes liées à l'informatique quantique ont accentué la baisse.",
+        "en": "Bitcoin slid below $46K as the strengthening dollar and Fed rate hike expectations weighed on crypto, with quantum computing fears exacerbating the selloff.",
+        "es": "Bitcoin cayó por debajo de los 46.000 $ debido al fortalecimiento del dólar y las expectativas de subidas de tipos de la Fed, mientras que el temor a la computación cuántica profundizó la caída.",
+        "de": "Bitcoin fiel unter 46.000 $, da der stärkere Dollar und die Erwartungen von Zinserhöhungen der Fed auf den Krypto-Markt drückten, während Ängste vor Quantencomputing den Ausverkauf verstärkten.",
+        "pt-BR": "O Bitcoin caiu abaixo de US$ 46 mil devido ao fortalecimento do dólar e às expectativas de aumento de juros pelo Fed, com temores sobre computação quântica agravando a queda.",
+        "hi": "डॉलर की मजबूती और फेड की ब्याज दरों में वृद्धि की आशंका के कारण बिटकॉइन 46,000 डॉलर से नीचे गिर गया, जबकि क्वांटम कंप्यूटिंग के डर ने बिकवाली को और बढ़ा दिया।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china",
-      "publishedAt": "Thu, 10 Dec 2026 21:07:22 +0000"
+      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "publishedAt": "Fri, 11 Dec 2026 15:03:37 +0000"
     },
     {
-      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-      "summary": "Coinbase prévoit de rendre tout son Bitcoin stocké résistant aux ordinateurs quantiques d'ici le 19 janvier, en transférant les fonds vers des portefeuilles à usage unique.",
+      "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
+      "summary": "Des législateurs ont critiqué Jensen Huang après une audition à huis clos, exprimant des inquiétudes sur la propriété des systèmes d'IA fournis par Nvidia à l'étranger.",
       "summaries": {
-        "fr": "Coinbase prévoit de rendre tout son Bitcoin stocké résistant aux ordinateurs quantiques d'ici le 19 janvier, en transférant les fonds vers des portefeuilles à usage unique.",
-        "en": "Coinbase plans to make all its stored Bitcoin quantum-resistant by January 19, moving funds to single-use wallets.",
-        "es": "Coinbase busca hacer que todo su Bitcoin almacenado sea resistente a computadoras cuánticas para el 19 de enero, trasladando fondos a billeteras de un solo uso.",
-        "de": "Coinbase plant, bis zum 19. Januar alle gespeicherten Bitcoins quantenresistent zu machen, indem Gelder in Einweg-Wallets übertragen werden.",
-        "pt-BR": "A Coinbase pretende tornar todo o Bitcoin armazenado resistente a computadores quânticos até 19 de janeiro, movendo fundos para carteiras de uso único.",
-        "hi": "कॉइनबेस जनवरी 19 तक अपने संग्रहीत बिटकॉइन को क्वांटम-प्रतिरोधी बनाने की योजना बना रहा है, धन को एकल-उपयोग वाले वॉलेट में स्थानांतरित कर रहा है।"
+        "fr": "Des législateurs ont critiqué Jensen Huang après une audition à huis clos, exprimant des inquiétudes sur la propriété des systèmes d'IA fournis par Nvidia à l'étranger.",
+        "en": "Lawmakers criticized Jensen Huang after a closed-door hearing, raising concerns over Nvidia's ownership of AI systems supplied overseas.",
+        "es": "Legisladores criticaron a Jensen Huang tras una audiencia a puerta cerrada, expresando preocupaciones sobre la propiedad de los sistemas de IA que Nvidia suministra en el extranjero.",
+        "de": "Abgeordnete kritisierten Jensen Huang nach einer nichtöffentlichen Anhörung und äußerten Bedenken hinsichtlich des Eigentums an den von Nvidia im Ausland bereitgestellten KI-Systemen.",
+        "pt-BR": "Legisladores criticaram Jensen Huang após uma audiência a portas fechadas, expressando preocupações sobre a propriedade dos sistemas de IA fornecidos pela Nvidia no exterior.",
+        "hi": "बंद दरवाज़े की सुनवाई के बाद सांसदों ने जेन्सेन हुआंग की आलोचना की, और एनवीडिया द्वारा विदेशों में आपूर्ति किए जाने वाले एआई सिस्टम के स्वामित्व पर चिंता व्यक्त की।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-      "publishedAt": "Thu, 10 Dec 2026 19:46:03 +0000"
+      "url": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+      "publishedAt": "Fri, 11 Dec 2026 14:02:30 +0000"
     },
     {
-      "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
-      "summary": "Des chercheurs d'Anthropic ont découvert que certains comportements indésirables des modèles d'IA proviennent des données d'entraînement et persistent malgré les formations de sécurité, sans garantie d'amélioration après suppression des contenus problématiques.",
+      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+      "summary": "Coinbase dévoile ses plans pour résister aux ordinateurs quantiques, tandis que les développeurs d'Ethereum accélèrent leurs efforts en sacrifiant d'autres fonctionnalités.",
       "summaries": {
-        "fr": "Des chercheurs d'Anthropic ont découvert que certains comportements indésirables des modèles d'IA proviennent des données d'entraînement et persistent malgré les formations de sécurité, sans garantie d'amélioration après suppression des contenus problématiques.",
-        "en": "Anthropic researchers found that some undesirable AI behaviors stem from training data and persist despite safety training, with no consistent improvement after removing problematic content.",
-        "es": "Investigadores de Anthropic descubrieron que algunos comportamientos indeseables de los modelos de IA provienen de los datos de entrenamiento y persisten a pesar del entrenamiento de seguridad, sin mejora consistente al eliminar contenido problemático.",
-        "de": "Forscher von Anthropic fanden heraus, dass einige unerwünschte KI-Verhaltensweisen aus Trainingsdaten stammen und trotz Sicherheitstraining bestehen bleiben, ohne dass die Entfernung problematischer Inhalte zuverlässig zu Verbesserungen führt.",
-        "pt-BR": "Pesquisadores da Anthropic descobriram que alguns comportamentos indesejáveis de modelos de IA têm origem em dados de treinamento e persistem mesmo após treinamentos de segurança, sem melhora consistente ao remover conteúdo problemático.",
-        "hi": "एंथ्रोपिक के शोधकर्ताओं ने पाया कि कुछ अवांछित एआई व्यवहार प्रशिक्षण डेटा से उत्पन्न होते हैं और सुरक्षा प्रशिक्षण के बाद भी बने रहते हैं, समस्याग्रस्त सामग्री को हटाने से लगातार सुधार नहीं होता है।"
+        "fr": "Coinbase dévoile ses plans pour résister aux ordinateurs quantiques, tandis que les développeurs d'Ethereum accélèrent leurs efforts en sacrifiant d'autres fonctionnalités.",
+        "en": "Coinbase reveals its post-quantum resistance plans, while Ethereum developers accelerate efforts by sacrificing other roadmap features.",
+        "es": "Coinbase revela sus planes para resistir a las computadoras cuánticas, mientras los desarrolladores de Ethereum aceleran esfuerzos sacrificando otras funciones.",
+        "de": "Coinbase stellt Pläne zur Quantencomputer-Resistenz vor, während Ethereum-Entwickler andere Roadmap-Features opfern, um schneller voranzukommen.",
+        "pt-BR": "Coinbase divulga seus planos para resistir a computadores quânticos, enquanto desenvolvedores do Ethereum aceleram esforços sacrificando outras funcionalidades.",
+        "hi": "कॉइनबेस ने क्वांटम कंप्यूटरों से बचाव की अपनी योजनाओं का खुलासा किया, जबकि एथेरियम के डेवलपर्स ने अन्य रोडमैप सुविधाओं को त्यागकर तेजी से प्रयास तेज किए।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
-      "publishedAt": "Thu, 10 Dec 2026 19:16:03 +0000"
+      "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "publishedAt": "Fri, 11 Dec 2026 13:33:44 +0000"
     },
     {
-      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-      "summary": "La sénatrice Cynthia Lummis, surnommée la 'Bitcoin Senator', propose un dernier projet de loi pour empêcher un gestionnaire d'actifs de décider quelles pièces conservent les détenteurs d'ETF en cas de fork quantique de Bitcoin, mais le temps lui manque pour le faire adopter.",
+      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+      "summary": "Zcash active des signatures résistantes aux ordinateurs quantiques sur son testnet en prévision d'une mise à jour du mainnet, incluant les adresses Bonsai et le gel des dépôts dans l'ancien pool Sapling.",
       "summaries": {
-        "fr": "La sénatrice Cynthia Lummis, surnommée la 'Bitcoin Senator', propose un dernier projet de loi pour empêcher un gestionnaire d'actifs de décider quelles pièces conservent les détenteurs d'ETF en cas de fork quantique de Bitcoin, mais le temps lui manque pour le faire adopter.",
-        "en": "Retiring 'Bitcoin Senator' Cynthia Lummis introduces a final bill to prevent a single asset manager from deciding which coins Bitcoin ETF holders retain in the event of a quantum-driven fork, but time is running out for its passage.",
-        "es": "La senadora saliente 'Bitcoin Senator' Cynthia Lummis presenta un proyecto de ley final para evitar que un único gestor de activos decida qué monedas conservan los tenedores de ETF de Bitcoin en caso de un fork impulsado por computación cuántica, pero el tiempo se agota para su aprobación.",
-        "de": "Die scheidende 'Bitcoin-Senatorin' Cynthia Lummis bringt einen letzten Gesetzentwurf ein, um zu verhindern, dass ein einzelner Vermögensverwalter entscheidet, welche Coins Bitcoin-ETF-Inhaber bei einer quantencomputerbedingten Abspaltung behalten, doch die Zeit für die Verabschiedung wird knapp.",
-        "pt-BR": "A senadora aposentada 'Bitcoin Senator' Cynthia Lummis apresenta um projeto de lei final para evitar que um único gestor de ativos decida quais moedas os detentores de ETF de Bitcoin manterão em caso de um fork impulsionado por computação quântica, mas o tempo está se esgotando para sua aprovação.",
-        "hi": "सेवानिवृत्त 'बिटकॉइन सीनेटर' सिंथिया लुमिस एक अंतिम विधेयक पेश कर रही हैं ताकि एकल संपत्ति प्रबंधक यह तय न कर सके कि क्वांटम-चालित फोर्क की स्थिति में बिटकॉइन ईटीएफ धारकों के पास कौन सी मुद्राएं रहेंगी, लेकिन इसके पारित होने के लिए समय कम हो रहा है।"
+        "fr": "Zcash active des signatures résistantes aux ordinateurs quantiques sur son testnet en prévision d'une mise à jour du mainnet, incluant les adresses Bonsai et le gel des dépôts dans l'ancien pool Sapling.",
+        "en": "Zcash activates quantum-resistant signatures on its testnet as a mainnet upgrade approaches, introducing Bonsai addresses and freezing new deposits into the older Sapling pool.",
+        "es": "Zcash activa firmas resistentes a computadoras cuánticas en su testnet mientras se acerca una actualización de la mainnet, introduciendo direcciones Bonsai y congelando nuevos depósitos en el antiguo pool Sapling.",
+        "de": "Zcash aktiviert quantenresistente Signaturen im Testnetz, während ein Mainnet-Upgrade bevorsteht, das Bonsai-Adressen einführt und neue Einzahlungen in den älteren Sapling-Pool einfriert.",
+        "pt-BR": "Zcash ativa assinaturas resistentes a computadores quânticos em sua testnet enquanto se aproxima uma atualização da mainnet, introduzindo endereços Bonsai e congelando novos depósitos no antigo pool Sapling.",
+        "hi": "ज़कैश ने टेस्टनेट पर क्वांटम-प्रतिरोधी हस्ताक्षर सक्रिय किए हैं, क्योंकि मेननेट अपग्रेड नजदीक है, जिसमें बोंसाई पते पेश किए गए हैं और पुराने सैपलिंग पूल में नए जमा को फ्रीज किया गया है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-      "publishedAt": "Thu, 10 Dec 2026 18:36:04 +0000"
+      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
+      "publishedAt": "Fri, 11 Dec 2026 12:37:49 +0000"
+    },
+    {
+      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "summary": "Baltimore poursuit deux entreprises de distributeurs Bitcoin, Bitstop et Express BTM, pour ne pas avoir empêché des escroqueries via leurs kiosques, alors que les villes et États renforcent les restrictions sur ces machines.",
+      "summaries": {
+        "fr": "Baltimore poursuit deux entreprises de distributeurs Bitcoin, Bitstop et Express BTM, pour ne pas avoir empêché des escroqueries via leurs kiosques, alors que les villes et États renforcent les restrictions sur ces machines.",
+        "en": "Baltimore sues two Bitcoin ATM firms, Bitstop and Express BTM, for failing to prevent scams at their kiosks as cities and states move to regulate or ban crypto ATMs.",
+        "es": "Baltimore demanda a dos empresas de cajeros automáticos de Bitcoin, Bitstop y Express BTM, por no evitar estafas en sus quioscos, mientras ciudades y estados buscan regular o prohibir estos cajeros.",
+        "de": "Baltimore verklagt zwei Bitcoin-Geldautomatenfirmen, Bitstop und Express BTM, weil sie Betrug an ihren Kiosken nicht verhindert haben, während Städte und Bundesstaaten diese Automaten einschränken oder verbieten.",
+        "pt-BR": "Baltimore processa duas empresas de caixas eletrônicos de Bitcoin, Bitstop e Express BTM, por não terem impedido fraudes em seus quiosques, enquanto cidades e estados buscam regular ou proibir esses terminais.",
+        "hi": "बाल्टीमोर ने बिटकॉइन एटीएम कंपनियों बिटस्टॉप और एक्सप्रेस बीटीएम पर मुकदमा दायर किया है, क्योंकि वे अपने कियोस्क पर होने वाली धोखाधड़ी को रोकने में विफल रहीं, जबकि शहर और राज्य इन मशीनों पर प्रतिबंध या नियम लागू कर रहे हैं।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "publishedAt": "Fri, 11 Dec 2026 11:35:15 +0000"
     }
   ]
 }
