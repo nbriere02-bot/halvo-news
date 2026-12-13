@@ -1,5 +1,5 @@
 {
-  "generatedAt": "12/12/2026 22:59 UTC",
+  "generatedAt": "13/12/2026 22:42 UTC",
   "items": [
     {
       "title": "Here’s what happened in crypto today",
@@ -10,71 +10,71 @@
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
         "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
-        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन पर प्रभाव डालने वाली दैनिक घटनाओं का सारांश।"
+        "hi": "बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन को प्रभावित करने वाली दैनिक प्रवृत्तियों और घटनाओं का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 12 Dec 2026 13:19:00 +0000"
+      "publishedAt": "Sun, 13 Dec 2026 14:25:00 +0000"
+    },
+    {
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "summary": "La plateforme de sécurité blockchain Immunefi rapporte que les piratages de cryptomonnaies ont presque triplé au cours des 11 premiers mois de 2026.",
+      "summaries": {
+        "fr": "La plateforme de sécurité blockchain Immunefi rapporte que les piratages de cryptomonnaies ont presque triplé au cours des 11 premiers mois de 2026.",
+        "en": "Blockchain security platform Immunefi reported that crypto hacks nearly tripled in the first 11 months of 2026.",
+        "es": "La plataforma de seguridad blockchain Immunefi informó que los hackeos de criptomonedas casi se triplicaron en los primeros 11 meses de 2026.",
+        "de": "Die Blockchain-Sicherheitsplattform Immunefi berichtete, dass Krypto-Hacks in den ersten 11 Monaten des Jahres 2026 fast dreimal so häufig vorkamen.",
+        "pt-BR": "A plataforma de segurança blockchain Immunefi relatou que os hacks de criptomoedas quase triplicaram nos primeiros 11 meses de 2026.",
+        "hi": "ब्लॉकचेन सुरक्षा प्लेटफ़ॉर्म इम्यूनफी ने बताया कि 2026 के पहले 11 महीनों में क्रिप्टो हैक लगभग तीन गुना बढ़ गए।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 13 Dec 2026 10:11:00 +0000"
+    },
+    {
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "summary": "Le protocole Hylo propose une prime de 10 % pour récupérer 90 % des 9,86 millions de dollars volés sur Solana après une faille exploitant le prix de hyloSOL.",
+      "summaries": {
+        "fr": "Le protocole Hylo propose une prime de 10 % pour récupérer 90 % des 9,86 millions de dollars volés sur Solana après une faille exploitant le prix de hyloSOL.",
+        "en": "Hylo protocol offers a 10% bounty to recover 90% of the $9.86 million stolen in a Solana exploit involving hyloSOL price manipulation.",
+        "es": "El protocolo Hylo ofrece una recompensa del 10 % para recuperar el 90 % de los 9,86 millones de dólares robados en un exploit de Solana que manipuló el precio de hyloSOL.",
+        "de": "Das Hylo-Protokoll bietet eine 10%ige Belohnung an, um 90 % der 9,86 Millionen Dollar zurückzuerhalten, die durch eine Solana-Exploit mit hyloSOL-Preis-Manipulation gestohlen wurden.",
+        "pt-BR": "O protocolo Hylo oferece uma recompensa de 10 % para recuperar 90 % dos 9,86 milhões de dólares roubados em um exploit da Solana que manipulou o preço do hyloSOL.",
+        "hi": "हायलो प्रोटोकॉल ने सोलाना पर हुए 9.86 मिलियन डॉलर के शोषण के बाद हायलोसोल की कीमत में हेरफेर करने वाले हमलावर से 90% चोरी की गई राशि वापस पाने के लिए 10% इनाम की पेशकश की है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 13 Dec 2026 07:07:00 +0000"
     },
     {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "summary": "Le PDG de Coinbase, Brian Armstrong, affirme que les cryptomonnaies deviendront la monnaie privilégiée des intelligences artificielles grâce à leurs preuves mathématiques et garanties.",
+      "summary": "Le PDG de Coinbase, Brian Armstrong, affirme que les cryptomonnaies deviendront la monnaie privilégiée des intelligences artificielles grâce à leurs preuves mathématiques et garanties supérieures aux monnaies fiduciaires.",
       "summaries": {
-        "fr": "Le PDG de Coinbase, Brian Armstrong, affirme que les cryptomonnaies deviendront la monnaie privilégiée des intelligences artificielles grâce à leurs preuves mathématiques et garanties.",
-        "en": "Coinbase CEO Brian Armstrong states that cryptocurrencies will become the preferred currency for AI due to their mathematical proofs and guarantees.",
-        "es": "El CEO de Coinbase, Brian Armstrong, afirma que las criptomonedas se convertirán en la moneda preferida de la IA por sus pruebas matemáticas y garantías.",
-        "de": "Coinbase-CEO Brian Armstrong erklärt, dass Kryptowährungen aufgrund ihrer mathematischen Beweise und Garantien zur bevorzugten Währung für KI werden.",
-        "pt-BR": "O CEO da Coinbase, Brian Armstrong, afirma que as criptomoedas se tornarão a moeda preferida da IA devido às suas provas matemáticas e garantias.",
-        "hi": "कॉइनबेस के सीईओ ब्रायन आर्मस्ट्रांग का कहना है कि क्रिप्टोकरेंसी अपनी गणितीय प्रमाणों और गारंटियों के कारण एआई की पसंदीदा मुद्रा बन जाएगी।"
+        "fr": "Le PDG de Coinbase, Brian Armstrong, affirme que les cryptomonnaies deviendront la monnaie privilégiée des intelligences artificielles grâce à leurs preuves mathématiques et garanties supérieures aux monnaies fiduciaires.",
+        "en": "Coinbase CEO Brian Armstrong states that cryptocurrencies will become the preferred currency for AI due to their mathematical proofs and guarantees, which fiat currencies cannot provide.",
+        "es": "El CEO de Coinbase, Brian Armstrong, afirma que las criptomonedas se convertirán en la moneda preferida de la inteligencia artificial gracias a sus pruebas matemáticas y garantías superiores a las monedas fiduciarias.",
+        "de": "Coinbase-CEO Brian Armstrong erklärt, dass Kryptowährungen aufgrund ihrer mathematischen Beweise und Garantien, die Fiat-Währungen nicht bieten können, zur bevorzugten Währung für KI werden.",
+        "pt-BR": "O CEO da Coinbase, Brian Armstrong, afirma que as criptomoedas se tornarão a moeda preferida da inteligência artificial devido às suas provas matemáticas e garantias superiores às moedas fiduciárias.",
+        "hi": "कॉइनबेस के सीईओ ब्रायन आर्मस्ट्रांग का कहना है कि क्रिप्टोकरेंसी अपनी गणितीय प्रमाणिकता और गारंटी के कारण एआई की पसंदीदा मुद्रा बन जाएगी, जो फिएट मुद्राओं में संभव नहीं है।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "publishedAt": "Sat, 12 Dec 2026 12:02:00 +0000"
     },
     {
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "summary": "Anthony Scaramucci estime que le prix du Bitcoin pourrait chuter dans la fourchette basse des 30 000 dollars.",
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "summary": "Les signatures basées sur les hachages utilisent uniquement des fonctions de hachage pour résister aux attaques quantiques, et intéressent les développeurs de Zcash, Ethereum et Bitcoin.",
       "summaries": {
-        "fr": "Anthony Scaramucci estime que le prix du Bitcoin pourrait chuter dans la fourchette basse des 30 000 dollars.",
-        "en": "Anthony Scaramucci suggests Bitcoin's price may drop into the low-$30,000 range.",
-        "es": "Anthony Scaramucci indica que el precio de Bitcoin podría caer al rango bajo de los 30.000 dólares.",
-        "de": "Anthony Scaramucci geht davon aus, dass der Bitcoin-Preis in den niedrigen 30.000-Dollar-Bereich fallen könnte.",
-        "pt-BR": "Anthony Scaramucci afirma que o preço do Bitcoin pode cair para a faixa baixa dos 30 mil dólares.",
-        "hi": "एंथोनी स्कारामucci का कहना है कि बिटकॉइन की कीमत 30,000 डॉलर के निचले स्तर तक गिर सकती है।"
+        "fr": "Les signatures basées sur les hachages utilisent uniquement des fonctions de hachage pour résister aux attaques quantiques, et intéressent les développeurs de Zcash, Ethereum et Bitcoin.",
+        "en": "Hash-based signatures use only hash functions to resist quantum attacks, attracting developers from Zcash, Ethereum, and Bitcoin.",
+        "es": "Las firmas basadas en hash utilizan solo funciones de hash para resistir ataques cuánticos, atrayendo a desarrolladores de Zcash, Ethereum y Bitcoin.",
+        "de": "Hash-basierte Signaturen nutzen ausschließlich Hash-Funktionen, um Quantenangriffen standzuhalten, und wecken das Interesse von Entwicklern bei Zcash, Ethereum und Bitcoin.",
+        "pt-BR": "Assinaturas baseadas em hash usam apenas funções de hash para resistir a ataques quânticos, atraindo desenvolvedores do Zcash, Ethereum e Bitcoin.",
+        "hi": "हैश-आधारित हस्ताक्षर केवल हैश फ़ंक्शंस का उपयोग करके क्वांटम हमलों का प्रतिरोध करते हैं, और Zcash, Ethereum और Bitcoin के डेवलपर्स को आकर्षित कर रहे हैं।"
       },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 12 Dec 2026 09:13:00 +0000"
-    },
-    {
-      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
-      "summary": "La BCE envisage un euro numérique adaptable, protégé par une 'crypto-agilité' permettant de modifier fréquemment et facilement les algorithmes cryptographiques.",
-      "summaries": {
-        "fr": "La BCE envisage un euro numérique adaptable, protégé par une 'crypto-agilité' permettant de modifier fréquemment et facilement les algorithmes cryptographiques.",
-        "en": "The ECB is considering an adaptable digital euro protected by 'cryptoagility,' enabling frequent and easy changes to cryptographic algorithms.",
-        "es": "El BCE considera un euro digital adaptable protegido por 'criptoagilidad', que permite cambiar frecuentemente y con facilidad los algoritmos criptográficos.",
-        "de": "Die EZB erwägt einen anpassungsfähigen digitalen Euro, der durch 'Kryptoagilität' geschützt wird, um kryptografische Algorithmen häufig und einfach zu ändern.",
-        "pt-BR": "O BCE está considerando um euro digital adaptável, protegido por 'criptoagilidade', permitindo alterações frequentes e fáceis nos algoritmos criptográficos.",
-        "hi": "ईसीबी एक अनुकूलनीय डिजिटल यूरो पर विचार कर रहा है जिसे 'क्रिप्टोएजिलिटी' द्वारा संरक्षित किया जाएगा, जिससे क्रिप्टोग्राफ़िक एल्गोरिदम को बार-बार और आसानी से बदला जा सकेगा।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 12 Dec 2026 06:44:00 +0000"
-    },
-    {
-      "title": "US lawmaker moves to block CFTC’s prediction market framework",
-      "summary": "Une élue américaine cherche à bloquer le cadre des marchés de prédiction de la CFTC, estimant qu'il empiète sur l'autorité des États et des tribus en matière de paris sportifs.",
-      "summaries": {
-        "fr": "Une élue américaine cherche à bloquer le cadre des marchés de prédiction de la CFTC, estimant qu'il empiète sur l'autorité des États et des tribus en matière de paris sportifs.",
-        "en": "A US lawmaker is attempting to block the CFTC’s prediction market framework, arguing it undermines state and tribal authority over sports betting.",
-        "es": "Una legisladora estadounidense busca bloquear el marco de mercados de predicciones de la CFTC, argumentando que socava la autoridad estatal y tribal sobre las apuestas deportivas.",
-        "de": "Eine US-Abgeordnete versucht, den Rahmen der CFTC für Vorhersagemärkte zu blockieren, da dieser die Autorität der Bundesstaaten und Stämme im Bereich Sportwetten untergrabe.",
-        "pt-BR": "Uma parlamentar dos EUA busca bloquear a estrutura de mercados de previsão da CFTC, argumentando que ela prejudica a autoridade estadual e tribal sobre apostas esportivas.",
-        "hi": "एक अमेरिकी सांसद सीएफटीसी के पूर्वानुमान बाजार ढांचे को रोकने की कोशिश कर रही है, उनका तर्क है कि यह खेल सट्टेबाजी पर राज्य और आदिवासी अधिकार को कमजोर करता है।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 11 Dec 2026 21:52:25 +0000"
+      "source": "Decrypt",
+      "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "publishedAt": "Sun, 13 Dec 2026 15:01:03 +0000"
     },
     {
       "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
@@ -82,10 +82,10 @@
       "summaries": {
         "fr": "Des modèles d'IA détectent des failles dans les codes crypto et la cryptographie, aidant les auditeurs mais risquant aussi d'être exploités par des attaquants.",
         "en": "AI models are identifying vulnerabilities in crypto code and cryptography, assisting auditors while potentially enabling attackers to exploit weaknesses first.",
-        "es": "Modelos de IA están detectando fallos en el código cripto y la criptografía, ayudando a auditores pero también pudiendo ser usados por atacantes.",
-        "de": "KI-Modelle finden Schwachstellen in Krypto-Code und Kryptographie, was Auditoren hilft, aber auch Angreifern ermöglichen könnte, diese zuerst auszunutzen.",
-        "pt-BR": "Modelos de IA estão encontrando falhas em códigos de cripto e criptografia, auxiliando auditores, mas também podendo ser usados por atacantes.",
-        "hi": "एआई मॉडल क्रिप्टो कोड और क्रिप्टोग्राफी में बग ढूंढ रहे हैं, जो ऑडिटर्स की मदद करते हैं लेकिन हमलावरों को कमजोरियों का फायदा उठाने में भी सक्षम बना सकते हैं।"
+        "es": "Modelos de IA están detectando fallos en el código cripto y la criptografía, ayudando a auditores pero también permitiendo que atacantes encuentren debilidades primero.",
+        "de": "KI-Modelle finden Schwachstellen in Krypto-Code und Kryptographie, was Auditoren hilft, aber auch Angreifern ermöglichen könnte, Schwachstellen zuerst auszunutzen.",
+        "pt-BR": "Modelos de IA estão encontrando falhas em códigos de cripto e criptografia, auxiliando auditores, mas também podendo ser usados por atacantes para explorar vulnerabilidades primeiro.",
+        "hi": "एआई मॉडल क्रिप्टो कोड और क्रिप्टोग्राफी में बग ढूंढ रहे हैं, जो ऑडिटर्स की मदद कर सकते हैं, लेकिन हमलावरों को कमजोरियों का फायदा उठाने में भी सक्षम बना सकते हैं।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
@@ -93,14 +93,14 @@
     },
     {
       "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "summary": "Le Bitcoin est tombé sous 46 000 $ vendredi, affecté par la force du dollar et les hausses de taux de la Fed, tandis que des craintes liées à l'informatique quantique ont accentué la baisse.",
+      "summary": "Le Bitcoin est tombé sous les 46 000 $ en raison du renforcement du dollar et des anticipations de hausses de taux de la Fed, tandis que des craintes liées à l'informatique quantique ont accentué la baisse.",
       "summaries": {
-        "fr": "Le Bitcoin est tombé sous 46 000 $ vendredi, affecté par la force du dollar et les hausses de taux de la Fed, tandis que des craintes liées à l'informatique quantique ont accentué la baisse.",
-        "en": "Bitcoin slid below $46K on Friday due to a stronger dollar and Fed rate hikes, with quantum computing fears exacerbating the crypto selloff.",
-        "es": "Bitcoin cayó por debajo de los 46.000 $ el viernes debido al fortalecimiento del dólar y las subidas de tasas de la Fed, mientras que el temor a la computación cuántica profundizó la caída.",
-        "de": "Bitcoin fiel am Freitag unter 46.000 $, da der starke Dollar und Zinserhöhungen der Fed die Kryptowährung belasteten, während Ängste vor Quantencomputing den Ausverkauf verstärkten.",
-        "pt-BR": "O Bitcoin caiu abaixo de US$ 46 mil na sexta-feira devido à força do dólar e aos aumentos de juros do Fed, com temores sobre computação quântica agravando a queda.",
-        "hi": "शुक्रवार को बिटकॉइन 46,000 डॉलर से नीचे गिर गया, डॉलर की मजबूती और फेड के ब्याज दरों में वृद्धि के कारण, जबकि क्वांटम कंप्यूटिंग के डर ने क्रिप्टो बिकवाली को और बढ़ा दिया।"
+        "fr": "Le Bitcoin est tombé sous les 46 000 $ en raison du renforcement du dollar et des anticipations de hausses de taux de la Fed, tandis que des craintes liées à l'informatique quantique ont accentué la baisse.",
+        "en": "Bitcoin slid below $46K as the dollar strengthened and Fed rate hike expectations weighed on crypto, with quantum computing fears exacerbating the selloff.",
+        "es": "Bitcoin cayó por debajo de los 46.000 $ debido al fortalecimiento del dólar y las expectativas de subidas de tipos de la Fed, mientras que el temor a la computación cuántica profundizó la caída.",
+        "de": "Bitcoin fiel unter 46.000 $, da der Dollar erstarkte und Zinserhöhungen der Fed die Krypto-Märkte belasteten, wobei Ängste vor Quantencomputing den Ausverkauf verstärkten.",
+        "pt-BR": "O Bitcoin caiu abaixo de US$ 46 mil devido ao fortalecimento do dólar e às expectativas de alta de juros pelo Fed, com temores sobre computação quântica agravando a queda.",
+        "hi": "डॉलर की मजबूती और फेड के ब्याज दरों में बढ़ोतरी की उम्मीदों के कारण बिटकॉइन 46,000 डॉलर से नीचे गिर गया, जबकि क्वांटम कंप्यूटिंग के डर ने बिकवाली को और बढ़ा दिया।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
@@ -111,11 +111,11 @@
       "summary": "Des législateurs ont critiqué Jensen Huang après une audition à huis clos, exprimant des inquiétudes sur la propriété des systèmes d'IA fournis par Nvidia à l'étranger.",
       "summaries": {
         "fr": "Des législateurs ont critiqué Jensen Huang après une audition à huis clos, exprimant des inquiétudes sur la propriété des systèmes d'IA fournis par Nvidia à l'étranger.",
-        "en": "Lawmakers criticized Jensen Huang after a classified hearing, raising concerns over Nvidia's ownership of AI systems supplied overseas.",
-        "es": "Legisladores criticaron a Jensen Huang tras una audiencia a puerta cerrada, expresando preocupaciones sobre la propiedad de los sistemas de IA que Nvidia suministra en el extranjero.",
-        "de": "Abgeordnete kritisierten Jensen Huang nach einer nicht-öffentlichen Anhörung und äußerten Bedenken hinsichtlich des Eigentums an KI-Systemen, die Nvidia im Ausland liefert.",
+        "en": "Lawmakers criticized Jensen Huang after a classified hearing, expressing concerns over Nvidia's ownership of AI systems supplied overseas.",
+        "es": "Legisladores criticaron a Jensen Huang tras una audiencia a puerta cerrada, mostrando preocupación por la propiedad de los sistemas de IA que Nvidia suministra en el extranjero.",
+        "de": "Abgeordnete kritisierten Jensen Huang nach einer nichtöffentlichen Anhörung und äußerten Bedenken hinsichtlich des Eigentums an KI-Systemen, die Nvidia im Ausland liefert.",
         "pt-BR": "Legisladores criticaram Jensen Huang após uma audiência fechada, expressando preocupações sobre a propriedade dos sistemas de IA que a Nvidia fornece no exterior.",
-        "hi": "गुप्त सुनवाई के बाद सांसदों ने जेन्सेन हुआंग की आलोचना की, और विदेशों में एनवीडिया द्वारा आपूर्ति किए जाने वाले एआई सिस्टम के स्वामित्व पर चिंता व्यक्त की।"
+        "hi": "गुप्त सुनवाई के बाद सांसदों ने जेन्सेन हुआंग की आलोचना की, और विदेशों में एनवीडिया द्वारा आपूर्ति किए गए एआई सिस्टम के स्वामित्व पर चिंता व्यक्त की।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
@@ -123,33 +123,18 @@
     },
     {
       "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-      "summary": "Coinbase révèle ses projets pour résister aux ordinateurs quantiques, tandis que les développeurs d'Ethereum accélèrent leurs efforts en sacrifiant d'autres fonctionnalités.",
+      "summary": "Coinbase dévoile ses plans pour résister aux ordinateurs quantiques, tandis que les développeurs d'Ethereum accélèrent leurs efforts en sacrifiant d'autres fonctionnalités.",
       "summaries": {
-        "fr": "Coinbase révèle ses projets pour résister aux ordinateurs quantiques, tandis que les développeurs d'Ethereum accélèrent leurs efforts en sacrifiant d'autres fonctionnalités.",
-        "en": "Coinbase shared its post-quantum resistance plans, while Ethereum developers accelerate efforts by deprioritizing other roadmap features.",
-        "es": "Coinbase compartió detalles sobre sus planes para resistir a la computación cuántica, mientras los desarrolladores de Ethereum aceleran esfuerzos sacrificando otras funciones.",
-        "de": "Coinbase stellte Details zu seinen Plänen für Quantencomputer-Resistenz vor, während Ethereum-Entwickler andere Roadmap-Features zurückstellen, um schneller voranzukommen.",
-        "pt-BR": "Coinbase divulgou seus planos para resistência pós-quântica, enquanto desenvolvedores do Ethereum aceleram esforços sacrificando outras funcionalidades.",
-        "hi": "कोइनबेस ने क्वांटम कंप्यूटरों से सुरक्षा के लिए अपने योजनाओं का विवरण साझा किया, जबकि एथेरियम के डेवलपर्स ने अन्य सुविधाओं को स्थगित कर क्वांटम प्रतिरोध को तेजी से आगे बढ़ाया।"
+        "fr": "Coinbase dévoile ses plans pour résister aux ordinateurs quantiques, tandis que les développeurs d'Ethereum accélèrent leurs efforts en sacrifiant d'autres fonctionnalités.",
+        "en": "Coinbase reveals its post-quantum resistance plans, while Ethereum developers accelerate efforts by deprioritizing other roadmap features.",
+        "es": "Coinbase revela sus planes para resistir a las computadoras cuánticas, mientras los desarrolladores de Ethereum aceleran esfuerzos sacrificando otras funciones.",
+        "de": "Coinbase stellt seine Pläne zur Quantenresistenz vor, während Ethereum-Entwickler andere Roadmap-Features opfern, um die Quantenresistenz schneller voranzutreiben.",
+        "pt-BR": "Coinbase detalha seus planos para resistência pós-quântica, enquanto desenvolvedores do Ethereum aceleram esforços sacrificando outras funcionalidades.",
+        "hi": "कॉइनबेस ने क्वांटम कंप्यूटरों से सुरक्षा के लिए अपने योजनाओं का विवरण साझा किया, जबकि एथेरियम के डेवलपर्स ने अन्य फीचर्स को स्थगित कर क्वांटम सुरक्षा को तेजी से आगे बढ़ाया।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
       "publishedAt": "Fri, 11 Dec 2026 13:33:44 +0000"
-    },
-    {
-      "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-      "summary": "Zcash active des signatures résistantes aux ordinateurs quantiques sur son testnet en prévision d'une mise à niveau du mainnet, incluant les adresses Bonsai et le gel des nouveaux dépôts dans le pool Sapling.",
-      "summaries": {
-        "fr": "Zcash active des signatures résistantes aux ordinateurs quantiques sur son testnet en prévision d'une mise à niveau du mainnet, incluant les adresses Bonsai et le gel des nouveaux dépôts dans le pool Sapling.",
-        "en": "Zcash activates quantum-resistant signatures on its testnet as a mainnet upgrade approaches, introducing Bonsai addresses and freezing new deposits into the older Sapling pool.",
-        "es": "Zcash activa firmas resistentes a computadoras cuánticas en su testnet mientras se acerca una actualización de mainnet, introduciendo direcciones Bonsai y congelando nuevos depósitos en el pool Sapling antiguo.",
-        "de": "Zcash aktiviert quantenresistente Signaturen im Testnetz, während ein Mainnet-Upgrade bevorsteht, das Bonsai-Adressen einführt und neue Einzahlungen in den älteren Sapling-Pool einfriert.",
-        "pt-BR": "Zcash ativa assinaturas resistentes a computadores quânticos em sua testnet enquanto se aproxima de uma atualização da mainnet, introduzindo endereços Bonsai e congelando novos depósitos no pool Sapling antigo.",
-        "hi": "ज़कैश ने टेस्टनेट पर क्वांटम-प्रतिरोधी हस्ताक्षर सक्रिय किए हैं, क्योंकि मेननेट अपग्रेड नजदीक है, जिसमें बोंसाई पते शामिल हैं और पुराने सैपलिंग पूल में नए जमा को फ्रीज किया गया है।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears",
-      "publishedAt": "Fri, 11 Dec 2026 12:37:49 +0000"
     }
   ]
 }
