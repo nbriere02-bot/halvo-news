@@ -1,6 +1,36 @@
 {
-  "generatedAt": "13/12/2026 22:42 UTC",
+  "generatedAt": "15/12/2026 03:21 UTC",
   "items": [
+    {
+      "title": "US states sue to block CFTC’s new prediction market rule",
+      "summary": "24 États américains poursuivent la CFTC pour bloquer une nouvelle règle sur les marchés de prédiction, craignant qu’elle ne contourne les lois locales sur les paris sportifs.",
+      "summaries": {
+        "fr": "24 États américains poursuivent la CFTC pour bloquer une nouvelle règle sur les marchés de prédiction, craignant qu’elle ne contourne les lois locales sur les paris sportifs.",
+        "en": "24 US states are suing the CFTC to block a new prediction market rule, fearing it could bypass state gambling laws for sports betting.",
+        "es": "24 estados de EE.UU. demandan a la CFTC para bloquear una nueva norma sobre mercados de predicción, temiendo que eluda las leyes estatales de apuestas deportivas.",
+        "de": "24 US-Bundesstaaten klagen gegen die CFTC, um eine neue Regel für Vorhersagemärkte zu blockieren, da sie befürchten, dass diese staatliche Glücksspielgesetze für Sportwetten umgeht.",
+        "pt-BR": "24 estados dos EUA processam a CFTC para bloquear uma nova regra sobre mercados de previsão, temendo que ela permita contornar leis estaduais de apostas esportivas.",
+        "hi": "24 अमेरिकी राज्यों ने सीएफटीसी के नए भविष्यवाणी बाजार नियम को रोकने के लिए मुकदमा दायर किया है, क्योंकि उन्हें डर है कि यह खेल सट्टेबाजी के लिए राज्य के जुआ कानूनों को दरकिनार कर सकता है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 15 Dec 2026 01:43:07 +0000"
+    },
+    {
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "summary": "Trezor alerte ses utilisateurs après une fuite de données supplémentaire chez Skladon, touchant 114 000 clients, et met en garde contre des tentatives de phishing et des risques pour la sécurité physique.",
+      "summaries": {
+        "fr": "Trezor alerte ses utilisateurs après une fuite de données supplémentaire chez Skladon, touchant 114 000 clients, et met en garde contre des tentatives de phishing et des risques pour la sécurité physique.",
+        "en": "Trezor warns users of additional data leaks from Skladon affecting 114,000 customers, urging caution against phishing and potential physical security risks.",
+        "es": "Trezor advierte a sus usuarios sobre una nueva filtración de datos en Skladon que afecta a 114.000 clientes, alertando sobre phishing y riesgos para la seguridad física.",
+        "de": "Trezor warnt Nutzer vor einem weiteren Datenleck bei Skladon, das 114.000 Kunden betrifft, und rät zu Vorsicht vor Phishing und physischen Sicherheitsrisiken.",
+        "pt-BR": "Trezor alerta usuários sobre novo vazamento de dados na Skladon, afetando 114 mil clientes, e adverte sobre riscos de phishing e segurança física.",
+        "hi": "ट्रेज़र ने स्क्लैडन से अतिरिक्त डेटा लीक की चेतावनी दी है, जिससे 114,000 ग्राहक प्रभावित हुए हैं, और फ़िशिंग तथा भौतिक सुरक्षा जोखिमों के प्रति सावधानी बरतने को कहा है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 14 Dec 2026 23:39:02 +0000"
+    },
     {
       "title": "Here’s what happened in crypto today",
       "summary": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
@@ -14,127 +44,97 @@
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 13 Dec 2026 14:25:00 +0000"
+      "publishedAt": "Mon, 14 Dec 2026 22:52:54 +0000"
     },
     {
-      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-      "summary": "La plateforme de sécurité blockchain Immunefi rapporte que les piratages de cryptomonnaies ont presque triplé au cours des 11 premiers mois de 2026.",
+      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+      "summary": "La plus haute cour du Massachusetts maintient l'interdiction des contrats sportifs de Kalshi, dans un contexte de contrôle accru des marchés de prédiction pour la protection des consommateurs.",
       "summaries": {
-        "fr": "La plateforme de sécurité blockchain Immunefi rapporte que les piratages de cryptomonnaies ont presque triplé au cours des 11 premiers mois de 2026.",
-        "en": "Blockchain security platform Immunefi reported that crypto hacks nearly tripled in the first 11 months of 2026.",
-        "es": "La plataforma de seguridad blockchain Immunefi informó que los hackeos de criptomonedas casi se triplicaron en los primeros 11 meses de 2026.",
-        "de": "Die Blockchain-Sicherheitsplattform Immunefi berichtete, dass Krypto-Hacks in den ersten 11 Monaten des Jahres 2026 fast dreimal so häufig vorkamen.",
-        "pt-BR": "A plataforma de segurança blockchain Immunefi relatou que os hacks de criptomoedas quase triplicaram nos primeiros 11 meses de 2026.",
-        "hi": "ब्लॉकचेन सुरक्षा प्लेटफ़ॉर्म इम्यूनफी ने बताया कि 2026 के पहले 11 महीनों में क्रिप्टो हैक लगभग तीन गुना बढ़ गए।"
+        "fr": "La plus haute cour du Massachusetts maintient l'interdiction des contrats sportifs de Kalshi, dans un contexte de contrôle accru des marchés de prédiction pour la protection des consommateurs.",
+        "en": "Massachusetts' top court upholds the ban on Kalshi's sports contracts amid increased scrutiny of prediction markets over consumer protection concerns.",
+        "es": "El máximo tribunal de Massachusetts mantiene la prohibición de los contratos deportivos de Kalshi, en un contexto de mayor escrutinio sobre los mercados de predicción y la protección al consumidor.",
+        "de": "Das höchste Gericht von Massachusetts bestätigt das Verbot von Kalshis Sportverträgen, während Vorhersagemärkte aufgrund von Verbraucherschutzbedenken stärker unter die Lupe genommen werden.",
+        "pt-BR": "O tribunal superior de Massachusetts mantém a proibição dos contratos esportivos da Kalshi, em meio a um maior escrutínio sobre mercados de previsão e proteção ao consumidor.",
+        "hi": "मैसाचुसेट्स की सर्वोच्च अदालत ने कल्शी के खेल अनुबंधों पर प्रतिबंध को बरकरार रखा है, जबकि उपभोक्ता संरक्षण को लेकर भविष्यवाणी बाजारों की जांच बढ़ रही है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 13 Dec 2026 10:11:00 +0000"
+      "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 14 Dec 2026 22:29:25 +0000"
     },
     {
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "summary": "Le protocole Hylo propose une prime de 10 % pour récupérer 90 % des 9,86 millions de dollars volés sur Solana après une faille exploitant le prix de hyloSOL.",
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "summary": "Un régulateur américain lance un système de licences pour les stablecoins sous de nouvelles règles fédérales, accordant des dérogations temporaires aux émetteurs existants.",
       "summaries": {
-        "fr": "Le protocole Hylo propose une prime de 10 % pour récupérer 90 % des 9,86 millions de dollars volés sur Solana après une faille exploitant le prix de hyloSOL.",
-        "en": "Hylo protocol offers a 10% bounty to recover 90% of the $9.86 million stolen in a Solana exploit involving hyloSOL price manipulation.",
-        "es": "El protocolo Hylo ofrece una recompensa del 10 % para recuperar el 90 % de los 9,86 millones de dólares robados en un exploit de Solana que manipuló el precio de hyloSOL.",
-        "de": "Das Hylo-Protokoll bietet eine 10%ige Belohnung an, um 90 % der 9,86 Millionen Dollar zurückzuerhalten, die durch eine Solana-Exploit mit hyloSOL-Preis-Manipulation gestohlen wurden.",
-        "pt-BR": "O protocolo Hylo oferece uma recompensa de 10 % para recuperar 90 % dos 9,86 milhões de dólares roubados em um exploit da Solana que manipulou o preço do hyloSOL.",
-        "hi": "हायलो प्रोटोकॉल ने सोलाना पर हुए 9.86 मिलियन डॉलर के शोषण के बाद हायलोसोल की कीमत में हेरफेर करने वाले हमलावर से 90% चोरी की गई राशि वापस पाने के लिए 10% इनाम की पेशकश की है।"
+        "fr": "Un régulateur américain lance un système de licences pour les stablecoins sous de nouvelles règles fédérales, accordant des dérogations temporaires aux émetteurs existants.",
+        "en": "A US regulator begins stablecoin licensing under new federal rules, granting temporary waivers to existing issuers.",
+        "es": "Un regulador estadounidense inicia la concesión de licencias para stablecoins bajo nuevas reglas federales, otorgando exenciones temporales a emisores existentes.",
+        "de": "Eine US-Aufsichtsbehörde startet die Lizenzvergabe für Stablecoins unter neuen Bundesvorschriften und gewährt bestehenden Emittenten vorübergehende Ausnahmen.",
+        "pt-BR": "Um regulador dos EUA inicia o licenciamento de stablecoins sob novas regras federais, concedendo isenções temporárias a emissores existentes.",
+        "hi": "अमेरिकी नियामक ने नए संघीय नियमों के तहत स्टेबलकॉइन लाइसेंसिंग शुरू की, मौजूदा जारीकर्ताओं को अस्थायी छूट दी।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 13 Dec 2026 07:07:00 +0000"
+      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 14 Dec 2026 21:51:41 +0000"
     },
     {
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "summary": "Le PDG de Coinbase, Brian Armstrong, affirme que les cryptomonnaies deviendront la monnaie privilégiée des intelligences artificielles grâce à leurs preuves mathématiques et garanties supérieures aux monnaies fiduciaires.",
+      "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
+      "summary": "Un influenceur spécialisé dans le looksmaxxing avait promis de révéler l'identité de Satoshi Nakamoto, mais renonce finalement pour protéger sa famille des potentielles représailles.",
       "summaries": {
-        "fr": "Le PDG de Coinbase, Brian Armstrong, affirme que les cryptomonnaies deviendront la monnaie privilégiée des intelligences artificielles grâce à leurs preuves mathématiques et garanties supérieures aux monnaies fiduciaires.",
-        "en": "Coinbase CEO Brian Armstrong states that cryptocurrencies will become the preferred currency for AI due to their mathematical proofs and guarantees, which fiat currencies cannot provide.",
-        "es": "El CEO de Coinbase, Brian Armstrong, afirma que las criptomonedas se convertirán en la moneda preferida de la inteligencia artificial gracias a sus pruebas matemáticas y garantías superiores a las monedas fiduciarias.",
-        "de": "Coinbase-CEO Brian Armstrong erklärt, dass Kryptowährungen aufgrund ihrer mathematischen Beweise und Garantien, die Fiat-Währungen nicht bieten können, zur bevorzugten Währung für KI werden.",
-        "pt-BR": "O CEO da Coinbase, Brian Armstrong, afirma que as criptomoedas se tornarão a moeda preferida da inteligência artificial devido às suas provas matemáticas e garantias superiores às moedas fiduciárias.",
-        "hi": "कॉइनबेस के सीईओ ब्रायन आर्मस्ट्रांग का कहना है कि क्रिप्टोकरेंसी अपनी गणितीय प्रमाणिकता और गारंटी के कारण एआई की पसंदीदा मुद्रा बन जाएगी, जो फिएट मुद्राओं में संभव नहीं है।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sat, 12 Dec 2026 12:02:00 +0000"
-    },
-    {
-      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-      "summary": "Les signatures basées sur les hachages utilisent uniquement des fonctions de hachage pour résister aux attaques quantiques, et intéressent les développeurs de Zcash, Ethereum et Bitcoin.",
-      "summaries": {
-        "fr": "Les signatures basées sur les hachages utilisent uniquement des fonctions de hachage pour résister aux attaques quantiques, et intéressent les développeurs de Zcash, Ethereum et Bitcoin.",
-        "en": "Hash-based signatures use only hash functions to resist quantum attacks, attracting developers from Zcash, Ethereum, and Bitcoin.",
-        "es": "Las firmas basadas en hash utilizan solo funciones de hash para resistir ataques cuánticos, atrayendo a desarrolladores de Zcash, Ethereum y Bitcoin.",
-        "de": "Hash-basierte Signaturen nutzen ausschließlich Hash-Funktionen, um Quantenangriffen standzuhalten, und wecken das Interesse von Entwicklern bei Zcash, Ethereum und Bitcoin.",
-        "pt-BR": "Assinaturas baseadas em hash usam apenas funções de hash para resistir a ataques quânticos, atraindo desenvolvedores do Zcash, Ethereum e Bitcoin.",
-        "hi": "हैश-आधारित हस्ताक्षर केवल हैश फ़ंक्शंस का उपयोग करके क्वांटम हमलों का प्रतिरोध करते हैं, और Zcash, Ethereum और Bitcoin के डेवलपर्स को आकर्षित कर रहे हैं।"
+        "fr": "Un influenceur spécialisé dans le looksmaxxing avait promis de révéler l'identité de Satoshi Nakamoto, mais renonce finalement pour protéger sa famille des potentielles représailles.",
+        "en": "A looksmaxxing influencer who vowed to reveal Bitcoin’s creator now refuses to disclose the identity, citing family concerns over potential harassment.",
+        "es": "Un influencer de looksmaxxing prometió revelar al creador de Bitcoin, pero ahora se niega a hacerlo para proteger a su familia de posibles represalias.",
+        "de": "Ein Looksmaxxing-Influencer, der versprochen hatte, den Schöpfer von Bitcoin zu enthüllen, verweigert nun die Offenlegung, um seine Familie vor Belästigung zu schützen.",
+        "pt-BR": "Um influenciador de looksmaxxing prometeu revelar o criador do Bitcoin, mas agora se recusa a fazê-lo para proteger sua família de possíveis assédios.",
+        "hi": "एक लुक्समैक्सिंग इन्फ्लुएंसर ने बिटकॉइन के निर्माता की पहचान उजागर करने का वादा किया था, लेकिन अब वह परिवार की सुरक्षा के डर से नाम गुप्त रखने का फैसला किया है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "publishedAt": "Sun, 13 Dec 2026 15:01:03 +0000"
+      "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+      "publishedAt": "Mon, 14 Dec 2026 22:36:03 +0000"
     },
     {
-      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-      "summary": "Des modèles d'IA détectent des failles dans les codes crypto et la cryptographie, aidant les auditeurs mais risquant aussi d'être exploités par des attaquants.",
+      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+      "summary": "Les émetteurs de stablecoins ont cinq semaines pour déposer une demande de charte ou une dérogation auprès de l'OCC avant la date limite de conformité du GENIUS Act, fixée au 18 janvier.",
       "summaries": {
-        "fr": "Des modèles d'IA détectent des failles dans les codes crypto et la cryptographie, aidant les auditeurs mais risquant aussi d'être exploités par des attaquants.",
-        "en": "AI models are identifying vulnerabilities in crypto code and cryptography, assisting auditors while potentially enabling attackers to exploit weaknesses first.",
-        "es": "Modelos de IA están detectando fallos en el código cripto y la criptografía, ayudando a auditores pero también permitiendo que atacantes encuentren debilidades primero.",
-        "de": "KI-Modelle finden Schwachstellen in Krypto-Code und Kryptographie, was Auditoren hilft, aber auch Angreifern ermöglichen könnte, Schwachstellen zuerst auszunutzen.",
-        "pt-BR": "Modelos de IA estão encontrando falhas em códigos de cripto e criptografia, auxiliando auditores, mas também podendo ser usados por atacantes para explorar vulnerabilidades primeiro.",
-        "hi": "एआई मॉडल क्रिप्टो कोड और क्रिप्टोग्राफी में बग ढूंढ रहे हैं, जो ऑडिटर्स की मदद कर सकते हैं, लेकिन हमलावरों को कमजोरियों का फायदा उठाने में भी सक्षम बना सकते हैं।"
+        "fr": "Les émetteurs de stablecoins ont cinq semaines pour déposer une demande de charte ou une dérogation auprès de l'OCC avant la date limite de conformité du GENIUS Act, fixée au 18 janvier.",
+        "en": "Stablecoin issuers have five weeks to submit charter applications or waivers to the OCC before the GENIUS Act's January 18 compliance deadline.",
+        "es": "Los emisores de stablecoins tienen cinco semanas para presentar solicitudes de estatutos o exenciones ante la OCC antes de la fecha límite de cumplimiento del GENIUS Act, el 18 de enero.",
+        "de": "Stablecoin-Emittenten haben fünf Wochen Zeit, um vor der Compliance-Frist des GENIUS Act am 18. Januar eine Satzung oder Ausnahmen bei der OCC einzureichen.",
+        "pt-BR": "Emissores de stablecoins têm cinco semanas para apresentar pedidos de carta patente ou isenções ao OCC antes do prazo de conformidade do GENIUS Act, em 18 de janeiro.",
+        "hi": "स्टेबलकॉइन जारीकर्ताओं के पास जीनियस अधिनियम की 18 जनवरी की अनुपालन समय सीमा से पहले ओसीसी में चार्टर आवेदन या छूट दाखिल करने के लिए लगभग पाँच सप्ताह हैं।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-      "publishedAt": "Sat, 12 Dec 2026 15:01:03 +0000"
+      "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
+      "publishedAt": "Mon, 14 Dec 2026 22:09:44 +0000"
     },
     {
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "summary": "Le Bitcoin est tombé sous les 46 000 $ en raison du renforcement du dollar et des anticipations de hausses de taux de la Fed, tandis que des craintes liées à l'informatique quantique ont accentué la baisse.",
+      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+      "summary": "Bitmine a accumulé 7 578 ETH supplémentaires, atteignant 4,99 % de l'offre totale, s'approchant ainsi de la limite de 5 % fixée par Tom Lee, malgré la baisse de la valeur en dollars de son portefeuille.",
       "summaries": {
-        "fr": "Le Bitcoin est tombé sous les 46 000 $ en raison du renforcement du dollar et des anticipations de hausses de taux de la Fed, tandis que des craintes liées à l'informatique quantique ont accentué la baisse.",
-        "en": "Bitcoin slid below $46K as the dollar strengthened and Fed rate hike expectations weighed on crypto, with quantum computing fears exacerbating the selloff.",
-        "es": "Bitcoin cayó por debajo de los 46.000 $ debido al fortalecimiento del dólar y las expectativas de subidas de tipos de la Fed, mientras que el temor a la computación cuántica profundizó la caída.",
-        "de": "Bitcoin fiel unter 46.000 $, da der Dollar erstarkte und Zinserhöhungen der Fed die Krypto-Märkte belasteten, wobei Ängste vor Quantencomputing den Ausverkauf verstärkten.",
-        "pt-BR": "O Bitcoin caiu abaixo de US$ 46 mil devido ao fortalecimento do dólar e às expectativas de alta de juros pelo Fed, com temores sobre computação quântica agravando a queda.",
-        "hi": "डॉलर की मजबूती और फेड के ब्याज दरों में बढ़ोतरी की उम्मीदों के कारण बिटकॉइन 46,000 डॉलर से नीचे गिर गया, जबकि क्वांटम कंप्यूटिंग के डर ने बिकवाली को और बढ़ा दिया।"
+        "fr": "Bitmine a accumulé 7 578 ETH supplémentaires, atteignant 4,99 % de l'offre totale, s'approchant ainsi de la limite de 5 % fixée par Tom Lee, malgré la baisse de la valeur en dollars de son portefeuille.",
+        "en": "Bitmine added 7,578 ETH, reaching 4.99% of the total supply, nearing Tom Lee's 5% cap despite the declining dollar value of its holdings.",
+        "es": "Bitmine añadió 7.578 ETH, alcanzando el 4,99 % del suministro total, acercándose al límite del 5 % fijado por Tom Lee, a pesar de la caída del valor en dólares de su reserva.",
+        "de": "Bitmine hat 7.578 ETH hinzugefügt und hält nun 4,99 % des Gesamtangebots, womit es sich der von Tom Lee gesetzten 5 %-Grenze nähert, obwohl der Dollarwert der Bestände sinkt.",
+        "pt-BR": "Bitmine adicionou 7.578 ETH, alcançando 4,99% do suprimento total, aproximando-se do limite de 5% estabelecido por Tom Lee, apesar da queda no valor em dólar de suas reservas.",
+        "hi": "बिटमाइन ने 7,578 ईटीएच जोड़े, जिससे कुल आपूर्ति का 4.99% हो गया, टॉम ली द्वारा निर्धारित 5% की सीमा के करीब पहुँचते हुए, भले ही इसकी होल्डिंग्स का डॉलर मूल्य गिर रहा है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-      "publishedAt": "Fri, 11 Dec 2026 15:03:37 +0000"
+      "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+      "publishedAt": "Mon, 14 Dec 2026 19:36:04 +0000"
     },
     {
-      "title": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-      "summary": "Des législateurs ont critiqué Jensen Huang après une audition à huis clos, exprimant des inquiétudes sur la propriété des systèmes d'IA fournis par Nvidia à l'étranger.",
+      "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+      "summary": "Le PDG d'Anthropic consulte son cheval pour les décisions importantes, suscitant une vague de mèmes et un compte parodique populaire.",
       "summaries": {
-        "fr": "Des législateurs ont critiqué Jensen Huang après une audition à huis clos, exprimant des inquiétudes sur la propriété des systèmes d'IA fournis par Nvidia à l'étranger.",
-        "en": "Lawmakers criticized Jensen Huang after a classified hearing, expressing concerns over Nvidia's ownership of AI systems supplied overseas.",
-        "es": "Legisladores criticaron a Jensen Huang tras una audiencia a puerta cerrada, mostrando preocupación por la propiedad de los sistemas de IA que Nvidia suministra en el extranjero.",
-        "de": "Abgeordnete kritisierten Jensen Huang nach einer nichtöffentlichen Anhörung und äußerten Bedenken hinsichtlich des Eigentums an KI-Systemen, die Nvidia im Ausland liefert.",
-        "pt-BR": "Legisladores criticaram Jensen Huang após uma audiência fechada, expressando preocupações sobre a propriedade dos sistemas de IA que a Nvidia fornece no exterior.",
-        "hi": "गुप्त सुनवाई के बाद सांसदों ने जेन्सेन हुआंग की आलोचना की, और विदेशों में एनवीडिया द्वारा आपूर्ति किए गए एआई सिस्टम के स्वामित्व पर चिंता व्यक्त की।"
+        "fr": "Le PDG d'Anthropic consulte son cheval pour les décisions importantes, suscitant une vague de mèmes et un compte parodique populaire.",
+        "en": "Anthropic's CEO consults his horse for major decisions, sparking a surge of memes and a popular parody account.",
+        "es": "El CEO de Anthropic consulta a su caballo para decisiones importantes, generando una ola de memes y una cuenta paródica popular.",
+        "de": "Der CEO von Anthropic befragt sein Pferd bei wichtigen Entscheidungen, was eine Welle von Memes und einen beliebten Parodie-Account auslöste.",
+        "pt-BR": "O CEO da Anthropic consulta seu cavalo para decisões importantes, gerando uma onda de memes e uma conta paródia popular.",
+        "hi": "एंथ्रोपिक के सीईओ अपने घोड़े से बड़े फैसलों पर सलाह लेते हैं, जिससे मीम्स की लहर और एक लोकप्रिय पैरोडी अकाउंट बना है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
-      "publishedAt": "Fri, 11 Dec 2026 14:02:30 +0000"
-    },
-    {
-      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-      "summary": "Coinbase dévoile ses plans pour résister aux ordinateurs quantiques, tandis que les développeurs d'Ethereum accélèrent leurs efforts en sacrifiant d'autres fonctionnalités.",
-      "summaries": {
-        "fr": "Coinbase dévoile ses plans pour résister aux ordinateurs quantiques, tandis que les développeurs d'Ethereum accélèrent leurs efforts en sacrifiant d'autres fonctionnalités.",
-        "en": "Coinbase reveals its post-quantum resistance plans, while Ethereum developers accelerate efforts by deprioritizing other roadmap features.",
-        "es": "Coinbase revela sus planes para resistir a las computadoras cuánticas, mientras los desarrolladores de Ethereum aceleran esfuerzos sacrificando otras funciones.",
-        "de": "Coinbase stellt seine Pläne zur Quantenresistenz vor, während Ethereum-Entwickler andere Roadmap-Features opfern, um die Quantenresistenz schneller voranzutreiben.",
-        "pt-BR": "Coinbase detalha seus planos para resistência pós-quântica, enquanto desenvolvedores do Ethereum aceleram esforços sacrificando outras funcionalidades.",
-        "hi": "कॉइनबेस ने क्वांटम कंप्यूटरों से सुरक्षा के लिए अपने योजनाओं का विवरण साझा किया, जबकि एथेरियम के डेवलपर्स ने अन्य फीचर्स को स्थगित कर क्वांटम सुरक्षा को तेजी से आगे बढ़ाया।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-      "publishedAt": "Fri, 11 Dec 2026 13:33:44 +0000"
+      "url": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
+      "publishedAt": "Mon, 14 Dec 2026 19:09:41 +0000"
     }
   ]
 }
