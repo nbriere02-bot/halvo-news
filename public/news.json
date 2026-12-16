@@ -1,35 +1,20 @@
 {
-  "generatedAt": "15/12/2026 03:21 UTC",
+  "generatedAt": "16/12/2026 02:52 UTC",
   "items": [
     {
-      "title": "US states sue to block CFTC’s new prediction market rule",
-      "summary": "24 États américains poursuivent la CFTC pour bloquer une nouvelle règle sur les marchés de prédiction, craignant qu’elle ne contourne les lois locales sur les paris sportifs.",
+      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+      "summary": "Un développeur Ethereum estime que la migration vers des portefeuilles résistants aux ordinateurs quantiques présente des risques, comme la perte d'accès aux comptes.",
       "summaries": {
-        "fr": "24 États américains poursuivent la CFTC pour bloquer une nouvelle règle sur les marchés de prédiction, craignant qu’elle ne contourne les lois locales sur les paris sportifs.",
-        "en": "24 US states are suing the CFTC to block a new prediction market rule, fearing it could bypass state gambling laws for sports betting.",
-        "es": "24 estados de EE.UU. demandan a la CFTC para bloquear una nueva norma sobre mercados de predicción, temiendo que eluda las leyes estatales de apuestas deportivas.",
-        "de": "24 US-Bundesstaaten klagen gegen die CFTC, um eine neue Regel für Vorhersagemärkte zu blockieren, da sie befürchten, dass diese staatliche Glücksspielgesetze für Sportwetten umgeht.",
-        "pt-BR": "24 estados dos EUA processam a CFTC para bloquear uma nova regra sobre mercados de previsão, temendo que ela permita contornar leis estaduais de apostas esportivas.",
-        "hi": "24 अमेरिकी राज्यों ने सीएफटीसी के नए भविष्यवाणी बाजार नियम को रोकने के लिए मुकदमा दायर किया है, क्योंकि उन्हें डर है कि यह खेल सट्टेबाजी के लिए राज्य के जुआ कानूनों को दरकिनार कर सकता है।"
+        "fr": "Un développeur Ethereum estime que la migration vers des portefeuilles résistants aux ordinateurs quantiques présente des risques, comme la perte d'accès aux comptes.",
+        "en": "An Ethereum developer states that migrating to quantum-resistant wallets poses risks, including potential account lockouts.",
+        "es": "Un desarrollador de Ethereum afirma que migrar a billeteras resistentes a la computación cuántica conlleva riesgos, como quedar bloqueado de las cuentas.",
+        "de": "Ein Ethereum-Entwickler erklärt, dass die Migration zu quantensicheren Wallets Risiken birgt, darunter den möglichen Verlust des Zugangs zu Konten.",
+        "pt-BR": "Um desenvolvedor da Ethereum afirma que migrar para carteiras resistentes a computadores quânticos envolve riscos, como ficar bloqueado fora das contas.",
+        "hi": "एथेरियम के एक डेवलपर का कहना है कि क्वांटम-सुरक्षित वॉलेट्स में जाने से जोखिम होता है, जिसमें खातों से बाहर होने का खतरा शामिल है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Tue, 15 Dec 2026 01:43:07 +0000"
-    },
-    {
-      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
-      "summary": "Trezor alerte ses utilisateurs après une fuite de données supplémentaire chez Skladon, touchant 114 000 clients, et met en garde contre des tentatives de phishing et des risques pour la sécurité physique.",
-      "summaries": {
-        "fr": "Trezor alerte ses utilisateurs après une fuite de données supplémentaire chez Skladon, touchant 114 000 clients, et met en garde contre des tentatives de phishing et des risques pour la sécurité physique.",
-        "en": "Trezor warns users of additional data leaks from Skladon affecting 114,000 customers, urging caution against phishing and potential physical security risks.",
-        "es": "Trezor advierte a sus usuarios sobre una nueva filtración de datos en Skladon que afecta a 114.000 clientes, alertando sobre phishing y riesgos para la seguridad física.",
-        "de": "Trezor warnt Nutzer vor einem weiteren Datenleck bei Skladon, das 114.000 Kunden betrifft, und rät zu Vorsicht vor Phishing und physischen Sicherheitsrisiken.",
-        "pt-BR": "Trezor alerta usuários sobre novo vazamento de dados na Skladon, afetando 114 mil clientes, e adverte sobre riscos de phishing e segurança física.",
-        "hi": "ट्रेज़र ने स्क्लैडन से अतिरिक्त डेटा लीक की चेतावनी दी है, जिससे 114,000 ग्राहक प्रभावित हुए हैं, और फ़िशिंग तथा भौतिक सुरक्षा जोखिमों के प्रति सावधानी बरतने को कहा है।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 14 Dec 2026 23:39:02 +0000"
+      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Wed, 16 Dec 2026 01:55:33 +0000"
     },
     {
       "title": "Here’s what happened in crypto today",
@@ -44,97 +29,127 @@
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 14 Dec 2026 22:52:54 +0000"
+      "publishedAt": "Tue, 15 Dec 2026 22:31:49 +0000"
     },
     {
-      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-      "summary": "La plus haute cour du Massachusetts maintient l'interdiction des contrats sportifs de Kalshi, dans un contexte de contrôle accru des marchés de prédiction pour la protection des consommateurs.",
+      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "summary": "Des bitcoins inactifs depuis 15 ans sont déplacés à un rythme record, dans un contexte de migration vers des adresses plus sécurisées contre les attaques cryptographiques.",
       "summaries": {
-        "fr": "La plus haute cour du Massachusetts maintient l'interdiction des contrats sportifs de Kalshi, dans un contexte de contrôle accru des marchés de prédiction pour la protection des consommateurs.",
-        "en": "Massachusetts' top court upholds the ban on Kalshi's sports contracts amid increased scrutiny of prediction markets over consumer protection concerns.",
-        "es": "El máximo tribunal de Massachusetts mantiene la prohibición de los contratos deportivos de Kalshi, en un contexto de mayor escrutinio sobre los mercados de predicción y la protección al consumidor.",
-        "de": "Das höchste Gericht von Massachusetts bestätigt das Verbot von Kalshis Sportverträgen, während Vorhersagemärkte aufgrund von Verbraucherschutzbedenken stärker unter die Lupe genommen werden.",
-        "pt-BR": "O tribunal superior de Massachusetts mantém a proibição dos contratos esportivos da Kalshi, em meio a um maior escrutínio sobre mercados de previsão e proteção ao consumidor.",
-        "hi": "मैसाचुसेट्स की सर्वोच्च अदालत ने कल्शी के खेल अनुबंधों पर प्रतिबंध को बरकरार रखा है, जबकि उपभोक्ता संरक्षण को लेकर भविष्यवाणी बाजारों की जांच बढ़ रही है।"
+        "fr": "Des bitcoins inactifs depuis 15 ans sont déplacés à un rythme record, dans un contexte de migration vers des adresses plus sécurisées contre les attaques cryptographiques.",
+        "en": "Bitcoins dormant for 15 years are being moved at a record pace, as part of a broader shift to addresses with reduced exposure to cryptographic attacks.",
+        "es": "Bitcoins inactivos durante 15 años se están moviendo a un ritmo récord, en el marco de una migración hacia direcciones con menor exposición a ataques criptográficos.",
+        "de": "Bitcoins, die seit 15 Jahren inaktiv waren, werden in Rekordgeschwindigkeit bewegt, während Münzen auf Adressen mit geringerem Risiko kryptografischer Angriffe übertragen werden.",
+        "pt-BR": "Bitcoins inativos há 15 anos estão sendo movidos em ritmo recorde, em meio a uma migração para endereços com menor exposição a ataques criptográficos.",
+        "hi": "१५ साल से निष्क्रिय बिटकॉइन रिकॉर्ड गति से स्थानांतरित हो रहे हैं, क्योंकि संभावित क्रिप्टोग्राफिक हमलों से बचने के लिए पतों पर माइग्रेशन हो रहा है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 14 Dec 2026 22:29:25 +0000"
+      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 15 Dec 2026 22:02:20 +0000"
     },
     {
-      "title": "US regulator kicks off stablecoin licensing under new federal rules",
-      "summary": "Un régulateur américain lance un système de licences pour les stablecoins sous de nouvelles règles fédérales, accordant des dérogations temporaires aux émetteurs existants.",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "summary": "WisdomTree obtient une exemption de la SEC pour des parts d'ETF tokenisées, facilitant de nouveaux canaux de négociation et de règlement pour l'industrie des ETF américains sans créer de fonds distincts.",
       "summaries": {
-        "fr": "Un régulateur américain lance un système de licences pour les stablecoins sous de nouvelles règles fédérales, accordant des dérogations temporaires aux émetteurs existants.",
-        "en": "A US regulator begins stablecoin licensing under new federal rules, granting temporary waivers to existing issuers.",
-        "es": "Un regulador estadounidense inicia la concesión de licencias para stablecoins bajo nuevas reglas federales, otorgando exenciones temporales a emisores existentes.",
-        "de": "Eine US-Aufsichtsbehörde startet die Lizenzvergabe für Stablecoins unter neuen Bundesvorschriften und gewährt bestehenden Emittenten vorübergehende Ausnahmen.",
-        "pt-BR": "Um regulador dos EUA inicia o licenciamento de stablecoins sob novas regras federais, concedendo isenções temporárias a emissores existentes.",
-        "hi": "अमेरिकी नियामक ने नए संघीय नियमों के तहत स्टेबलकॉइन लाइसेंसिंग शुरू की, मौजूदा जारीकर्ताओं को अस्थायी छूट दी।"
+        "fr": "WisdomTree obtient une exemption de la SEC pour des parts d'ETF tokenisées, facilitant de nouveaux canaux de négociation et de règlement pour l'industrie des ETF américains sans créer de fonds distincts.",
+        "en": "WisdomTree secures SEC relief for tokenized ETF shares, enabling new trading and settlement channels for the $16 trillion US ETF industry without requiring separate funds.",
+        "es": "WisdomTree obtiene alivio regulatorio de la SEC para acciones de ETF tokenizadas, permitiendo nuevos canales de negociación y liquidación para la industria de ETF de EE.UU. sin crear fondos separados.",
+        "de": "WisdomTree erhält SEC-Erleichterungen für tokenisierte ETF-Anteile, was neue Handels- und Abwicklungswege für die 16 Billionen Dollar schwere US-ETF-Branche ermöglicht, ohne separate Fonds zu erfordern.",
+        "pt-BR": "WisdomTree obtém alívio regulatório da SEC para cotas de ETF tokenizadas, possibilitando novos canais de negociação e liquidação para a indústria de ETFs dos EUA sem exigir fundos separados.",
+        "hi": "विस्डमट्री ने टोकनाइज़्ड ईटीएफ शेयर्स के लिए एसईसी से राहत प्राप्त की, जिससे 16 ट्रिलियन डॉलर के अमेरिकी ईटीएफ उद्योग के लिए नए ट्रेडिंग और सेटलमेंट चैनल सक्षम हुए बिना अलग फंड बनाने की आवश्यकता नहीं होगी।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Mon, 14 Dec 2026 21:51:41 +0000"
+      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 15 Dec 2026 21:47:40 +0000"
     },
     {
-      "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-      "summary": "Un influenceur spécialisé dans le looksmaxxing avait promis de révéler l'identité de Satoshi Nakamoto, mais renonce finalement pour protéger sa famille des potentielles représailles.",
+      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+      "summary": "Une proposition sur Aave vise à suspendre l'emprunt de quatre tokens, dont LINK et GNO, pour réduire les risques de dette irrécouvrable.",
       "summaries": {
-        "fr": "Un influenceur spécialisé dans le looksmaxxing avait promis de révéler l'identité de Satoshi Nakamoto, mais renonce finalement pour protéger sa famille des potentielles représailles.",
-        "en": "A looksmaxxing influencer who vowed to reveal Bitcoin’s creator now refuses to disclose the identity, citing family concerns over potential harassment.",
-        "es": "Un influencer de looksmaxxing prometió revelar al creador de Bitcoin, pero ahora se niega a hacerlo para proteger a su familia de posibles represalias.",
-        "de": "Ein Looksmaxxing-Influencer, der versprochen hatte, den Schöpfer von Bitcoin zu enthüllen, verweigert nun die Offenlegung, um seine Familie vor Belästigung zu schützen.",
-        "pt-BR": "Um influenciador de looksmaxxing prometeu revelar o criador do Bitcoin, mas agora se recusa a fazê-lo para proteger sua família de possíveis assédios.",
-        "hi": "एक लुक्समैक्सिंग इन्फ्लुएंसर ने बिटकॉइन के निर्माता की पहचान उजागर करने का वादा किया था, लेकिन अब वह परिवार की सुरक्षा के डर से नाम गुप्त रखने का फैसला किया है।"
+        "fr": "Une proposition sur Aave vise à suspendre l'emprunt de quatre tokens, dont LINK et GNO, pour réduire les risques de dette irrécouvrable.",
+        "en": "An Aave proposal seeks to halt borrowing for four tokens, including LINK and GNO, to mitigate bad debt risks.",
+        "es": "Una propuesta en Aave busca suspender el préstamo de cuatro tokens, incluyendo LINK y GNO, para reducir riesgos de deuda incobrable.",
+        "de": "Ein Vorschlag bei Aave zielt darauf ab, die Kreditaufnahme für vier Token, darunter LINK und GNO, einzustellen, um das Risiko von Forderungsausfällen zu begrenzen.",
+        "pt-BR": "Uma proposta no Aave busca suspender empréstimos de quatro tokens, incluindo LINK e GNO, para reduzir riscos de inadimplência.",
+        "hi": "आवे में एक प्रस्ताव चार टोकन, जिनमें LINK और GNO शामिल हैं, के उधार को रोकने का प्रयास कर रहा है ताकि खराब कर्ज के जोखिम को कम किया जा सके।"
       },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
-      "publishedAt": "Mon, 14 Dec 2026 22:36:03 +0000"
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Tue, 15 Dec 2026 21:10:26 +0000"
     },
     {
-      "title": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
-      "summary": "Les émetteurs de stablecoins ont cinq semaines pour déposer une demande de charte ou une dérogation auprès de l'OCC avant la date limite de conformité du GENIUS Act, fixée au 18 janvier.",
+      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+      "summary": "Un streamer populaire crée un jeu Roblox en hurlant sur des agents IA, illustrant une approche chaotique du développement assisté par IA.",
       "summaries": {
-        "fr": "Les émetteurs de stablecoins ont cinq semaines pour déposer une demande de charte ou une dérogation auprès de l'OCC avant la date limite de conformité du GENIUS Act, fixée au 18 janvier.",
-        "en": "Stablecoin issuers have five weeks to submit charter applications or waivers to the OCC before the GENIUS Act's January 18 compliance deadline.",
-        "es": "Los emisores de stablecoins tienen cinco semanas para presentar solicitudes de estatutos o exenciones ante la OCC antes de la fecha límite de cumplimiento del GENIUS Act, el 18 de enero.",
-        "de": "Stablecoin-Emittenten haben fünf Wochen Zeit, um vor der Compliance-Frist des GENIUS Act am 18. Januar eine Satzung oder Ausnahmen bei der OCC einzureichen.",
-        "pt-BR": "Emissores de stablecoins têm cinco semanas para apresentar pedidos de carta patente ou isenções ao OCC antes do prazo de conformidade do GENIUS Act, em 18 de janeiro.",
-        "hi": "स्टेबलकॉइन जारीकर्ताओं के पास जीनियस अधिनियम की 18 जनवरी की अनुपालन समय सीमा से पहले ओसीसी में चार्टर आवेदन या छूट दाखिल करने के लिए लगभग पाँच सप्ताह हैं।"
+        "fr": "Un streamer populaire crée un jeu Roblox en hurlant sur des agents IA, illustrant une approche chaotique du développement assisté par IA.",
+        "en": "A popular streamer builds a Roblox game by shouting at AI agents, showcasing a chaotic approach to AI-assisted development.",
+        "es": "Un streamer popular crea un juego de Roblox gritando a agentes de IA, mostrando un enfoque caótico del desarrollo asistido por IA.",
+        "de": "Ein bekannter Streamer entwickelt ein Roblox-Spiel, indem er AI-Agenten anschreit, was einen chaotischen Ansatz für KI-gestützte Entwicklung zeigt.",
+        "pt-BR": "Um streamer popular cria um jogo no Roblox gritando com agentes de IA, demonstrando uma abordagem caótica para o desenvolvimento assistido por IA.",
+        "hi": "एक प्रसिद्ध स्ट्रीमर रोब्लॉक्स गेम बनाते समय एआई एजेंट्स पर चिल्लाकर एक अराजक एआई-सहायता प्राप्त विकास का प्रदर्शन कर रहा है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors",
-      "publishedAt": "Mon, 14 Dec 2026 22:09:44 +0000"
+      "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
+      "publishedAt": "Tue, 15 Dec 2026 22:32:00 +0000"
     },
     {
-      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-      "summary": "Bitmine a accumulé 7 578 ETH supplémentaires, atteignant 4,99 % de l'offre totale, s'approchant ainsi de la limite de 5 % fixée par Tom Lee, malgré la baisse de la valeur en dollars de son portefeuille.",
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+      "summary": "La Fondation Zcash a lancé Zebra 8.0.0, préparant une mise à niveau du réseau pour intégrer des signatures résistantes aux ordinateurs quantiques pour les paiements transparents et commencer à retirer l'ancien pool de confidentialité Sapling.",
       "summaries": {
-        "fr": "Bitmine a accumulé 7 578 ETH supplémentaires, atteignant 4,99 % de l'offre totale, s'approchant ainsi de la limite de 5 % fixée par Tom Lee, malgré la baisse de la valeur en dollars de son portefeuille.",
-        "en": "Bitmine added 7,578 ETH, reaching 4.99% of the total supply, nearing Tom Lee's 5% cap despite the declining dollar value of its holdings.",
-        "es": "Bitmine añadió 7.578 ETH, alcanzando el 4,99 % del suministro total, acercándose al límite del 5 % fijado por Tom Lee, a pesar de la caída del valor en dólares de su reserva.",
-        "de": "Bitmine hat 7.578 ETH hinzugefügt und hält nun 4,99 % des Gesamtangebots, womit es sich der von Tom Lee gesetzten 5 %-Grenze nähert, obwohl der Dollarwert der Bestände sinkt.",
-        "pt-BR": "Bitmine adicionou 7.578 ETH, alcançando 4,99% do suprimento total, aproximando-se do limite de 5% estabelecido por Tom Lee, apesar da queda no valor em dólar de suas reservas.",
-        "hi": "बिटमाइन ने 7,578 ईटीएच जोड़े, जिससे कुल आपूर्ति का 4.99% हो गया, टॉम ली द्वारा निर्धारित 5% की सीमा के करीब पहुँचते हुए, भले ही इसकी होल्डिंग्स का डॉलर मूल्य गिर रहा है।"
+        "fr": "La Fondation Zcash a lancé Zebra 8.0.0, préparant une mise à niveau du réseau pour intégrer des signatures résistantes aux ordinateurs quantiques pour les paiements transparents et commencer à retirer l'ancien pool de confidentialité Sapling.",
+        "en": "The Zcash Foundation released Zebra 8.0.0, preparing a network upgrade to introduce quantum-resistant signatures for transparent payments and begin phasing out the older Sapling shielded privacy pool.",
+        "es": "La Fundación Zcash lanzó Zebra 8.0.0, preparando una actualización de la red para introducir firmas resistentes a la computación cuántica en pagos transparentes y comenzar a retirar el antiguo grupo de privacidad blindado Sapling.",
+        "de": "Die Zcash Foundation hat Zebra 8.0.0 veröffentlicht und bereitet ein Netzwerk-Upgrade vor, das quantenresistente Signaturen für transparente Zahlungen einführt und den älteren Sapling-Privatsphäre-Pool schrittweise abschaltet.",
+        "pt-BR": "A Fundação Zcash lançou o Zebra 8.0.0, preparando uma atualização de rede para introduzir assinaturas resistentes a computadores quânticos em pagamentos transparentes e começar a desativar o antigo pool de privacidade blindado Sapling.",
+        "hi": "ज़ैकैश फाउंडेशन ने ज़ेब्रा 8.0.0 जारी किया, जो नेटवर्क अपग्रेड की तैयारी कर रहा है ताकि पारदर्शी भुगतानों के लिए क्वांटम-प्रतिरोधी हस्ताक्षर पेश किए जा सकें और पुराने सैपलिंग शील्डेड प्राइवेसी पूल को हटाना शुरू किया जा सके।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-      "publishedAt": "Mon, 14 Dec 2026 19:36:04 +0000"
+      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
+      "publishedAt": "Tue, 15 Dec 2026 20:46:03 +0000"
     },
     {
-      "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-      "summary": "Le PDG d'Anthropic consulte son cheval pour les décisions importantes, suscitant une vague de mèmes et un compte parodique populaire.",
+      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+      "summary": "Nvidia suspend ses livraisons de puces IA autorisées vers la Chine, remettant en cause des milliards de dollars de ventes potentielles avant une audition gouvernementale américaine.",
       "summaries": {
-        "fr": "Le PDG d'Anthropic consulte son cheval pour les décisions importantes, suscitant une vague de mèmes et un compte parodique populaire.",
-        "en": "Anthropic's CEO consults his horse for major decisions, sparking a surge of memes and a popular parody account.",
-        "es": "El CEO de Anthropic consulta a su caballo para decisiones importantes, generando una ola de memes y una cuenta paródica popular.",
-        "de": "Der CEO von Anthropic befragt sein Pferd bei wichtigen Entscheidungen, was eine Welle von Memes und einen beliebten Parodie-Account auslöste.",
-        "pt-BR": "O CEO da Anthropic consulta seu cavalo para decisões importantes, gerando uma onda de memes e uma conta paródia popular.",
-        "hi": "एंथ्रोपिक के सीईओ अपने घोड़े से बड़े फैसलों पर सलाह लेते हैं, जिससे मीम्स की लहर और एक लोकप्रिय पैरोडी अकाउंट बना है।"
+        "fr": "Nvidia suspend ses livraisons de puces IA autorisées vers la Chine, remettant en cause des milliards de dollars de ventes potentielles avant une audition gouvernementale américaine.",
+        "en": "Nvidia halts shipments of legally permitted AI chips to China, jeopardizing billions in potential sales ahead of a U.S. government hearing.",
+        "es": "Nvidia detiene el envío de chips de IA permitidos a China, poniendo en riesgo miles de millones en ventas potenciales antes de una audiencia gubernamental estadounidense.",
+        "de": "Nvidia stoppt Lieferungen legal zugelassener KI-Chips nach China und gefährdet damit Milliarden an potenziellen Verkäufen vor einer US-Regierungsanhörung.",
+        "pt-BR": "A Nvidia suspende o envio de chips de IA permitidos para a China, colocando em risco bilhões em vendas potenciais antes de uma audiência governamental nos EUA.",
+        "hi": "न्विडिया ने चीन को कानूनी रूप से बेचने योग्य एआई चिप्स की शिपमेंट रोक दी है, जिससे अरबों डॉलर की संभावित बिक्री पर सवाल उठ रहे हैं, इससे पहले कि अमेरिकी सरकार की सुनवाई हो।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-      "publishedAt": "Mon, 14 Dec 2026 19:09:41 +0000"
+      "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+      "publishedAt": "Tue, 15 Dec 2026 20:26:28 +0000"
+    },
+    {
+      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+      "summary": "Les actions d'Anthropic atteignent un nouveau sommet après un accord de 1,9 milliard de dollars pour un centre de données en Australie, stimulées par la demande en calcul et des prévisions optimistes.",
+      "summaries": {
+        "fr": "Les actions d'Anthropic atteignent un nouveau sommet après un accord de 1,9 milliard de dollars pour un centre de données en Australie, stimulées par la demande en calcul et des prévisions optimistes.",
+        "en": "Anthropic shares reach a new high after securing a $1.9 billion data center deal in Australia, driven by computing demand and bullish forecasts.",
+        "es": "Las acciones de Anthropic alcanzan un nuevo máximo tras asegurar un acuerdo de 1.900 millones de dólares para un centro de datos en Australia, impulsadas por la demanda de computación y previsiones optimistas.",
+        "de": "Anthropic-Aktien erreichen ein neues Hoch nach einem 1,9-Milliarden-Dollar-Deal für ein Rechenzentrum in Australien, angetrieben durch Rechenleistungsnachfrage und optimistische Prognosen.",
+        "pt-BR": "As ações da Anthropic atingem nova máxima após fechar um acordo de US$ 1,9 bilhão para um data center na Austrália, impulsionadas pela demanda por computação e previsões otimistas.",
+        "hi": "एंथ्रोपिक के शेयरों ने ऑस्ट्रेलिया में 1.9 बिलियन डॉलर के डेटा सेंटर सौदे के बाद नई ऊँचाई छुई, कंप्यूटिंग मांग और सकारात्मक पूर्वानुमानों से प्रेरित होकर।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+      "publishedAt": "Tue, 15 Dec 2026 19:16:03 +0000"
+    },
+    {
+      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+      "summary": "La SEC a autorisé WisdomTree à émettre des parts de fonds sous forme tokenisée, convertibles à parité avec les parts traditionnelles, via une lettre de non-action inédite.",
+      "summaries": {
+        "fr": "La SEC a autorisé WisdomTree à émettre des parts de fonds sous forme tokenisée, convertibles à parité avec les parts traditionnelles, via une lettre de non-action inédite.",
+        "en": "The SEC allowed WisdomTree to issue fund shares in tokenized form, convertible one-for-one with traditional shares, through a first-of-its-kind no-action letter.",
+        "es": "La SEC permitió a WisdomTree emitir acciones de fondos en forma tokenizada, convertibles uno a uno con las acciones tradicionales, mediante una carta de no acción sin precedentes.",
+        "de": "Die SEC hat WisdomTree durch einen beispiellosen No-Action-Brief erlaubt, Fondsanteile in tokenisierter Form auszugeben, die eins zu eins in traditionelle Anteile umwandelbar sind.",
+        "pt-BR": "A SEC autorizou a WisdomTree a emitir cotas de fundo em forma tokenizada, conversíveis um para um com cotas tradicionais, por meio de uma carta de não ação inédita.",
+        "hi": "एसईसी ने विस्डमट्री को एक अभूतपूर्व नो-एक्शन लेटर के माध्यम से फंड शेयरों को टोकनाइज्ड रूप में जारी करने की अनुमति दी, जो पारंपरिक शेयरों के साथ एक-से-एक परिवर्तनीय हैं।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "publishedAt": "Tue, 15 Dec 2026 18:46:03 +0000"
     }
   ]
 }
