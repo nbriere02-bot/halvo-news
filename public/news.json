@@ -1,21 +1,6 @@
 {
-  "generatedAt": "16/12/2026 17:51 UTC",
+  "generatedAt": "17/12/2026 14:04 UTC",
   "items": [
-    {
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "summary": "Le Bitcoin chute sous 43 000 $ après des retraits de 780 millions de dollars des ETF, dans un contexte de craintes de hausses de taux et de tensions commerciales.",
-      "summaries": {
-        "fr": "Le Bitcoin chute sous 43 000 $ après des retraits de 780 millions de dollars des ETF, dans un contexte de craintes de hausses de taux et de tensions commerciales.",
-        "en": "Bitcoin falls below $43K as ETFs see $780M in outflows amid rate hike fears and trade tensions.",
-        "es": "Bitcoin cae por debajo de los 43.000 $ tras retiros de 780 millones de dólares en ETFs, en medio de temores por alzas de tasas y tensiones comerciales.",
-        "de": "Bitcoin fällt unter 43.000 $, nachdem ETFs Abflüsse von 780 Millionen Dollar verzeichnen, begleitet von Zinserhöhungsängsten und Handelskonflikten.",
-        "pt-BR": "Bitcoin cai abaixo de US$ 43 mil após saques de US$ 780 milhões em ETFs, em meio a temores de alta de juros e tensões comerciais.",
-        "hi": "बिटकॉइन 43,000 डॉलर से नीचे गिरा, ईटीएफ से 780 मिलियन डॉलर की निकासी के बाद, ब्याज दरों में बढ़ोतरी और व्यापार तनाव की आशंकाओं के बीच।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 16:24:15 +0000"
-    },
     {
       "title": "Here’s what happened in crypto today",
       "summary": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
@@ -24,117 +9,147 @@
         "en": "Summary of daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3, and crypto regulation.",
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
-        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
-        "hi": "क्रिप्टोकरेंसी में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और नियमन पर प्रभाव डालने वाली दैनिक घटनाओं का सारांश।"
+        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulamentação de criptomoedas.",
+        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, DeFi, Web3 और क्रिप्टो नियमन पर प्रभाव डालने वाली दैनिक घटनाओं और रुझानों का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 13:44:09 +0000"
+      "publishedAt": "Thu, 17 Dec 2026 13:20:38 +0000"
     },
     {
-      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "summary": "La file d'attente de retrait de staking sur Ethereum atteint 1,52 million d'ETH, mais Figment indique que la mise à jour Glamsterdam pourrait réduire les délais de sortie de 26 jours à environ une semaine.",
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "summary": "Les ETF Bitcoin et Ether ont subi d'importants retraits en 2026, avec une reprise incertaine en 2027 en raison de fermetures attendues de produits.",
       "summaries": {
-        "fr": "La file d'attente de retrait de staking sur Ethereum atteint 1,52 million d'ETH, mais Figment indique que la mise à jour Glamsterdam pourrait réduire les délais de sortie de 26 jours à environ une semaine.",
-        "en": "Ethereum’s staking exit queue hits 1.52 million ETH, but Figment states the Glamsterdam upgrade may reduce exit wait times from 26 days to roughly a week.",
-        "es": "La cola de salida de staking de Ethereum alcanza 1,52 millones de ETH, pero Figment señala que la actualización Glamsterdam podría reducir los tiempos de espera de salida de 26 días a aproximadamente una semana.",
-        "de": "Die Ethereum-Staking-Ausgangswarteschlange erreicht 1,52 Millionen ETH, doch Figment erklärt, dass das Glamsterdam-Upgrade die Wartezeit für Ausstiege von 26 Tagen auf etwa eine Woche verkürzen könnte.",
-        "pt-BR": "A fila de saída de staking do Ethereum atinge 1,52 milhão de ETH, mas a Figment afirma que a atualização Glamsterdam pode reduzir o tempo de espera para saques de 26 dias para cerca de uma semana.",
-        "hi": "एथेरियम की स्टेकिंग निकासी कतार 1.52 मिलियन ETH तक पहुँच गई है, लेकिन फिगमेंट का कहना है कि ग्लैम्स्टर्डम अपग्रेड से निकासी का इंतजार 26 दिनों से घटकर लगभग एक सप्ताह हो सकता है।"
+        "fr": "Les ETF Bitcoin et Ether ont subi d'importants retraits en 2026, avec une reprise incertaine en 2027 en raison de fermetures attendues de produits.",
+        "en": "Bitcoin and Ether ETFs experienced significant outflows in 2026, with an uncertain recovery expected in 2027 due to anticipated product closures.",
+        "es": "Los ETF de Bitcoin y Ether sufrieron grandes retiros en 2026, con una recuperación incierta en 2027 debido a cierres esperados de productos.",
+        "de": "Bitcoin- und Ether-ETFs verzeichneten 2026 erhebliche Abflüsse, wobei für 2027 eine ungewisse Erholung aufgrund erwarteter Produktschließungen erwartet wird.",
+        "pt-BR": "ETFs de Bitcoin e Ether sofreram grandes saques em 2026, com uma recuperação incerta prevista para 2027 devido a fechamentos esperados de produtos.",
+        "hi": "2026 में बिटकॉइन और ईथर ईटीएफ में भारी निकासी हुई, और 2027 में उत्पाद बंद होने के कारण अनिश्चित सुधार की उम्मीद है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 13:15:00 +0000"
+      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 17 Dec 2026 13:13:17 +0000"
     },
     {
-      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-      "summary": "Un algorithme classique proposé ne menace pas immédiatement les clés privées de Bitcoin, mais pourrait remettre en question certaines hypothèses de sécurité.",
+      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "summary": "Un rapport de Birdeye révèle que les actions tokenisées ont été la classe d'actifs du monde réel à la croissance la plus rapide en 2026, boostées par les paires de trading avec les memecoins.",
       "summaries": {
-        "fr": "Un algorithme classique proposé ne menace pas immédiatement les clés privées de Bitcoin, mais pourrait remettre en question certaines hypothèses de sécurité.",
-        "en": "A proposed classical algorithm poses no immediate threat to Bitcoin private keys but could challenge long-standing security assumptions.",
-        "es": "Un algoritmo clásico propuesto no representa una amenaza inmediata para las claves privadas de Bitcoin, pero podría cuestionar supuestos de seguridad establecidos.",
-        "de": "Ein vorgeschlagener klassischer Algorithmus stellt keine unmittelbare Bedrohung für Bitcoin-Privatschlüssel dar, könnte jedoch langjährige Sicherheitsannahmen infrage stellen.",
-        "pt-BR": "Um algoritmo clássico proposto não representa uma ameaça imediata às chaves privadas do Bitcoin, mas pode desafiar suposições de segurança de longa data.",
-        "hi": "एक प्रस्तावित शास्त्रीय एल्गोरिदम बिटकॉइन की निजी कुंजियों के लिए तत्काल खतरा नहीं है, लेकिन दीर्घकालिक सुरक्षा मान्यताओं को चुनौती दे सकता है।"
+        "fr": "Un rapport de Birdeye révèle que les actions tokenisées ont été la classe d'actifs du monde réel à la croissance la plus rapide en 2026, boostées par les paires de trading avec les memecoins.",
+        "en": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, driven by memecoin trading pairs.",
+        "es": "Un informe de Birdeye señala que las acciones tokenizadas fueron la clase de activos del mundo real de más rápido crecimiento en 2026, impulsadas por pares de trading con memecoins.",
+        "de": "Ein Birdeye-Bericht zeigt, dass tokenisierte Aktien 2026 die am schnellsten wachsende Asset-Klasse im realen Sektor waren, angetrieben durch Memecoin-Handelspaare.",
+        "pt-BR": "Um relatório da Birdeye revelou que as ações tokenizadas foram a classe de ativos do mundo real com crescimento mais rápido em 2026, impulsionadas por pares de negociação com memecoins.",
+        "hi": "बिरडआई की एक रिपोर्ट के अनुसार, 2026 में टोकनाइज्ड स्टॉक्स वास्तविक दुनिया की संपत्तियों में सबसे तेजी से बढ़ने वाली एसेट क्लास रही, जिसे मीमकॉइन ट्रेडिंग पेयर्स ने बढ़ावा दिया।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 13:05:34 +0000"
+      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 17 Dec 2026 13:00:00 +0000"
     },
     {
-      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
-      "summary": "ZKsync a voté pour supprimer l'approbation obligatoire des détenteurs de tokens lors des mises à jour du protocole, dans le cadre d'une refonte de sa gouvernance en novembre.",
+      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+      "summary": "Fireblocks affirme que son outil de sécurité a empêché le vol potentiel de 500 millions de dollars en cryptomonnaies, détectant des outils d'attaque basés sur l'IA dans plus de la moitié des incidents de compromission de clés API depuis septembre.",
       "summaries": {
-        "fr": "ZKsync a voté pour supprimer l'approbation obligatoire des détenteurs de tokens lors des mises à jour du protocole, dans le cadre d'une refonte de sa gouvernance en novembre.",
-        "en": "ZKsync voted to end mandatory tokenholder approval for protocol upgrades as part of a November governance overhaul.",
-        "es": "ZKsync votó para eliminar la aprobación obligatoria de los titulares de tokens en las actualizaciones del protocolo, como parte de una revisión de gobernanza en noviembre.",
-        "de": "ZKsync hat beschlossen, die verpflichtende Zustimmung der Token-Inhaber für Protokoll-Upgrades abzuschaffen, im Rahmen einer Governance-Überarbeitung im November.",
-        "pt-BR": "ZKsync votou para encerrar a aprovação obrigatória dos detentores de tokens para atualizações do protocolo, como parte de uma reformulação de governança em novembro.",
-        "hi": "ज़ेडकेसिंक ने नवंबर में गवर्नेंस ओवरहाल के हिस्से के रूप में प्रोटोकॉल अपग्रेड के लिए टोकनधारकों की अनिवार्य मंजूरी को समाप्त करने के लिए मतदान किया।"
+        "fr": "Fireblocks affirme que son outil de sécurité a empêché le vol potentiel de 500 millions de dollars en cryptomonnaies, détectant des outils d'attaque basés sur l'IA dans plus de la moitié des incidents de compromission de clés API depuis septembre.",
+        "en": "Fireblocks claims its security tool prevented $500 million in potential crypto theft, detecting AI-powered attack tools in over half of API key compromise incidents since September.",
+        "es": "Fireblocks afirma que su herramienta de seguridad evitó el robo potencial de 500 millones de dólares en criptomonedas, detectando herramientas de ataque con IA en más de la mitad de los incidentes de compromiso de claves API desde septiembre.",
+        "de": "Fireblocks behauptet, dass sein Sicherheitstool potenzielle Kryptodiebstähle im Wert von 500 Millionen Dollar verhindert hat, wobei seit September in über der Hälfte der Vorfälle kompromittierter API-Schlüssel KI-gestützte Angriffswerkzeuge entdeckt wurden.",
+        "pt-BR": "A Fireblocks afirma que sua ferramenta de segurança evitou o roubo potencial de US$ 500 milhões em criptomoedas, detectando ferramentas de ataque baseadas em IA em mais da metade dos incidentes de comprometimento de chaves API desde setembro.",
+        "hi": "फ़ायरब्लॉक्स का दावा है कि उसके सुरक्षा उपकरण ने सितंबर से अब तक एपीआई कुंजी समझौता घटनाओं में से आधे से अधिक में एआई-संचालित हमले के उपकरणों का पता लगाते हुए 50 करोड़ डॉलर के संभावित क्रिप्टो चोरी को रोका है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 16 Dec 2026 10:26:07 +0000"
+      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 17 Dec 2026 12:30:46 +0000"
     },
     {
-      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-      "summary": "Le Bitcoin approche ses plus bas de décembre en raison des retraits des ETF et des anticipations de hausses de taux, avec un risque de chute sous les 40 000 $ d’ici fin d’année.",
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "summary": "Le cofondateur de Solana propose d'intégrer une finalité de bloc résistante aux ordinateurs quantiques d'ici le premier trimestre 2027, sans modifier la signature des transactions des utilisateurs.",
       "summaries": {
-        "fr": "Le Bitcoin approche ses plus bas de décembre en raison des retraits des ETF et des anticipations de hausses de taux, avec un risque de chute sous les 40 000 $ d’ici fin d’année.",
-        "en": "Bitcoin nears December lows due to ETF outflows and rate hike expectations, risking a drop below $40,000 by year-end.",
-        "es": "Bitcoin se acerca a sus mínimos de diciembre por retiros de ETF y expectativas de alzas de tasas, con riesgo de caer bajo los 40.000 $ antes de fin de año.",
-        "de": "Bitcoin nähert sich seinen Dezember-Tiefs aufgrund von ETF-Abflüssen und Zinserhöhungserwartungen, mit dem Risiko eines Rückgangs unter 40.000 $ bis Jahresende.",
-        "pt-BR": "O Bitcoin se aproxima das mínimas de dezembro devido a saques de ETFs e expectativas de alta de juros, com risco de cair abaixo de US$ 40.000 até o fim do ano.",
-        "hi": "ईटीएफ निकासी और ब्याज दरों में वृद्धि की आशंका के कारण बिटकॉइन दिसंबर के निचले स्तर के करीब पहुंच रहा है, साल के अंत तक 40,000 डॉलर से नीचे गिरने का जोखिम है।"
+        "fr": "Le cofondateur de Solana propose d'intégrer une finalité de bloc résistante aux ordinateurs quantiques d'ici le premier trimestre 2027, sans modifier la signature des transactions des utilisateurs.",
+        "en": "Solana's co-founder proposes implementing quantum-resistant block finality by Q1 2027, allowing validators to use quantum-resistant signatures without changing user transaction signing.",
+        "es": "El cofundador de Solana propone implementar la finalidad de bloques resistente a la computación cuántica para el primer trimestre de 2027, sin cambiar la firma de transacciones de los usuarios.",
+        "de": "Der Mitgründer von Solana schlägt vor, bis zum ersten Quartal 2027 eine quantenresistente Blockfinalität einzuführen, ohne die Transaktionssignatur der Nutzer zu ändern.",
+        "pt-BR": "O cofundador da Solana propõe implementar finalidade de bloco resistente a computadores quânticos até o primeiro trimestre de 2027, sem alterar a assinatura de transações dos usuários.",
+        "hi": "सोलाना के सह-संस्थापक ने 2027 की पहली तिमाही तक क्वांटम-प्रतिरोधी ब्लॉक फाइनैलिटी को लागू करने का प्रस्ताव रखा है, जिससे वैलिडेटर्स क्वांटम-प्रतिरोधी हस्ताक्षर का उपयोग कर सकें बिना उपयोगकर्ताओं की लेन-देन हस्ताक्षर प्रक्रिया को बदले।"
       },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-      "publishedAt": "Wed, 16 Dec 2026 16:18:09 +0000"
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 17 Dec 2026 11:39:11 +0000"
     },
     {
-      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-      "summary": "Coinbase ajoute des tokens liés à 11 fonds iShares de BlackRock, couvrant obligations, or et actions internationales, pour les investisseurs non-américains éligibles.",
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+      "summary": "Des expériences préliminaires suggèrent que le modèle GPT-6.3 Astra d'OpenAI pourrait déduire des informations cachées aux caméras, soulevant des questions sur la vie privée, bien que ses capacités de lecture labiale soient limitées.",
       "summaries": {
-        "fr": "Coinbase ajoute des tokens liés à 11 fonds iShares de BlackRock, couvrant obligations, or et actions internationales, pour les investisseurs non-américains éligibles.",
-        "en": "Coinbase is adding tokens tied to 11 BlackRock iShares funds, including Treasuries, gold, and international equities, for eligible non-U.S. investors.",
-        "es": "Coinbase agrega tokens vinculados a 11 fondos iShares de BlackRock, que incluyen bonos, oro y acciones internacionales, para inversores no estadounidenses elegibles.",
-        "de": "Coinbase fügt Token hinzu, die an 11 iShares-Fonds von BlackRock gebunden sind, darunter Staatsanleihen, Gold und internationale Aktien, für berechtigte nicht-US-Investoren.",
-        "pt-BR": "A Coinbase está adicionando tokens vinculados a 11 fundos iShares da BlackRock, incluindo títulos do Tesouro, ouro e ações internacionais, para investidores não americanos elegíveis.",
-        "hi": "कॉइनबेस ने ब्लैकरॉक के 11 आईशेयर्स फंड्स से जुड़े टोकन जोड़े हैं, जिनमें ट्रेजरी, सोना और अंतरराष्ट्रीय इक्विटी शामिल हैं, जो गैर-अमेरिकी पात्र निवेशकों के लिए उपलब्ध हैं।"
+        "fr": "Des expériences préliminaires suggèrent que le modèle GPT-6.3 Astra d'OpenAI pourrait déduire des informations cachées aux caméras, soulevant des questions sur la vie privée, bien que ses capacités de lecture labiale soient limitées.",
+        "en": "Early experiments indicate OpenAI's GPT-6.3 Astra may infer information hidden from cameras, raising privacy concerns, though its lip-reading abilities are limited.",
+        "es": "Experimentos iniciales sugieren que el modelo GPT-6.3 Astra de OpenAI podría inferir información oculta a las cámaras, generando preocupaciones sobre privacidad, aunque sus capacidades de lectura de labios son limitadas.",
+        "de": "Frühe Experimente deuten darauf hin, dass OpenAIs GPT-6.3 Astra Informationen ableiten kann, die für Kameras verborgen sind, was Datenschutzbedenken aufwirft, obwohl seine Lippenlesen-Fähigkeiten begrenzt sind.",
+        "pt-BR": "Experimentos iniciais sugerem que o modelo GPT-6.3 Astra da OpenAI pode inferir informações ocultas de câmeras, levantando preocupações com privacidade, embora suas habilidades de leitura labial sejam limitadas.",
+        "hi": "प्रारंभिक प्रयोगों से पता चलता है कि ओपनएआई का जीपीटी-6.3 एस्ट्रा मॉडल कैमरों से छिपी जानकारी का अनुमान लगा सकता है, जिससे गोपनीयता संबंधी चिंताएं बढ़ी हैं, हालांकि होंठ पढ़ने की इसकी क्षमता सीमित है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-      "publishedAt": "Wed, 16 Dec 2026 13:01:02 +0000"
+      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "publishedAt": "Wed, 16 Dec 2026 22:15:02 +0000"
     },
     {
-      "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-      "summary": "Un streamer populaire construit un jeu Roblox en criant sur des agents IA, illustrant les limites du génie des prompts en IA.",
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "summary": "Un chercheur de Tsinghua affirme qu'une version d'OpenAI a identifié une nouvelle méthode pour attaquer les signatures cryptographiques de Bitcoin, sans recourir à l'informatique quantique, mais celle-ci reste moins efficace que les attaques existantes.",
       "summaries": {
-        "fr": "Un streamer populaire construit un jeu Roblox en criant sur des agents IA, illustrant les limites du génie des prompts en IA.",
-        "en": "A popular streamer builds a Roblox game by shouting at AI agents, highlighting the limitations of AI prompt engineering.",
-        "es": "Un streamer popular crea un juego de Roblox gritando a agentes de IA, mostrando las limitaciones de la ingeniería de prompts en IA.",
-        "de": "Ein beliebter Streamer erstellt ein Roblox-Spiel, indem er AI-Agenten anschreit, was die Grenzen des Prompt-Engineerings in der KI aufzeigt.",
-        "pt-BR": "Um streamer popular cria um jogo no Roblox gritando com agentes de IA, destacando as limitações da engenharia de prompts em IA.",
-        "hi": "एक लोकप्रिय स्ट्रीमर रोब्लॉक्स गेम बनाने के लिए एआई एजेंटों पर चिल्लाकर प्रॉम्प्ट इंजीनियरिंग की सीमाओं को दर्शाता है।"
+        "fr": "Un chercheur de Tsinghua affirme qu'une version d'OpenAI a identifié une nouvelle méthode pour attaquer les signatures cryptographiques de Bitcoin, sans recourir à l'informatique quantique, mais celle-ci reste moins efficace que les attaques existantes.",
+        "en": "A Tsinghua researcher claims an OpenAI version discovered a new way to attack Bitcoin's cryptographic signatures without quantum computing, though it remains less efficient than existing attacks.",
+        "es": "Un investigador de Tsinghua afirma que una versión de OpenAI encontró un nuevo método para atacar las firmas criptográficas de Bitcoin sin computación cuántica, aunque es menos eficiente que los ataques existentes.",
+        "de": "Ein Tsinghua-Forscher behauptet, eine OpenAI-Version habe eine neue Methode entdeckt, um die kryptografischen Signaturen von Bitcoin ohne Quantencomputer anzugreifen, die jedoch weniger effizient ist als bestehende Angriffe.",
+        "pt-BR": "Um pesquisador da Tsinghua afirma que uma versão da OpenAI descobriu um novo método para atacar as assinaturas criptográficas do Bitcoin sem computação quântica, embora seja menos eficiente que os ataques existentes.",
+        "hi": "त्सिंगहुआ के एक शोधकर्ता का दावा है कि ओपनएआई के एक संस्करण ने बिटकॉइन की क्रिप्टोग्राफिक हस्ताक्षरों पर हमला करने का एक नया तरीका खोजा है, बिना क्वांटम कंप्यूटिंग के, हालांकि यह मौजूदा हमलों की तुलना में कम प्रभावी है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-      "publishedAt": "Tue, 15 Dec 2026 22:32:00 +0000"
+      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "publishedAt": "Wed, 16 Dec 2026 20:36:03 +0000"
     },
     {
-      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
-      "summary": "La Fondation Zcash a publié Zebra 8.0.0 en préparation d'une mise à niveau du réseau visant à intégrer des signatures résistantes aux ordinateurs quantiques pour les paiements transparents et à commencer le retrait du pool de confidentialité Sapling.",
+      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "summary": "Anthropic refuse de partager son rapport complet sur la sécurité de l'IA avec les législateurs britanniques, évoquant des risques commerciaux et sécuritaires, et propose une réunion privée à la place.",
       "summaries": {
-        "fr": "La Fondation Zcash a publié Zebra 8.0.0 en préparation d'une mise à niveau du réseau visant à intégrer des signatures résistantes aux ordinateurs quantiques pour les paiements transparents et à commencer le retrait du pool de confidentialité Sapling.",
-        "en": "The Zcash Foundation released Zebra 8.0.0, preparing for a network upgrade that introduces quantum-resistant signatures for transparent payments and starts phasing out the older Sapling shielded privacy pool.",
-        "es": "La Fundación Zcash lanzó Zebra 8.0.0, preparando una actualización de la red que introduce firmas resistentes a computadoras cuánticas para pagos transparentes y comienza a retirar el antiguo grupo de privacidad blindado Sapling.",
-        "de": "Die Zcash Foundation hat Zebra 8.0.0 veröffentlicht und bereitet ein Netzwerk-Upgrade vor, das quantenresistente Signaturen für transparente Zahlungen einführt und den älteren Sapling-Privatsphären-Pool schrittweise abschaltet.",
-        "pt-BR": "A Fundação Zcash lançou o Zebra 8.0.0, preparando uma atualização de rede que introduz assinaturas resistentes a computadores quânticos para pagamentos transparentes e inicia a desativação do antigo pool de privacidade blindado Sapling.",
-        "hi": "ज़ैकैश फाउंडेशन ने ज़ेब्रा 8.0.0 जारी किया, जो नेटवर्क अपग्रेड की तैयारी कर रहा है, जिसमें पारदर्शी भुगतानों के लिए क्वांटम-प्रतिरोधी हस्ताक्षर पेश किए जाएंगे और पुराने सैपलिंग गोपनीयता पूल को हटाना शुरू किया जाएगा।"
+        "fr": "Anthropic refuse de partager son rapport complet sur la sécurité de l'IA avec les législateurs britanniques, évoquant des risques commerciaux et sécuritaires, et propose une réunion privée à la place.",
+        "en": "Anthropic declined to share its full AI safety report with UK lawmakers, citing commercial and safety risks, and offered a private briefing instead.",
+        "es": "Anthropic se negó a compartir su informe completo de seguridad de IA con los legisladores británicos, alegando riesgos comerciales y de seguridad, y ofreció una reunión privada en su lugar.",
+        "de": "Anthropic weigerte sich, seinen vollständigen KI-Sicherheitsbericht an britische Gesetzgeber weiterzugeben, und verwies auf kommerzielle und sicherheitstechnische Risiken, bot jedoch ein privates Briefing an.",
+        "pt-BR": "Anthropic recusou compartilhar seu relatório completo de segurança de IA com legisladores britânicos, citando riscos comerciais e de segurança, e ofereceu uma reunião privada em vez disso.",
+        "hi": "एंथ्रोपिक ने यूके के सांसदों के साथ अपनी पूर्ण एआई सुरक्षा रिपोर्ट साझा करने से इनकार कर दिया, वाणिज्यिक और सुरक्षा जोखिमों का हवाला देते हुए, और इसके बजाय एक निजी बैठक की पेशकश की।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
-      "publishedAt": "Tue, 15 Dec 2026 20:46:03 +0000"
+      "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+      "publishedAt": "Wed, 16 Dec 2026 19:46:03 +0000"
+    },
+    {
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "summary": "Le fonds ARK Innovation a acheté pour 16,2 millions de dollars d'actions Coinbase et Circle mardi, en vendant une partie de ses positions Nvidia, alors que ces valeurs liées à la crypto atteignaient des plus bas d'un an.",
+      "summaries": {
+        "fr": "Le fonds ARK Innovation a acheté pour 16,2 millions de dollars d'actions Coinbase et Circle mardi, en vendant une partie de ses positions Nvidia, alors que ces valeurs liées à la crypto atteignaient des plus bas d'un an.",
+        "en": "ARK Innovation ETF purchased $16.2 million worth of Coinbase and Circle shares on Tuesday, funded by trimming Nvidia holdings, as both crypto-linked stocks hit one-year lows.",
+        "es": "El ETF ARK Innovation compró acciones de Coinbase y Circle por valor de 16,2 millones de dólares el martes, financiadas con la venta parcial de sus tenencias en Nvidia, mientras estas acciones vinculadas a cripto alcanzaban mínimos de un año.",
+        "de": "Der ARK Innovation ETF kaufte am Dienstag Coinbase- und Circle-Aktien im Wert von 16,2 Millionen Dollar, finanziert durch den Verkauf eines Teils der Nvidia-Bestände, da beide kryptobezogenen Aktien ein Einjahres-Tief erreichten.",
+        "pt-BR": "O ETF ARK Innovation comprou US$ 16,2 milhões em ações da Coinbase e Circle na terça-feira, financiadas pela venda parcial de suas participações na Nvidia, enquanto ambas as ações ligadas à cripto atingiam mínimas de um ano.",
+        "hi": "आर्क इनोवेशन ईटीएफ ने मंगलवार को कॉइनबेस और सर्कल के शेयरों में 16.2 मिलियन डॉलर का निवेश किया, जिसे एनवीडिया के कुछ हिस्से बेचकर वित्तपोषित किया गया, क्योंकि दोनों क्रिप्टो-संबंधित स्टॉक्स एक साल के निचले स्तर पर पहुंच गए थे।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "publishedAt": "Wed, 16 Dec 2026 19:17:12 +0000"
+    },
+    {
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "summary": "Le département de la Justice américain a été victime de pirates utilisant l'IA pour exploiter une faille de Microsoft, touchant des serveurs gouvernementaux et d'entreprises dans plusieurs pays.",
+      "summaries": {
+        "fr": "Le département de la Justice américain a été victime de pirates utilisant l'IA pour exploiter une faille de Microsoft, touchant des serveurs gouvernementaux et d'entreprises dans plusieurs pays.",
+        "en": "The US Justice Department was targeted by AI-powered hackers exploiting a Microsoft flaw, affecting government and corporate servers across multiple countries.",
+        "es": "El Departamento de Justicia de EE.UU. fue víctima de hackers con IA que explotaron una falla de Microsoft, afectando servidores gubernamentales y corporativos en varios países.",
+        "de": "Das US-Justizministerium wurde von KI-gestützten Hackern angegriffen, die eine Microsoft-Sicherheitslücke ausnutzten und Regierungs- und Unternehmensserver in mehreren Ländern kompromittierten.",
+        "pt-BR": "O Departamento de Justiça dos EUA foi alvo de hackers usando IA para explorar uma falha da Microsoft, afetando servidores governamentais e corporativos em diversos países.",
+        "hi": "अमेरिकी न्याय विभाग एआई-संचालित हैकर्स के निशाने पर आया, जिन्होंने माइक्रोसॉफ्ट की एक खामी का फायदा उठाकर कई देशों में सरकारी और कॉर्पोरेट सर्वरों को निशाना बनाया।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+      "publishedAt": "Wed, 16 Dec 2026 18:19:29 +0000"
     }
   ]
 }
