@@ -1,155 +1,155 @@
 {
-  "generatedAt": "17/12/2026 14:04 UTC",
+  "generatedAt": "18/12/2026 13:43 UTC",
   "items": [
     {
-      "title": "Here’s what happened in crypto today",
-      "summary": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "summary": "Aave envisage d'utiliser 53 millions de dollars de son trésor pour éponger la dette de Kelp sur Ethereum, après avoir réduit un déficit grâce aux revenus de liquidation de décembre.",
       "summaries": {
-        "fr": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
+        "fr": "Aave envisage d'utiliser 53 millions de dollars de son trésor pour éponger la dette de Kelp sur Ethereum, après avoir réduit un déficit grâce aux revenus de liquidation de décembre.",
+        "en": "Aave is considering a $53 million treasury contribution to clear Kelp's debt on Ethereum, following liquidation revenues that reduced a funding gap in December.",
+        "es": "Aave evalúa usar 53 millones de dólares de su tesorería para saldar la deuda de Kelp en Ethereum, tras reducir un déficit con ingresos por liquidaciones en diciembre.",
+        "de": "Aave erwägt, 53 Millionen Dollar aus der Treasury zu verwenden, um die Schulden von Kelp auf Ethereum zu begleichen, nachdem Liquidationserlöse im Dezember ein Defizit verringert haben.",
+        "pt-BR": "Aave considera usar US$ 53 milhões de seu tesouro para quitar a dívida da Kelp em Ethereum, após reduzir um déficit com receitas de liquidação em dezembro.",
+        "hi": "एवे एथेरियम पर केल्प के कर्ज को चुकाने के लिए अपने ख़ज़ाने से 53 मिलियन डॉलर का योगदान करने पर विचार कर रहा है, दिसंबर में लिक्विडेशन से प्राप्त राजस्व ने एक वित्तीय कमी को कम किया।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 12:00:07 +0000"
+    },
+    {
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "summary": "OKX attribue sa hausse de volume en Europe à ses produits dérivés régulés, tandis que Coinbase et Kraken étendent aussi leurs offres dans ce domaine.",
+      "summaries": {
+        "fr": "OKX attribue sa hausse de volume en Europe à ses produits dérivés régulés, tandis que Coinbase et Kraken étendent aussi leurs offres dans ce domaine.",
+        "en": "OKX attributes its European volume surge to regulated derivatives, as Coinbase and Kraken also expand their crypto derivatives offerings in the region.",
+        "es": "OKX atribuye su aumento de volumen en Europa a los derivados regulados, mientras Coinbase y Kraken también amplían sus ofertas en este ámbito.",
+        "de": "OKX führt das gestiegene Handelsvolumen in Europa auf regulierte Derivate zurück, während Coinbase und Kraken ihr Angebot an Krypto-Derivaten in der Region ausbauen.",
+        "pt-BR": "OKX credita seu aumento de volume na Europa aos derivativos regulados, enquanto Coinbase e Kraken também expandem suas ofertas nesse segmento.",
+        "hi": "ओकेएक्स यूरोप में अपने वॉल्यूम में वृद्धि को विनियमित डेरिवेटिव्स का श्रेय देता है, जबकि कॉइनबेस और क्रैकेन भी इस क्षेत्र में अपने क्रिप्टो डेरिवेटिव्स प्रसाद का विस्तार कर रहे हैं।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 11:03:17 +0000"
+    },
+    {
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "summary": "Des développeurs Bitcoin présentent 'Waystone', une proposition pour protéger les fonds BTC contre les attaques par ordinateurs quantiques en donnant plus de contrôle aux utilisateurs.",
+      "summaries": {
+        "fr": "Des développeurs Bitcoin présentent 'Waystone', une proposition pour protéger les fonds BTC contre les attaques par ordinateurs quantiques en donnant plus de contrôle aux utilisateurs.",
+        "en": "Bitcoin developers introduce 'Waystone', a proposal to safeguard BTC funds from quantum computing attacks by giving users greater control.",
+        "es": "Desarrolladores de Bitcoin presentan 'Waystone', una propuesta para proteger los fondos de BTC contra ataques de computación cuántica otorgando más control a los usuarios.",
+        "de": "Bitcoin-Entwickler stellen 'Waystone' vor, einen Vorschlag, um BTC vor Quantencomputer-Angriffen zu schützen, indem Nutzern mehr Kontrolle gegeben wird.",
+        "pt-BR": "Desenvolvedores do Bitcoin apresentam 'Waystone', uma proposta para proteger fundos de BTC contra ataques de computação quântica, dando mais controle aos usuários.",
+        "hi": "बिटकॉइन डेवलपर्स ने 'वेस्टोन' पेश किया, जो उपयोगकर्ताओं को क्वांटम कंप्यूटिंग हमलों से बीटीसी की सुरक्षा के लिए अधिक नियंत्रण प्रदान करता है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 09:54:19 +0000"
+    },
+    {
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "summary": "Ether a repris la deuxième place des cryptomonnaies par capitalisation boursière, dépassant l'USDT, alors que le Bitcoin est tombé sous les 45 000 dollars.",
+      "summaries": {
+        "fr": "Ether a repris la deuxième place des cryptomonnaies par capitalisation boursière, dépassant l'USDT, alors que le Bitcoin est tombé sous les 45 000 dollars.",
+        "en": "Ether reclaimed its position as the second-largest cryptocurrency by market cap, surpassing USDT, as Bitcoin dropped below $45K.",
+        "es": "Ether recuperó el segundo lugar como la criptomoneda más grande por capitalización de mercado, superando a USDT, mientras Bitcoin cayó por debajo de los 45.000 dólares.",
+        "de": "Ether hat seinen Platz als zweitgrößte Kryptowährung nach Marktkapitalisierung zurückerobert und USDT überholt, während Bitcoin unter 45.000 Dollar fiel.",
+        "pt-BR": "Ether recuperou a posição como a segunda maior criptomoeda por capitalização de mercado, ultrapassando o USDT, enquanto o Bitcoin caiu abaixo de 45 mil dólares.",
+        "hi": "ईथर ने बिटकॉइन के 45 हज़ार डॉलर से नीचे गिरने के दौरान USDT को पीछे छोड़ते हुए दूसरी सबसे बड़ी क्रिप्टोकरेंसी का स्थान पुनः प्राप्त किया।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 07:24:15 +0000"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "summary": "Résumé des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
+      "summaries": {
+        "fr": "Résumé des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
         "en": "Summary of daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3, and crypto regulation.",
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
-        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulamentação de criptomoedas.",
-        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, DeFi, Web3 और क्रिप्टो नियमन पर प्रभाव डालने वाली दैनिक घटनाओं और रुझानों का सारांश।"
+        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
+        "hi": "बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन को प्रभावित करने वाली दैनिक प्रवृत्तियों और घटनाओं का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 13:20:38 +0000"
+      "publishedAt": "Fri, 18 Dec 2026 06:00:00 +0000"
     },
     {
-      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-      "summary": "Les ETF Bitcoin et Ether ont subi d'importants retraits en 2026, avec une reprise incertaine en 2027 en raison de fermetures attendues de produits.",
+      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+      "summary": "Le FBI révèle que des pirates nord-coréens, sous le nom de TraderTraitor, se sont fait passer pour la société crypto 'CITA Lab' via de fausses offres d'emploi et des tests de code pour infecter des entreprises et voler des cryptomonnaies.",
       "summaries": {
-        "fr": "Les ETF Bitcoin et Ether ont subi d'importants retraits en 2026, avec une reprise incertaine en 2027 en raison de fermetures attendues de produits.",
-        "en": "Bitcoin and Ether ETFs experienced significant outflows in 2026, with an uncertain recovery expected in 2027 due to anticipated product closures.",
-        "es": "Los ETF de Bitcoin y Ether sufrieron grandes retiros en 2026, con una recuperación incierta en 2027 debido a cierres esperados de productos.",
-        "de": "Bitcoin- und Ether-ETFs verzeichneten 2026 erhebliche Abflüsse, wobei für 2027 eine ungewisse Erholung aufgrund erwarteter Produktschließungen erwartet wird.",
-        "pt-BR": "ETFs de Bitcoin e Ether sofreram grandes saques em 2026, com uma recuperação incerta prevista para 2027 devido a fechamentos esperados de produtos.",
-        "hi": "2026 में बिटकॉइन और ईथर ईटीएफ में भारी निकासी हुई, और 2027 में उत्पाद बंद होने के कारण अनिश्चित सुधार की उम्मीद है।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 13:13:17 +0000"
-    },
-    {
-      "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-      "summary": "Un rapport de Birdeye révèle que les actions tokenisées ont été la classe d'actifs du monde réel à la croissance la plus rapide en 2026, boostées par les paires de trading avec les memecoins.",
-      "summaries": {
-        "fr": "Un rapport de Birdeye révèle que les actions tokenisées ont été la classe d'actifs du monde réel à la croissance la plus rapide en 2026, boostées par les paires de trading avec les memecoins.",
-        "en": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, driven by memecoin trading pairs.",
-        "es": "Un informe de Birdeye señala que las acciones tokenizadas fueron la clase de activos del mundo real de más rápido crecimiento en 2026, impulsadas por pares de trading con memecoins.",
-        "de": "Ein Birdeye-Bericht zeigt, dass tokenisierte Aktien 2026 die am schnellsten wachsende Asset-Klasse im realen Sektor waren, angetrieben durch Memecoin-Handelspaare.",
-        "pt-BR": "Um relatório da Birdeye revelou que as ações tokenizadas foram a classe de ativos do mundo real com crescimento mais rápido em 2026, impulsionadas por pares de negociação com memecoins.",
-        "hi": "बिरडआई की एक रिपोर्ट के अनुसार, 2026 में टोकनाइज्ड स्टॉक्स वास्तविक दुनिया की संपत्तियों में सबसे तेजी से बढ़ने वाली एसेट क्लास रही, जिसे मीमकॉइन ट्रेडिंग पेयर्स ने बढ़ावा दिया।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
-      "summary": "Fireblocks affirme que son outil de sécurité a empêché le vol potentiel de 500 millions de dollars en cryptomonnaies, détectant des outils d'attaque basés sur l'IA dans plus de la moitié des incidents de compromission de clés API depuis septembre.",
-      "summaries": {
-        "fr": "Fireblocks affirme que son outil de sécurité a empêché le vol potentiel de 500 millions de dollars en cryptomonnaies, détectant des outils d'attaque basés sur l'IA dans plus de la moitié des incidents de compromission de clés API depuis septembre.",
-        "en": "Fireblocks claims its security tool prevented $500 million in potential crypto theft, detecting AI-powered attack tools in over half of API key compromise incidents since September.",
-        "es": "Fireblocks afirma que su herramienta de seguridad evitó el robo potencial de 500 millones de dólares en criptomonedas, detectando herramientas de ataque con IA en más de la mitad de los incidentes de compromiso de claves API desde septiembre.",
-        "de": "Fireblocks behauptet, dass sein Sicherheitstool potenzielle Kryptodiebstähle im Wert von 500 Millionen Dollar verhindert hat, wobei seit September in über der Hälfte der Vorfälle kompromittierter API-Schlüssel KI-gestützte Angriffswerkzeuge entdeckt wurden.",
-        "pt-BR": "A Fireblocks afirma que sua ferramenta de segurança evitou o roubo potencial de US$ 500 milhões em criptomoedas, detectando ferramentas de ataque baseadas em IA em mais da metade dos incidentes de comprometimento de chaves API desde setembro.",
-        "hi": "फ़ायरब्लॉक्स का दावा है कि उसके सुरक्षा उपकरण ने सितंबर से अब तक एपीआई कुंजी समझौता घटनाओं में से आधे से अधिक में एआई-संचालित हमले के उपकरणों का पता लगाते हुए 50 करोड़ डॉलर के संभावित क्रिप्टो चोरी को रोका है।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 12:30:46 +0000"
-    },
-    {
-      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-      "summary": "Le cofondateur de Solana propose d'intégrer une finalité de bloc résistante aux ordinateurs quantiques d'ici le premier trimestre 2027, sans modifier la signature des transactions des utilisateurs.",
-      "summaries": {
-        "fr": "Le cofondateur de Solana propose d'intégrer une finalité de bloc résistante aux ordinateurs quantiques d'ici le premier trimestre 2027, sans modifier la signature des transactions des utilisateurs.",
-        "en": "Solana's co-founder proposes implementing quantum-resistant block finality by Q1 2027, allowing validators to use quantum-resistant signatures without changing user transaction signing.",
-        "es": "El cofundador de Solana propone implementar la finalidad de bloques resistente a la computación cuántica para el primer trimestre de 2027, sin cambiar la firma de transacciones de los usuarios.",
-        "de": "Der Mitgründer von Solana schlägt vor, bis zum ersten Quartal 2027 eine quantenresistente Blockfinalität einzuführen, ohne die Transaktionssignatur der Nutzer zu ändern.",
-        "pt-BR": "O cofundador da Solana propõe implementar finalidade de bloco resistente a computadores quânticos até o primeiro trimestre de 2027, sem alterar a assinatura de transações dos usuários.",
-        "hi": "सोलाना के सह-संस्थापक ने 2027 की पहली तिमाही तक क्वांटम-प्रतिरोधी ब्लॉक फाइनैलिटी को लागू करने का प्रस्ताव रखा है, जिससे वैलिडेटर्स क्वांटम-प्रतिरोधी हस्ताक्षर का उपयोग कर सकें बिना उपयोगकर्ताओं की लेन-देन हस्ताक्षर प्रक्रिया को बदले।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 17 Dec 2026 11:39:11 +0000"
-    },
-    {
-      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
-      "summary": "Des expériences préliminaires suggèrent que le modèle GPT-6.3 Astra d'OpenAI pourrait déduire des informations cachées aux caméras, soulevant des questions sur la vie privée, bien que ses capacités de lecture labiale soient limitées.",
-      "summaries": {
-        "fr": "Des expériences préliminaires suggèrent que le modèle GPT-6.3 Astra d'OpenAI pourrait déduire des informations cachées aux caméras, soulevant des questions sur la vie privée, bien que ses capacités de lecture labiale soient limitées.",
-        "en": "Early experiments indicate OpenAI's GPT-6.3 Astra may infer information hidden from cameras, raising privacy concerns, though its lip-reading abilities are limited.",
-        "es": "Experimentos iniciales sugieren que el modelo GPT-6.3 Astra de OpenAI podría inferir información oculta a las cámaras, generando preocupaciones sobre privacidad, aunque sus capacidades de lectura de labios son limitadas.",
-        "de": "Frühe Experimente deuten darauf hin, dass OpenAIs GPT-6.3 Astra Informationen ableiten kann, die für Kameras verborgen sind, was Datenschutzbedenken aufwirft, obwohl seine Lippenlesen-Fähigkeiten begrenzt sind.",
-        "pt-BR": "Experimentos iniciais sugerem que o modelo GPT-6.3 Astra da OpenAI pode inferir informações ocultas de câmeras, levantando preocupações com privacidade, embora suas habilidades de leitura labial sejam limitadas.",
-        "hi": "प्रारंभिक प्रयोगों से पता चलता है कि ओपनएआई का जीपीटी-6.3 एस्ट्रा मॉडल कैमरों से छिपी जानकारी का अनुमान लगा सकता है, जिससे गोपनीयता संबंधी चिंताएं बढ़ी हैं, हालांकि होंठ पढ़ने की इसकी क्षमता सीमित है।"
+        "fr": "Le FBI révèle que des pirates nord-coréens, sous le nom de TraderTraitor, se sont fait passer pour la société crypto 'CITA Lab' via de fausses offres d'emploi et des tests de code pour infecter des entreprises et voler des cryptomonnaies.",
+        "en": "The FBI reported that North Korean hackers, known as TraderTraitor, impersonated crypto firm 'CITA Lab' using fake job listings and code review tests to deploy malware and steal cryptocurrency from companies.",
+        "es": "El FBI informó que hackers norcoreanos, conocidos como TraderTraitor, se hicieron pasar por la empresa de cripto 'CITA Lab' usando falsas ofertas de empleo y pruebas de revisión de código para instalar malware y robar criptomonedas.",
+        "de": "Laut FBI gaben sich nordkoreanische Hacker, bekannt als TraderTraitor, als Krypto-Firma 'CITA Lab' aus und nutzten gefälschte Stellenangebote sowie Code-Überprüfungstests, um Malware zu verbreiten und Kryptowährungen zu stehlen.",
+        "pt-BR": "O FBI informou que hackers norte-coreanos, conhecidos como TraderTraitor, se passaram pela empresa de cripto 'CITA Lab' usando falsas ofertas de emprego e testes de revisão de código para instalar malware e roubar criptomoedas.",
+        "hi": "एफबीआई ने बताया कि उत्तर कोरियाई हैकर्स, जिन्हें ट्रेडरट्रेटर के नाम से जाना जाता है, ने 'सिटा लैब' नामक क्रिप्टो फर्म के रूप में फर्जी नौकरी के विज्ञापन और कोड समीक्षा परीक्षणों का उपयोग करके कंपनियों में मैलवेयर फैलाया और क्रिप्टोकरेंसी चुराई।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-      "publishedAt": "Wed, 16 Dec 2026 22:15:02 +0000"
+      "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+      "publishedAt": "Fri, 18 Dec 2026 13:18:36 +0000"
     },
     {
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-      "summary": "Un chercheur de Tsinghua affirme qu'une version d'OpenAI a identifié une nouvelle méthode pour attaquer les signatures cryptographiques de Bitcoin, sans recourir à l'informatique quantique, mais celle-ci reste moins efficace que les attaques existantes.",
+      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+      "summary": "Anthropic propose 100 millions de dollars pour tester les idées biologiques de son IA Claude, sans remplacer les scientifiques.",
       "summaries": {
-        "fr": "Un chercheur de Tsinghua affirme qu'une version d'OpenAI a identifié une nouvelle méthode pour attaquer les signatures cryptographiques de Bitcoin, sans recourir à l'informatique quantique, mais celle-ci reste moins efficace que les attaques existantes.",
-        "en": "A Tsinghua researcher claims an OpenAI version discovered a new way to attack Bitcoin's cryptographic signatures without quantum computing, though it remains less efficient than existing attacks.",
-        "es": "Un investigador de Tsinghua afirma que una versión de OpenAI encontró un nuevo método para atacar las firmas criptográficas de Bitcoin sin computación cuántica, aunque es menos eficiente que los ataques existentes.",
-        "de": "Ein Tsinghua-Forscher behauptet, eine OpenAI-Version habe eine neue Methode entdeckt, um die kryptografischen Signaturen von Bitcoin ohne Quantencomputer anzugreifen, die jedoch weniger effizient ist als bestehende Angriffe.",
-        "pt-BR": "Um pesquisador da Tsinghua afirma que uma versão da OpenAI descobriu um novo método para atacar as assinaturas criptográficas do Bitcoin sem computação quântica, embora seja menos eficiente que os ataques existentes.",
-        "hi": "त्सिंगहुआ के एक शोधकर्ता का दावा है कि ओपनएआई के एक संस्करण ने बिटकॉइन की क्रिप्टोग्राफिक हस्ताक्षरों पर हमला करने का एक नया तरीका खोजा है, बिना क्वांटम कंप्यूटिंग के, हालांकि यह मौजूदा हमलों की तुलना में कम प्रभावी है।"
+        "fr": "Anthropic propose 100 millions de dollars pour tester les idées biologiques de son IA Claude, sans remplacer les scientifiques.",
+        "en": "Anthropic offers $100 million to test Claude AI's biology ideas, aiming to assist rather than replace scientists.",
+        "es": "Anthropic ofrece 100 millones de dólares para probar las ideas biológicas de su IA Claude, sin reemplazar a los científicos.",
+        "de": "Anthropic stellt 100 Millionen Dollar bereit, um biologische Ideen der KI Claude zu testen, ohne Wissenschaftler zu ersetzen.",
+        "pt-BR": "Anthropic oferece US$ 100 milhões para testar ideias biológicas de sua IA Claude, sem substituir cientistas.",
+        "hi": "एंथ्रोपिक ने अपने एआई क्लॉड की जीवविज्ञान संबंधी अवधारणाओं का परीक्षण करने के लिए 100 मिलियन डॉलर की पेशकश की है, वैज्ञानिकों की जगह नहीं ली जाएगी।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "publishedAt": "Wed, 16 Dec 2026 20:36:03 +0000"
+      "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+      "publishedAt": "Fri, 18 Dec 2026 13:07:43 +0000"
     },
     {
-      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-      "summary": "Anthropic refuse de partager son rapport complet sur la sécurité de l'IA avec les législateurs britanniques, évoquant des risques commerciaux et sécuritaires, et propose une réunion privée à la place.",
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
+      "summary": "Selon Glassnode, de gros acheteurs se positionnent sous les récents plus bas du Bitcoin, et moins de détenteurs vendent à perte qu'il y a deux semaines.",
       "summaries": {
-        "fr": "Anthropic refuse de partager son rapport complet sur la sécurité de l'IA avec les législateurs britanniques, évoquant des risques commerciaux et sécuritaires, et propose une réunion privée à la place.",
-        "en": "Anthropic declined to share its full AI safety report with UK lawmakers, citing commercial and safety risks, and offered a private briefing instead.",
-        "es": "Anthropic se negó a compartir su informe completo de seguridad de IA con los legisladores británicos, alegando riesgos comerciales y de seguridad, y ofreció una reunión privada en su lugar.",
-        "de": "Anthropic weigerte sich, seinen vollständigen KI-Sicherheitsbericht an britische Gesetzgeber weiterzugeben, und verwies auf kommerzielle und sicherheitstechnische Risiken, bot jedoch ein privates Briefing an.",
-        "pt-BR": "Anthropic recusou compartilhar seu relatório completo de segurança de IA com legisladores britânicos, citando riscos comerciais e de segurança, e ofereceu uma reunião privada em vez disso.",
-        "hi": "एंथ्रोपिक ने यूके के सांसदों के साथ अपनी पूर्ण एआई सुरक्षा रिपोर्ट साझा करने से इनकार कर दिया, वाणिज्यिक और सुरक्षा जोखिमों का हवाला देते हुए, और इसके बजाय एक निजी बैठक की पेशकश की।"
+        "fr": "Selon Glassnode, de gros acheteurs se positionnent sous les récents plus bas du Bitcoin, et moins de détenteurs vendent à perte qu'il y a deux semaines.",
+        "en": "Glassnode reports large buyers are accumulating below Bitcoin's recent lows, with fewer holders selling at a loss compared to two weeks ago.",
+        "es": "Glassnode señala que grandes compradores se están posicionando por debajo de los mínimos recientes de Bitcoin, y menos tenedores venden con pérdidas que hace dos semanas.",
+        "de": "Laut Glassnode positionieren sich große Käufer unter den jüngsten Tiefstständen von Bitcoin, und weniger Inhaber verkaufen mit Verlust als vor zwei Wochen.",
+        "pt-BR": "Glassnode relata que grandes compradores estão acumulando abaixo das mínimas recentes do Bitcoin, com menos detentores vendendo com prejuízo em comparação a duas semanas atrás.",
+        "hi": "ग्लासनोड के अनुसार, बड़े खरीदार बिटकॉइन के हाल के निचले स्तरों के नीचे जमा हो रहे हैं, और दो हफ्ते पहले की तुलना में कम धारक नुकसान पर बेच रहे हैं।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
-      "publishedAt": "Wed, 16 Dec 2026 19:46:03 +0000"
+      "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
+      "publishedAt": "Fri, 18 Dec 2026 12:55:58 +0000"
     },
     {
-      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-      "summary": "Le fonds ARK Innovation a acheté pour 16,2 millions de dollars d'actions Coinbase et Circle mardi, en vendant une partie de ses positions Nvidia, alors que ces valeurs liées à la crypto atteignaient des plus bas d'un an.",
+      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
+      "summary": "Les développeurs de Bitcoin ont modifié leur plan de mise à niveau pour l'ère quantique, nommé 'Waystone', en supprimant un mécanisme controversé et en privilégiant l'adoption simplifiée de cryptographies plus robustes.",
       "summaries": {
-        "fr": "Le fonds ARK Innovation a acheté pour 16,2 millions de dollars d'actions Coinbase et Circle mardi, en vendant une partie de ses positions Nvidia, alors que ces valeurs liées à la crypto atteignaient des plus bas d'un an.",
-        "en": "ARK Innovation ETF purchased $16.2 million worth of Coinbase and Circle shares on Tuesday, funded by trimming Nvidia holdings, as both crypto-linked stocks hit one-year lows.",
-        "es": "El ETF ARK Innovation compró acciones de Coinbase y Circle por valor de 16,2 millones de dólares el martes, financiadas con la venta parcial de sus tenencias en Nvidia, mientras estas acciones vinculadas a cripto alcanzaban mínimos de un año.",
-        "de": "Der ARK Innovation ETF kaufte am Dienstag Coinbase- und Circle-Aktien im Wert von 16,2 Millionen Dollar, finanziert durch den Verkauf eines Teils der Nvidia-Bestände, da beide kryptobezogenen Aktien ein Einjahres-Tief erreichten.",
-        "pt-BR": "O ETF ARK Innovation comprou US$ 16,2 milhões em ações da Coinbase e Circle na terça-feira, financiadas pela venda parcial de suas participações na Nvidia, enquanto ambas as ações ligadas à cripto atingiam mínimas de um ano.",
-        "hi": "आर्क इनोवेशन ईटीएफ ने मंगलवार को कॉइनबेस और सर्कल के शेयरों में 16.2 मिलियन डॉलर का निवेश किया, जिसे एनवीडिया के कुछ हिस्से बेचकर वित्तपोषित किया गया, क्योंकि दोनों क्रिप्टो-संबंधित स्टॉक्स एक साल के निचले स्तर पर पहुंच गए थे।"
+        "fr": "Les développeurs de Bitcoin ont modifié leur plan de mise à niveau pour l'ère quantique, nommé 'Waystone', en supprimant un mécanisme controversé et en privilégiant l'adoption simplifiée de cryptographies plus robustes.",
+        "en": "Bitcoin developers revised the quantum-era upgrade plan, 'Waystone,' removing a controversial mechanism to prioritize easier adoption of stronger cryptography.",
+        "es": "Los desarrolladores de Bitcoin modificaron el plan de actualización para la era cuántica, 'Waystone', eliminando un mecanismo controvertido para priorizar la adopción más sencilla de criptografía más fuerte.",
+        "de": "Bitcoin-Entwickler haben den Quantum-Ära-Upgrade-Plan 'Waystone' überarbeitet und einen umstrittenen Mechanismus entfernt, um die Einführung stärkerer Kryptographie zu erleichtern.",
+        "pt-BR": "Desenvolvedores do Bitcoin revisaram o plano de atualização para a era quântica, 'Waystone', removendo um mecanismo controverso para priorizar a adoção mais fácil de criptografia mais forte.",
+        "hi": "बिटकॉइन के डेवलपर्स ने क्वांटम युग के अपग्रेड प्लान 'वेस्टोन' को संशोधित किया, जिसमें एक विवादास्पद तंत्र हटाकर मजबूत क्रिप्टोग्राफी को अपनाने को सरल बनाया गया।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-      "publishedAt": "Wed, 16 Dec 2026 19:17:12 +0000"
+      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+      "publishedAt": "Fri, 18 Dec 2026 11:40:30 +0000"
     },
     {
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "summary": "Le département de la Justice américain a été victime de pirates utilisant l'IA pour exploiter une faille de Microsoft, touchant des serveurs gouvernementaux et d'entreprises dans plusieurs pays.",
+      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
+      "summary": "Un dirigeant prévoit une inculpation prochaine pour Alice Huang, impliquée dans un scandale lié à Nvidia, tandis que des tensions politiques émergent autour de la contrebande de puces.",
       "summaries": {
-        "fr": "Le département de la Justice américain a été victime de pirates utilisant l'IA pour exploiter une faille de Microsoft, touchant des serveurs gouvernementaux et d'entreprises dans plusieurs pays.",
-        "en": "The US Justice Department was targeted by AI-powered hackers exploiting a Microsoft flaw, affecting government and corporate servers across multiple countries.",
-        "es": "El Departamento de Justicia de EE.UU. fue víctima de hackers con IA que explotaron una falla de Microsoft, afectando servidores gubernamentales y corporativos en varios países.",
-        "de": "Das US-Justizministerium wurde von KI-gestützten Hackern angegriffen, die eine Microsoft-Sicherheitslücke ausnutzten und Regierungs- und Unternehmensserver in mehreren Ländern kompromittierten.",
-        "pt-BR": "O Departamento de Justiça dos EUA foi alvo de hackers usando IA para explorar uma falha da Microsoft, afetando servidores governamentais e corporativos em diversos países.",
-        "hi": "अमेरिकी न्याय विभाग एआई-संचालित हैकर्स के निशाने पर आया, जिन्होंने माइक्रोसॉफ्ट की एक खामी का फायदा उठाकर कई देशों में सरकारी और कॉर्पोरेट सर्वरों को निशाना बनाया।"
+        "fr": "Un dirigeant prévoit une inculpation prochaine pour Alice Huang, impliquée dans un scandale lié à Nvidia, tandis que des tensions politiques émergent autour de la contrebande de puces.",
+        "en": "An executive expects an imminent indictment for Alice Huang, at the center of the Nvidia scandal, as political tensions rise over chip smuggling.",
+        "es": "Un ejecutivo espera una inculpación inminente para Alice Huang, involucrada en el escándalo de Nvidia, mientras aumentan las tensiones políticas por el contrabando de chips.",
+        "de": "Ein Manager rechnet mit einer baldigen Anklage gegen Alice Huang, die im Mittelpunkt des Nvidia-Skandals steht, während politische Spannungen wegen Chip-Schmuggels eskalieren.",
+        "pt-BR": "Um executivo espera uma iminente acusação contra Alice Huang, envolvida no escândalo da Nvidia, enquanto crescem tensões políticas sobre contrabando de chips.",
+        "hi": "एक कार्यकारी ने एनवीडिया घोटाले में शामिल एलिस हुआंग के खिलाफ जल्द ही आरोप लगने की उम्मीद जताई है, जबकि चिप तस्करी को लेकर राजनीतिक तनाव बढ़ रहा है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-      "publishedAt": "Wed, 16 Dec 2026 18:19:29 +0000"
+      "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
+      "publishedAt": "Fri, 18 Dec 2026 10:31:02 +0000"
     }
   ]
 }
