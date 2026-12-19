@@ -1,155 +1,155 @@
 {
-  "generatedAt": "18/12/2026 13:43 UTC",
+  "generatedAt": "19/12/2026 13:01 UTC",
   "items": [
     {
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "summary": "Aave envisage d'utiliser 53 millions de dollars de son trésor pour éponger la dette de Kelp sur Ethereum, après avoir réduit un déficit grâce aux revenus de liquidation de décembre.",
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "summary": "Binance limite les transactions avec KuCoin après les sanctions de l'UE, avertissant que les échanges avec des entités sanctionnées pourraient entraîner des restrictions de portefeuilles.",
       "summaries": {
-        "fr": "Aave envisage d'utiliser 53 millions de dollars de son trésor pour éponger la dette de Kelp sur Ethereum, après avoir réduit un déficit grâce aux revenus de liquidation de décembre.",
-        "en": "Aave is considering a $53 million treasury contribution to clear Kelp's debt on Ethereum, following liquidation revenues that reduced a funding gap in December.",
-        "es": "Aave evalúa usar 53 millones de dólares de su tesorería para saldar la deuda de Kelp en Ethereum, tras reducir un déficit con ingresos por liquidaciones en diciembre.",
-        "de": "Aave erwägt, 53 Millionen Dollar aus der Treasury zu verwenden, um die Schulden von Kelp auf Ethereum zu begleichen, nachdem Liquidationserlöse im Dezember ein Defizit verringert haben.",
-        "pt-BR": "Aave considera usar US$ 53 milhões de seu tesouro para quitar a dívida da Kelp em Ethereum, após reduzir um déficit com receitas de liquidação em dezembro.",
-        "hi": "एवे एथेरियम पर केल्प के कर्ज को चुकाने के लिए अपने ख़ज़ाने से 53 मिलियन डॉलर का योगदान करने पर विचार कर रहा है, दिसंबर में लिक्विडेशन से प्राप्त राजस्व ने एक वित्तीय कमी को कम किया।"
+        "fr": "Binance limite les transactions avec KuCoin après les sanctions de l'UE, avertissant que les échanges avec des entités sanctionnées pourraient entraîner des restrictions de portefeuilles.",
+        "en": "Binance restricts transactions with KuCoin following EU sanctions, warning that dealings with sanctioned entities may lead to wallet restrictions.",
+        "es": "Binance limita las transacciones con KuCoin tras las sanciones de la UE, advirtiendo que las operaciones con entidades sancionadas podrían generar restricciones en las billeteras.",
+        "de": "Binance schränkt Transaktionen mit KuCoin nach EU-Sanktionen ein und warnt, dass Geschäfte mit sanktionierten Entitäten zu Wallet-Beschränkungen führen können.",
+        "pt-BR": "A Binance restringiu transações com a KuCoin após sanções da UE, alertando que operações com entidades sancionadas podem resultar em restrições de carteiras.",
+        "hi": "ईयू प्रतिबंधों के बाद बिनेंस ने कूकॉइन के साथ लेनदेन पर रोक लगाई, चेतावनी दी कि प्रतिबंधित संस्थाओं के साथ लेनदेन से वॉलेट प्रतिबंध हो सकते हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 12:00:07 +0000"
-    },
-    {
-      "title": "OKX credits regulated derivatives for its European volume surge",
-      "summary": "OKX attribue sa hausse de volume en Europe à ses produits dérivés régulés, tandis que Coinbase et Kraken étendent aussi leurs offres dans ce domaine.",
-      "summaries": {
-        "fr": "OKX attribue sa hausse de volume en Europe à ses produits dérivés régulés, tandis que Coinbase et Kraken étendent aussi leurs offres dans ce domaine.",
-        "en": "OKX attributes its European volume surge to regulated derivatives, as Coinbase and Kraken also expand their crypto derivatives offerings in the region.",
-        "es": "OKX atribuye su aumento de volumen en Europa a los derivados regulados, mientras Coinbase y Kraken también amplían sus ofertas en este ámbito.",
-        "de": "OKX führt das gestiegene Handelsvolumen in Europa auf regulierte Derivate zurück, während Coinbase und Kraken ihr Angebot an Krypto-Derivaten in der Region ausbauen.",
-        "pt-BR": "OKX credita seu aumento de volume na Europa aos derivativos regulados, enquanto Coinbase e Kraken também expandem suas ofertas nesse segmento.",
-        "hi": "ओकेएक्स यूरोप में अपने वॉल्यूम में वृद्धि को विनियमित डेरिवेटिव्स का श्रेय देता है, जबकि कॉइनबेस और क्रैकेन भी इस क्षेत्र में अपने क्रिप्टो डेरिवेटिव्स प्रसाद का विस्तार कर रहे हैं।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 11:03:17 +0000"
-    },
-    {
-      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-      "summary": "Des développeurs Bitcoin présentent 'Waystone', une proposition pour protéger les fonds BTC contre les attaques par ordinateurs quantiques en donnant plus de contrôle aux utilisateurs.",
-      "summaries": {
-        "fr": "Des développeurs Bitcoin présentent 'Waystone', une proposition pour protéger les fonds BTC contre les attaques par ordinateurs quantiques en donnant plus de contrôle aux utilisateurs.",
-        "en": "Bitcoin developers introduce 'Waystone', a proposal to safeguard BTC funds from quantum computing attacks by giving users greater control.",
-        "es": "Desarrolladores de Bitcoin presentan 'Waystone', una propuesta para proteger los fondos de BTC contra ataques de computación cuántica otorgando más control a los usuarios.",
-        "de": "Bitcoin-Entwickler stellen 'Waystone' vor, einen Vorschlag, um BTC vor Quantencomputer-Angriffen zu schützen, indem Nutzern mehr Kontrolle gegeben wird.",
-        "pt-BR": "Desenvolvedores do Bitcoin apresentam 'Waystone', uma proposta para proteger fundos de BTC contra ataques de computação quântica, dando mais controle aos usuários.",
-        "hi": "बिटकॉइन डेवलपर्स ने 'वेस्टोन' पेश किया, जो उपयोगकर्ताओं को क्वांटम कंप्यूटिंग हमलों से बीटीसी की सुरक्षा के लिए अधिक नियंत्रण प्रदान करता है।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 09:54:19 +0000"
-    },
-    {
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "summary": "Ether a repris la deuxième place des cryptomonnaies par capitalisation boursière, dépassant l'USDT, alors que le Bitcoin est tombé sous les 45 000 dollars.",
-      "summaries": {
-        "fr": "Ether a repris la deuxième place des cryptomonnaies par capitalisation boursière, dépassant l'USDT, alors que le Bitcoin est tombé sous les 45 000 dollars.",
-        "en": "Ether reclaimed its position as the second-largest cryptocurrency by market cap, surpassing USDT, as Bitcoin dropped below $45K.",
-        "es": "Ether recuperó el segundo lugar como la criptomoneda más grande por capitalización de mercado, superando a USDT, mientras Bitcoin cayó por debajo de los 45.000 dólares.",
-        "de": "Ether hat seinen Platz als zweitgrößte Kryptowährung nach Marktkapitalisierung zurückerobert und USDT überholt, während Bitcoin unter 45.000 Dollar fiel.",
-        "pt-BR": "Ether recuperou a posição como a segunda maior criptomoeda por capitalização de mercado, ultrapassando o USDT, enquanto o Bitcoin caiu abaixo de 45 mil dólares.",
-        "hi": "ईथर ने बिटकॉइन के 45 हज़ार डॉलर से नीचे गिरने के दौरान USDT को पीछे छोड़ते हुए दूसरी सबसे बड़ी क्रिप्टोकरेंसी का स्थान पुनः प्राप्त किया।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 07:24:15 +0000"
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 22:05:48 +0000"
     },
     {
       "title": "Here’s what happened in crypto today",
-      "summary": "Résumé des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
+      "summary": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
       "summaries": {
-        "fr": "Résumé des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
+        "fr": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
         "en": "Summary of daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3, and crypto regulation.",
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
         "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
-        "hi": "बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन को प्रभावित करने वाली दैनिक प्रवृत्तियों और घटनाओं का सारांश।"
+        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन पर प्रभाव डालने वाली दैनिक घटनाओं का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 06:00:00 +0000"
+      "publishedAt": "Fri, 18 Dec 2026 21:58:56 +0000"
+    },
+    {
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "summary": "Le réseau décentralisé d'IA Bittensor a renforcé sa sécurité contre les menaces quantiques en adoptant des signatures résistantes, incluant un 'interrupteur d'urgence', sans migration nécessaire pour les détenteurs de TAO.",
+      "summaries": {
+        "fr": "Le réseau décentralisé d'IA Bittensor a renforcé sa sécurité contre les menaces quantiques en adoptant des signatures résistantes, incluant un 'interrupteur d'urgence', sans migration nécessaire pour les détenteurs de TAO.",
+        "en": "The decentralized AI network Bittensor has upgraded its security against quantum threats with quantum-resistant signatures, including an emergency 'kill switch', without requiring TAO holders to migrate.",
+        "es": "La red descentralizada de IA Bittensor ha mejorado su seguridad contra amenazas cuánticas con firmas resistentes, incluyendo un 'interruptor de emergencia', sin necesidad de migración para los titulares de TAO.",
+        "de": "Das dezentrale KI-Netzwerk Bittensor hat seine Sicherheit gegen Quantenbedrohungen mit quantenresistenten Signaturen, einschließlich eines Notfall-'Kill-Switch', aufgerüstet, ohne dass TAO-Inhaber migrieren müssen.",
+        "pt-BR": "A rede descentralizada de IA Bittensor aprimorou sua segurança contra ameaças quânticas com assinaturas resistentes, incluindo um 'interruptor de emergência', sem necessidade de migração para os detentores de TAO.",
+        "hi": "विकेंद्रीकृत एआई नेटवर्क बिटटेन्सर ने क्वांटम खतरों के खिलाफ अपनी सुरक्षा को क्वांटम-प्रतिरोधी हस्ताक्षरों के साथ उन्नत किया है, जिसमें एक आपातकालीन 'किल स्विच' शामिल है, और TAO धारकों को माइग्रेट करने की आवश्यकता नहीं है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 21:31:21 +0000"
+    },
+    {
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "summary": "Le Texas adopte de nouvelles redevances sur le réseau électrique pour les mineurs de Bitcoin et les centres de données d'IA, augmentant potentiellement leurs coûts énergétiques.",
+      "summaries": {
+        "fr": "Le Texas adopte de nouvelles redevances sur le réseau électrique pour les mineurs de Bitcoin et les centres de données d'IA, augmentant potentiellement leurs coûts énergétiques.",
+        "en": "Texas implements new power grid fees for Bitcoin miners and AI data centers, potentially increasing their electricity costs.",
+        "es": "Texas aprueba nuevas tarifas en la red eléctrica para mineros de Bitcoin y centros de datos de IA, lo que podría elevar sus costos energéticos.",
+        "de": "Texas führt neue Gebühren für das Stromnetz für Bitcoin-Miner und KI-Rechenzentren ein, was ihre Energiekosten erhöhen könnte.",
+        "pt-BR": "O Texas adota novas taxas na rede elétrica para mineradores de Bitcoin e data centers de IA, podendo aumentar seus custos de energia.",
+        "hi": "टेक्सास ने बिटकॉइन माइनर्स और एआई डेटा सेंटर के लिए नई बिजली ग्रिड फीस अपनाई है, जिससे उनकी ऊर्जा लागत बढ़ सकती है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 21:09:22 +0000"
+    },
+    {
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "summary": "Le Parlement français a adopté le budget 2027 sans inclure de taxe sur les échanges de stablecoins, mais un projet de loi distinct prévoit une imposition des gains et un reporting pour les portefeuilles auto-gérés dépassant 50 000 euros.",
+      "summaries": {
+        "fr": "Le Parlement français a adopté le budget 2027 sans inclure de taxe sur les échanges de stablecoins, mais un projet de loi distinct prévoit une imposition des gains et un reporting pour les portefeuilles auto-gérés dépassant 50 000 euros.",
+        "en": "The French Parliament passed the 2027 budget without a stablecoin swap tax, though a separate bill proposes taxing gains and requiring reporting for self-custodied wallets exceeding 50,000 euros.",
+        "es": "El Parlamento francés aprobó el presupuesto de 2027 sin incluir un impuesto a los intercambios de stablecoins, aunque un proyecto de ley separado propone gravar las ganancias y exigir informes para billeteras autogestionadas que superen los 50,000 euros.",
+        "de": "Das französische Parlament hat den Haushalt 2027 ohne eine Steuer auf Stablecoin-Tauschgeschäfte verabschiedet, doch ein separates Gesetz sieht eine Besteuerung von Gewinnen und Meldepflichten für selbstverwahrte Wallets über 50.000 Euro vor.",
+        "pt-BR": "O Parlamento francês aprovou o orçamento de 2027 sem incluir imposto sobre trocas de stablecoins, mas um projeto de lei separado propõe tributar ganhos e exigir relatórios para carteiras auto custodias acima de 50.000 euros.",
+        "hi": "फ़्रेंच संसद ने 2027 का बजट स्टेबलकॉइन स्वैप टैक्स के बिना पारित किया, हालांकि एक अलग विधेयक में 50,000 यूरो से अधिक की सेल्फ-कस्टडी वॉलेट्स पर लाभ पर कर और रिपोर्टिंग की मांग की गई है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 20:49:01 +0000"
+    },
+    {
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "summary": "Les vols de cryptomonnaies ont dépassé 10 milliards de dollars en 2026, plus du double de 2025, la Corée du Nord étant responsable de 86 % des attaques ciblant principalement les portefeuilles les plus riches.",
+      "summaries": {
+        "fr": "Les vols de cryptomonnaies ont dépassé 10 milliards de dollars en 2026, plus du double de 2025, la Corée du Nord étant responsable de 86 % des attaques ciblant principalement les portefeuilles les plus riches.",
+        "en": "Crypto thefts exceeded $10 billion in 2026, more than double 2025's total, with North Korea responsible for 86% of attacks, increasingly targeting the wealthiest wallets.",
+        "es": "Los robos de criptomonedas superaron los 10 mil millones de dólares en 2026, más del doble que en 2025, con Corea del Norte detrás del 86% de los ataques, dirigidos principalmente a las billeteras más ricas.",
+        "de": "Krypto-Diebstähle überstiegen 2026 die 10-Milliarden-Dollar-Marke, mehr als doppelt so viel wie 2025, wobei Nordkorea für 86 % der Angriffe verantwortlich war und vor allem die reichsten Wallets ins Visier nahm.",
+        "pt-BR": "Os roubos de criptomoedas ultrapassaram US$ 10 bilhões em 2026, mais que o dobro de 2025, com a Coreia do Norte responsável por 86% dos ataques, visando principalmente as carteiras mais ricas.",
+        "hi": "२०२६ में क्रिप्टो चोरी १० अरब डॉलर से अधिक हो गई, जो २०२५ से दोगुनी है, जिसमें उत्तर कोरिया ८६% हमलों के लिए जिम्मेदार है और सबसे अमीर वॉलेट्स को निशाना बना रहा है।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "publishedAt": "Fri, 18 Dec 2026 21:36:02 +0000"
+    },
+    {
+      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+      "summary": "Il y a 13 ans, une faute de frappe ivre est devenue une philosophie d'investissement Bitcoin, rapportant largement aux premiers adeptes du 'HODL'.",
+      "summaries": {
+        "fr": "Il y a 13 ans, une faute de frappe ivre est devenue une philosophie d'investissement Bitcoin, rapportant largement aux premiers adeptes du 'HODL'.",
+        "en": "Thirteen years ago, a drunken typo evolved into a Bitcoin investment philosophy, rewarding early 'HODL' adopters significantly.",
+        "es": "Hace 13 años, un error tipográfico borracho se convirtió en una filosofía de inversión en Bitcoin, beneficiando enormemente a los primeros 'HODLers'.",
+        "de": "Vor 13 Jahren wurde aus einem betrunkenen Tippfehler eine Bitcoin-Investitionsphilosophie, die frühe 'HODLer' stark belohnte.",
+        "pt-BR": "Há 13 anos, um erro de digitação bêbado se tornou uma filosofia de investimento em Bitcoin, recompensando generosamente os primeiros 'HODLers'.",
+        "hi": "तेरह साल पहले, एक नशे में हुई टाइपिंग गलती बिटकॉइन निवेशकों के लिए एक दर्शन बन गई, जिसने शुरुआती 'HODL' करने वालों को खूब फायदा पहुंचाया।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+      "publishedAt": "Fri, 18 Dec 2026 19:36:02 +0000"
+    },
+    {
+      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+      "summary": "Coinbase a cessé de collaborer avec un fournisseur de vérification d'identité après une faille de sécurité ayant exposé les données de certains clients, tout en assurant que les fonds restent sécurisés.",
+      "summaries": {
+        "fr": "Coinbase a cessé de collaborer avec un fournisseur de vérification d'identité après une faille de sécurité ayant exposé les données de certains clients, tout en assurant que les fonds restent sécurisés.",
+        "en": "Coinbase stopped sharing data with an identity verification provider following a security breach affecting some customers, while confirming that funds remain secure.",
+        "es": "Coinbase dejó de compartir información con un proveedor de verificación de identidad tras una brecha de seguridad que afectó a algunos clientes, asegurando que los fondos siguen protegidos.",
+        "de": "Coinbase hat die Zusammenarbeit mit einem Anbieter für Identitätsprüfung nach einer Sicherheitslücke eingestellt, die einige Kunden betraf, und bestätigt, dass die Gelder sicher bleiben.",
+        "pt-BR": "A Coinbase interrompeu o compartilhamento de dados com um provedor de verificação de identidade após uma violação de segurança que afetou alguns clientes, garantindo que os fundos permanecem seguros.",
+        "hi": "कॉइनबेस ने एक पहचान सत्यापन कंपनी के साथ डेटा साझा करना बंद कर दिया है, जिसकी सुरक्षा में चूक के कारण कुछ ग्राहकों के डेटा प्रभावित हुए थे, जबकि यह सुनिश्चित किया गया कि ग्राहकों के फंड सुरक्षित हैं।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+      "publishedAt": "Fri, 18 Dec 2026 17:52:03 +0000"
+    },
+    {
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "summary": "Un détenteur précoce de Bitcoin a transféré 23 millions de dollars en BTC après 15 ans d'inactivité, les pièces valant initialement 4 000 dollars en 2011.",
+      "summaries": {
+        "fr": "Un détenteur précoce de Bitcoin a transféré 23 millions de dollars en BTC après 15 ans d'inactivité, les pièces valant initialement 4 000 dollars en 2011.",
+        "en": "An early Bitcoin holder moved $23 million in BTC after 15 years of dormancy, with the coins initially worth $4,000 in 2011.",
+        "es": "Un titular temprano de Bitcoin transfirió 23 millones de dólares en BTC tras 15 años de inactividad, cuando las monedas valían inicialmente 4,000 dólares en 2011.",
+        "de": "Ein früher Bitcoin-Inhaber hat nach 15 Jahren Inaktivität BTC im Wert von 23 Millionen Dollar transferiert, die 2011 ursprünglich 4.000 Dollar wert waren.",
+        "pt-BR": "Um detentor inicial de Bitcoin transferiu US$ 23 milhões em BTC após 15 anos de inatividade, quando as moedas valiam inicialmente US$ 4.000 em 2011.",
+        "hi": "एक प्रारंभिक बिटकॉइन धारक ने 15 वर्षों की निष्क्रियता के बाद 23 मिलियन डॉलर के बीटीसी को स्थानांतरित किया, जो 2011 में केवल 4,000 डॉलर के थे।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "publishedAt": "Fri, 18 Dec 2026 17:08:44 +0000"
     },
     {
       "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "summary": "Le FBI révèle que des pirates nord-coréens, sous le nom de TraderTraitor, se sont fait passer pour la société crypto 'CITA Lab' via de fausses offres d'emploi et des tests de code pour infecter des entreprises et voler des cryptomonnaies.",
+      "summary": "Le FBI révèle que des hackers nord-coréens se sont fait passer pour l'entreprise crypto 'CITA Lab' via de fausses offres d'emploi et des tests de code pour infecter des systèmes et voler des cryptomonnaies.",
       "summaries": {
-        "fr": "Le FBI révèle que des pirates nord-coréens, sous le nom de TraderTraitor, se sont fait passer pour la société crypto 'CITA Lab' via de fausses offres d'emploi et des tests de code pour infecter des entreprises et voler des cryptomonnaies.",
-        "en": "The FBI reported that North Korean hackers, known as TraderTraitor, impersonated crypto firm 'CITA Lab' using fake job listings and code review tests to deploy malware and steal cryptocurrency from companies.",
-        "es": "El FBI informó que hackers norcoreanos, conocidos como TraderTraitor, se hicieron pasar por la empresa de cripto 'CITA Lab' usando falsas ofertas de empleo y pruebas de revisión de código para instalar malware y robar criptomonedas.",
-        "de": "Laut FBI gaben sich nordkoreanische Hacker, bekannt als TraderTraitor, als Krypto-Firma 'CITA Lab' aus und nutzten gefälschte Stellenangebote sowie Code-Überprüfungstests, um Malware zu verbreiten und Kryptowährungen zu stehlen.",
-        "pt-BR": "O FBI informou que hackers norte-coreanos, conhecidos como TraderTraitor, se passaram pela empresa de cripto 'CITA Lab' usando falsas ofertas de emprego e testes de revisão de código para instalar malware e roubar criptomoedas.",
-        "hi": "एफबीआई ने बताया कि उत्तर कोरियाई हैकर्स, जिन्हें ट्रेडरट्रेटर के नाम से जाना जाता है, ने 'सिटा लैब' नामक क्रिप्टो फर्म के रूप में फर्जी नौकरी के विज्ञापन और कोड समीक्षा परीक्षणों का उपयोग करके कंपनियों में मैलवेयर फैलाया और क्रिप्टोकरेंसी चुराई।"
+        "fr": "Le FBI révèle que des hackers nord-coréens se sont fait passer pour l'entreprise crypto 'CITA Lab' via de fausses offres d'emploi et des tests de code pour infecter des systèmes et voler des cryptomonnaies.",
+        "en": "The FBI reported that North Korean hackers impersonated crypto firm 'CITA Lab' using fake job listings and code review tests to deploy malware and steal cryptocurrency.",
+        "es": "El FBI informó que hackers norcoreanos se hicieron pasar por la empresa de cripto 'CITA Lab' usando falsas ofertas de empleo y pruebas de revisión de código para instalar malware y robar criptomonedas.",
+        "de": "Das FBI gab bekannt, dass nordkoreanische Hacker sich als Krypto-Firma 'CITA Lab' ausgaben, um mit gefälschten Stellenangeboten und Code-Review-Tests Malware zu verbreiten und Kryptowährungen zu stehlen.",
+        "pt-BR": "O FBI informou que hackers norte-coreanos se passaram pela empresa de cripto 'CITA Lab' usando falsas ofertas de emprego e testes de revisão de código para instalar malware e roubar criptomoedas.",
+        "hi": "एफबीआई ने बताया कि उत्तर कोरियाई हैकर्स ने 'सिटा लैब' नामक क्रिप्टो फर्म के रूप में फर्जी नौकरी के विज्ञापन और कोड समीक्षा परीक्षणों का उपयोग करके मालवेयर फैलाया और क्रिप्टोकरेंसी चुराई।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
       "publishedAt": "Fri, 18 Dec 2026 13:18:36 +0000"
-    },
-    {
-      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-      "summary": "Anthropic propose 100 millions de dollars pour tester les idées biologiques de son IA Claude, sans remplacer les scientifiques.",
-      "summaries": {
-        "fr": "Anthropic propose 100 millions de dollars pour tester les idées biologiques de son IA Claude, sans remplacer les scientifiques.",
-        "en": "Anthropic offers $100 million to test Claude AI's biology ideas, aiming to assist rather than replace scientists.",
-        "es": "Anthropic ofrece 100 millones de dólares para probar las ideas biológicas de su IA Claude, sin reemplazar a los científicos.",
-        "de": "Anthropic stellt 100 Millionen Dollar bereit, um biologische Ideen der KI Claude zu testen, ohne Wissenschaftler zu ersetzen.",
-        "pt-BR": "Anthropic oferece US$ 100 milhões para testar ideias biológicas de sua IA Claude, sem substituir cientistas.",
-        "hi": "एंथ्रोपिक ने अपने एआई क्लॉड की जीवविज्ञान संबंधी अवधारणाओं का परीक्षण करने के लिए 100 मिलियन डॉलर की पेशकश की है, वैज्ञानिकों की जगह नहीं ली जाएगी।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-      "publishedAt": "Fri, 18 Dec 2026 13:07:43 +0000"
-    },
-    {
-      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "summary": "Selon Glassnode, de gros acheteurs se positionnent sous les récents plus bas du Bitcoin, et moins de détenteurs vendent à perte qu'il y a deux semaines.",
-      "summaries": {
-        "fr": "Selon Glassnode, de gros acheteurs se positionnent sous les récents plus bas du Bitcoin, et moins de détenteurs vendent à perte qu'il y a deux semaines.",
-        "en": "Glassnode reports large buyers are accumulating below Bitcoin's recent lows, with fewer holders selling at a loss compared to two weeks ago.",
-        "es": "Glassnode señala que grandes compradores se están posicionando por debajo de los mínimos recientes de Bitcoin, y menos tenedores venden con pérdidas que hace dos semanas.",
-        "de": "Laut Glassnode positionieren sich große Käufer unter den jüngsten Tiefstständen von Bitcoin, und weniger Inhaber verkaufen mit Verlust als vor zwei Wochen.",
-        "pt-BR": "Glassnode relata que grandes compradores estão acumulando abaixo das mínimas recentes do Bitcoin, com menos detentores vendendo com prejuízo em comparação a duas semanas atrás.",
-        "hi": "ग्लासनोड के अनुसार, बड़े खरीदार बिटकॉइन के हाल के निचले स्तरों के नीचे जमा हो रहे हैं, और दो हफ्ते पहले की तुलना में कम धारक नुकसान पर बेच रहे हैं।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-      "publishedAt": "Fri, 18 Dec 2026 12:55:58 +0000"
-    },
-    {
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "summary": "Les développeurs de Bitcoin ont modifié leur plan de mise à niveau pour l'ère quantique, nommé 'Waystone', en supprimant un mécanisme controversé et en privilégiant l'adoption simplifiée de cryptographies plus robustes.",
-      "summaries": {
-        "fr": "Les développeurs de Bitcoin ont modifié leur plan de mise à niveau pour l'ère quantique, nommé 'Waystone', en supprimant un mécanisme controversé et en privilégiant l'adoption simplifiée de cryptographies plus robustes.",
-        "en": "Bitcoin developers revised the quantum-era upgrade plan, 'Waystone,' removing a controversial mechanism to prioritize easier adoption of stronger cryptography.",
-        "es": "Los desarrolladores de Bitcoin modificaron el plan de actualización para la era cuántica, 'Waystone', eliminando un mecanismo controvertido para priorizar la adopción más sencilla de criptografía más fuerte.",
-        "de": "Bitcoin-Entwickler haben den Quantum-Ära-Upgrade-Plan 'Waystone' überarbeitet und einen umstrittenen Mechanismus entfernt, um die Einführung stärkerer Kryptographie zu erleichtern.",
-        "pt-BR": "Desenvolvedores do Bitcoin revisaram o plano de atualização para a era quântica, 'Waystone', removendo um mecanismo controverso para priorizar a adoção mais fácil de criptografia mais forte.",
-        "hi": "बिटकॉइन के डेवलपर्स ने क्वांटम युग के अपग्रेड प्लान 'वेस्टोन' को संशोधित किया, जिसमें एक विवादास्पद तंत्र हटाकर मजबूत क्रिप्टोग्राफी को अपनाने को सरल बनाया गया।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "publishedAt": "Fri, 18 Dec 2026 11:40:30 +0000"
-    },
-    {
-      "title": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-      "summary": "Un dirigeant prévoit une inculpation prochaine pour Alice Huang, impliquée dans un scandale lié à Nvidia, tandis que des tensions politiques émergent autour de la contrebande de puces.",
-      "summaries": {
-        "fr": "Un dirigeant prévoit une inculpation prochaine pour Alice Huang, impliquée dans un scandale lié à Nvidia, tandis que des tensions politiques émergent autour de la contrebande de puces.",
-        "en": "An executive expects an imminent indictment for Alice Huang, at the center of the Nvidia scandal, as political tensions rise over chip smuggling.",
-        "es": "Un ejecutivo espera una inculpación inminente para Alice Huang, involucrada en el escándalo de Nvidia, mientras aumentan las tensiones políticas por el contrabando de chips.",
-        "de": "Ein Manager rechnet mit einer baldigen Anklage gegen Alice Huang, die im Mittelpunkt des Nvidia-Skandals steht, während politische Spannungen wegen Chip-Schmuggels eskalieren.",
-        "pt-BR": "Um executivo espera uma iminente acusação contra Alice Huang, envolvida no escândalo da Nvidia, enquanto crescem tensões políticas sobre contrabando de chips.",
-        "hi": "एक कार्यकारी ने एनवीडिया घोटाले में शामिल एलिस हुआंग के खिलाफ जल्द ही आरोप लगने की उम्मीद जताई है, जबकि चिप तस्करी को लेकर राजनीतिक तनाव बढ़ रहा है।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385359/lutnick-expects-indictment-very-soon-for-alice-huang-woman-at-center-of-nvidia-scandal",
-      "publishedAt": "Fri, 18 Dec 2026 10:31:02 +0000"
     }
   ]
 }
