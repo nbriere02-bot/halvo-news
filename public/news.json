@@ -1,21 +1,6 @@
 {
-  "generatedAt": "19/12/2026 13:01 UTC",
+  "generatedAt": "20/12/2026 13:07 UTC",
   "items": [
-    {
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "summary": "Binance limite les transactions avec KuCoin après les sanctions de l'UE, avertissant que les échanges avec des entités sanctionnées pourraient entraîner des restrictions de portefeuilles.",
-      "summaries": {
-        "fr": "Binance limite les transactions avec KuCoin après les sanctions de l'UE, avertissant que les échanges avec des entités sanctionnées pourraient entraîner des restrictions de portefeuilles.",
-        "en": "Binance restricts transactions with KuCoin following EU sanctions, warning that dealings with sanctioned entities may lead to wallet restrictions.",
-        "es": "Binance limita las transacciones con KuCoin tras las sanciones de la UE, advirtiendo que las operaciones con entidades sancionadas podrían generar restricciones en las billeteras.",
-        "de": "Binance schränkt Transaktionen mit KuCoin nach EU-Sanktionen ein und warnt, dass Geschäfte mit sanktionierten Entitäten zu Wallet-Beschränkungen führen können.",
-        "pt-BR": "A Binance restringiu transações com a KuCoin após sanções da UE, alertando que operações com entidades sancionadas podem resultar em restrições de carteiras.",
-        "hi": "ईयू प्रतिबंधों के बाद बिनेंस ने कूकॉइन के साथ लेनदेन पर रोक लगाई, चेतावनी दी कि प्रतिबंधित संस्थाओं के साथ लेनदेन से वॉलेट प्रतिबंध हो सकते हैं।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 22:05:48 +0000"
-    },
     {
       "title": "Here’s what happened in crypto today",
       "summary": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
@@ -24,68 +9,98 @@
         "en": "Summary of daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3, and crypto regulation.",
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
-        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
-        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन पर प्रभाव डालने वाली दैनिक घटनाओं का सारांश।"
+        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulamentação de criptomoedas.",
+        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन को प्रभावित करने वाली दैनिक घटनाओं और रुझानों का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 21:58:56 +0000"
+      "publishedAt": "Sun, 20 Dec 2026 12:15:00 +0000"
     },
     {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "summary": "Le réseau décentralisé d'IA Bittensor a renforcé sa sécurité contre les menaces quantiques en adoptant des signatures résistantes, incluant un 'interrupteur d'urgence', sans migration nécessaire pour les détenteurs de TAO.",
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+      "summary": "Microsoft avance son passage à la cryptographie post-quantique hybride à fin 2027, au lieu de 2029 initialement prévu.",
       "summaries": {
-        "fr": "Le réseau décentralisé d'IA Bittensor a renforcé sa sécurité contre les menaces quantiques en adoptant des signatures résistantes, incluant un 'interrupteur d'urgence', sans migration nécessaire pour les détenteurs de TAO.",
-        "en": "The decentralized AI network Bittensor has upgraded its security against quantum threats with quantum-resistant signatures, including an emergency 'kill switch', without requiring TAO holders to migrate.",
-        "es": "La red descentralizada de IA Bittensor ha mejorado su seguridad contra amenazas cuánticas con firmas resistentes, incluyendo un 'interruptor de emergencia', sin necesidad de migración para los titulares de TAO.",
-        "de": "Das dezentrale KI-Netzwerk Bittensor hat seine Sicherheit gegen Quantenbedrohungen mit quantenresistenten Signaturen, einschließlich eines Notfall-'Kill-Switch', aufgerüstet, ohne dass TAO-Inhaber migrieren müssen.",
-        "pt-BR": "A rede descentralizada de IA Bittensor aprimorou sua segurança contra ameaças quânticas com assinaturas resistentes, incluindo um 'interruptor de emergência', sem necessidade de migração para os detentores de TAO.",
-        "hi": "विकेंद्रीकृत एआई नेटवर्क बिटटेन्सर ने क्वांटम खतरों के खिलाफ अपनी सुरक्षा को क्वांटम-प्रतिरोधी हस्ताक्षरों के साथ उन्नत किया है, जिसमें एक आपातकालीन 'किल स्विच' शामिल है, और TAO धारकों को माइग्रेट करने की आवश्यकता नहीं है।"
+        "fr": "Microsoft avance son passage à la cryptographie post-quantique hybride à fin 2027, au lieu de 2029 initialement prévu.",
+        "en": "Microsoft is accelerating its shift to hybrid post-quantum cryptography, moving the target to late 2027 instead of 2029.",
+        "es": "Microsoft adelanta su transición a la criptografía híbrida post-cuántica para fines de 2027, en lugar de 2029.",
+        "de": "Microsoft beschleunigt den Übergang zur hybriden Post-Quanten-Kryptographie und verlegt das Ziel auf Ende 2027 statt 2029.",
+        "pt-BR": "A Microsoft está antecipando sua transição para a criptografia híbrida pós-quântica para o final de 2027, em vez de 2029.",
+        "hi": "माइक्रोसॉफ्ट ने अपनी हाइब्रिड पोस्ट-क्वांटम क्रिप्टोग्राफी की ओर संक्रमण को 2029 के बजाय 2027 के अंत तक तेजी से आगे बढ़ाया है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 21:31:21 +0000"
+      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 20 Dec 2026 11:53:00 +0000"
     },
     {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "summary": "Le Texas adopte de nouvelles redevances sur le réseau électrique pour les mineurs de Bitcoin et les centres de données d'IA, augmentant potentiellement leurs coûts énergétiques.",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "summary": "Les développeurs d'Ethereum prévoient des mises à niveau en 2027 pour rendre les portefeuilles quantiques-sûrs sans nécessiter le déplacement des fonds.",
       "summaries": {
-        "fr": "Le Texas adopte de nouvelles redevances sur le réseau électrique pour les mineurs de Bitcoin et les centres de données d'IA, augmentant potentiellement leurs coûts énergétiques.",
-        "en": "Texas implements new power grid fees for Bitcoin miners and AI data centers, potentially increasing their electricity costs.",
-        "es": "Texas aprueba nuevas tarifas en la red eléctrica para mineros de Bitcoin y centros de datos de IA, lo que podría elevar sus costos energéticos.",
-        "de": "Texas führt neue Gebühren für das Stromnetz für Bitcoin-Miner und KI-Rechenzentren ein, was ihre Energiekosten erhöhen könnte.",
-        "pt-BR": "O Texas adota novas taxas na rede elétrica para mineradores de Bitcoin e data centers de IA, podendo aumentar seus custos de energia.",
-        "hi": "टेक्सास ने बिटकॉइन माइनर्स और एआई डेटा सेंटर के लिए नई बिजली ग्रिड फीस अपनाई है, जिससे उनकी ऊर्जा लागत बढ़ सकती है।"
+        "fr": "Les développeurs d'Ethereum prévoient des mises à niveau en 2027 pour rendre les portefeuilles quantiques-sûrs sans nécessiter le déplacement des fonds.",
+        "en": "Ethereum developers plan upgrades for 2027 to make wallets quantum-safe without requiring fund transfers.",
+        "es": "Los desarrolladores de Ethereum planean actualizaciones para 2027 que harán que las billeteras sean seguras contra computadoras cuánticas sin mover fondos.",
+        "de": "Ethereum-Entwickler planen Upgrades für 2027, um Wallets quantensicher zu machen, ohne dass Gelder bewegt werden müssen.",
+        "pt-BR": "Desenvolvedores do Ethereum planejam atualizações para 2027 para tornar as carteiras seguras contra computadores quânticos sem mover fundos.",
+        "hi": "एथेरियम के डेवलपर्स 2027 तक वॉलेट को क्वांटम-सुरक्षित बनाने के लिए अपग्रेड की योजना बना रहे हैं, बिना फंड ट्रांसफर किए।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 21:09:22 +0000"
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 20 Dec 2026 09:05:00 +0000"
     },
     {
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "summary": "Le Parlement français a adopté le budget 2027 sans inclure de taxe sur les échanges de stablecoins, mais un projet de loi distinct prévoit une imposition des gains et un reporting pour les portefeuilles auto-gérés dépassant 50 000 euros.",
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "summary": "En Corée du Sud, 80 % des détenteurs de cryptomonnaies ont plus de 40 ans et expriment des inquiétudes liées à la retraite et aux risques technologiques comme l’informatique quantique.",
       "summaries": {
-        "fr": "Le Parlement français a adopté le budget 2027 sans inclure de taxe sur les échanges de stablecoins, mais un projet de loi distinct prévoit une imposition des gains et un reporting pour les portefeuilles auto-gérés dépassant 50 000 euros.",
-        "en": "The French Parliament passed the 2027 budget without a stablecoin swap tax, though a separate bill proposes taxing gains and requiring reporting for self-custodied wallets exceeding 50,000 euros.",
-        "es": "El Parlamento francés aprobó el presupuesto de 2027 sin incluir un impuesto a los intercambios de stablecoins, aunque un proyecto de ley separado propone gravar las ganancias y exigir informes para billeteras autogestionadas que superen los 50,000 euros.",
-        "de": "Das französische Parlament hat den Haushalt 2027 ohne eine Steuer auf Stablecoin-Tauschgeschäfte verabschiedet, doch ein separates Gesetz sieht eine Besteuerung von Gewinnen und Meldepflichten für selbstverwahrte Wallets über 50.000 Euro vor.",
-        "pt-BR": "O Parlamento francês aprovou o orçamento de 2027 sem incluir imposto sobre trocas de stablecoins, mas um projeto de lei separado propõe tributar ganhos e exigir relatórios para carteiras auto custodias acima de 50.000 euros.",
-        "hi": "फ़्रेंच संसद ने 2027 का बजट स्टेबलकॉइन स्वैप टैक्स के बिना पारित किया, हालांकि एक अलग विधेयक में 50,000 यूरो से अधिक की सेल्फ-कस्टडी वॉलेट्स पर लाभ पर कर और रिपोर्टिंग की मांग की गई है।"
+        "fr": "En Corée du Sud, 80 % des détenteurs de cryptomonnaies ont plus de 40 ans et expriment des inquiétudes liées à la retraite et aux risques technologiques comme l’informatique quantique.",
+        "en": "In South Korea, 80% of crypto holders are aged 40 and above, expressing concerns about retirement and technological risks like quantum computing.",
+        "es": "En Corea del Sur, el 80 % de los tenedores de criptomonedas tienen más de 40 años y muestran preocupación por la jubilación y riesgos tecnológicos como la computación cuántica.",
+        "de": "In Südkorea sind 80 % der Krypto-Investoren über 40 Jahre alt und äußern Bedenken hinsichtlich des Ruhestands und technologischer Risiken wie Quantencomputing.",
+        "pt-BR": "Na Coreia do Sul, 80% dos detentores de criptomoedas têm mais de 40 anos e demonstram preocupação com a aposentadoria e riscos tecnológicos, como a computação quântica.",
+        "hi": "दक्षिण कोरिया में, क्रिप्टोकरेंसी के 80% धारक 40 वर्ष या उससे अधिक आयु के हैं और वे सेवानिवृत्ति तथा क्वांटम कंप्यूटिंग जैसे तकनीकी जोखिमों को लेकर चिंतित हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 20:49:01 +0000"
+      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Sun, 20 Dec 2026 07:43:00 +0000"
+    },
+    {
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "summary": "Binance limite les transactions avec KuCoin après les sanctions de l'UE, avertissant que les échanges avec des entités sanctionnées pourraient entraîner des restrictions de portefeuilles.",
+      "summaries": {
+        "fr": "Binance limite les transactions avec KuCoin après les sanctions de l'UE, avertissant que les échanges avec des entités sanctionnées pourraient entraîner des restrictions de portefeuilles.",
+        "en": "Binance restricts transactions with KuCoin following EU sanctions, warning that dealings with sanctioned entities may lead to wallet restrictions.",
+        "es": "Binance limita las transacciones con KuCoin tras las sanciones de la UE, advirtiendo que las operaciones con entidades sancionadas podrían derivar en restricciones de billeteras.",
+        "de": "Binance schränkt Transaktionen mit KuCoin nach EU-Sanktionen ein und warnt, dass Geschäfte mit sanktionierten Entitäten zu Wallet-Beschränkungen führen könnten.",
+        "pt-BR": "Binance restringe transações com a KuCoin após sanções da UE, alertando que operações com entidades sancionadas podem resultar em restrições de carteiras.",
+        "hi": "ईयू प्रतिबंधों के बाद बिनेंस ने कूकॉइन के साथ लेनदेन पर प्रतिबंध लगाया, चेतावनी दी कि प्रतिबंधित संस्थाओं के साथ लेनदेन से वॉलेट पर प्रतिबंध लग सकता है।"
+      },
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 18 Dec 2026 22:05:48 +0000"
+    },
+    {
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "summary": "Les réseaux de scaling Ethereum Base et Arbitrum accélèrent les mises à niveau pour résister aux ordinateurs quantiques d'ici 2027.",
+      "summaries": {
+        "fr": "Les réseaux de scaling Ethereum Base et Arbitrum accélèrent les mises à niveau pour résister aux ordinateurs quantiques d'ici 2027.",
+        "en": "Ethereum scaling networks Base and Arbitrum are accelerating upgrades to become quantum-resistant by 2027.",
+        "es": "Las redes de escalado de Ethereum Base y Arbitrum aceleran actualizaciones para resistir a computadoras cuánticas para 2027.",
+        "de": "Die Ethereum-Skalierungsnetzwerke Base und Arbitrum beschleunigen Upgrades, um bis 2027 quantenresistent zu werden.",
+        "pt-BR": "As redes de escalonamento Ethereum Base e Arbitrum estão acelerando atualizações para se tornarem resistentes a computadores quânticos até 2027.",
+        "hi": "एथेरियम स्केलिंग नेटवर्क Base और Arbitrum 2027 तक क्वांटम-प्रतिरोधी बनने के लिए अपग्रेड में तेजी ला रहे हैं।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "publishedAt": "Sat, 19 Dec 2026 15:01:03 +0000"
     },
     {
       "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "summary": "Les vols de cryptomonnaies ont dépassé 10 milliards de dollars en 2026, plus du double de 2025, la Corée du Nord étant responsable de 86 % des attaques ciblant principalement les portefeuilles les plus riches.",
+      "summary": "Les vols de cryptomonnaies ont dépassé 10 milliards de dollars en 2026, plus du double de 2025, la Corée du Nord étant responsable de 86 % des attaques ciblant surtout les portefeuilles les plus riches.",
       "summaries": {
-        "fr": "Les vols de cryptomonnaies ont dépassé 10 milliards de dollars en 2026, plus du double de 2025, la Corée du Nord étant responsable de 86 % des attaques ciblant principalement les portefeuilles les plus riches.",
-        "en": "Crypto thefts exceeded $10 billion in 2026, more than double 2025's total, with North Korea responsible for 86% of attacks, increasingly targeting the wealthiest wallets.",
-        "es": "Los robos de criptomonedas superaron los 10 mil millones de dólares en 2026, más del doble que en 2025, con Corea del Norte detrás del 86% de los ataques, dirigidos principalmente a las billeteras más ricas.",
-        "de": "Krypto-Diebstähle überstiegen 2026 die 10-Milliarden-Dollar-Marke, mehr als doppelt so viel wie 2025, wobei Nordkorea für 86 % der Angriffe verantwortlich war und vor allem die reichsten Wallets ins Visier nahm.",
+        "fr": "Les vols de cryptomonnaies ont dépassé 10 milliards de dollars en 2026, plus du double de 2025, la Corée du Nord étant responsable de 86 % des attaques ciblant surtout les portefeuilles les plus riches.",
+        "en": "Crypto thefts surpassed $10 billion in 2026, more than double 2025's total, with North Korea accounting for 86% of attacks, increasingly targeting the wealthiest wallets.",
+        "es": "Los robos de criptomonedas superaron los 10 mil millones de dólares en 2026, más del doble que en 2025, con Corea del Norte detrás del 86% de los ataques, enfocados en las billeteras más ricas.",
+        "de": "Kryptodiebstähle überstiegen 2026 die 10-Milliarden-Dollar-Marke, mehr als doppelt so viel wie 2025, wobei Nordkorea für 86 % der Angriffe verantwortlich war und vor allem die reichsten Wallets ins Visier nahm.",
         "pt-BR": "Os roubos de criptomoedas ultrapassaram US$ 10 bilhões em 2026, mais que o dobro de 2025, com a Coreia do Norte responsável por 86% dos ataques, visando principalmente as carteiras mais ricas.",
-        "hi": "२०२६ में क्रिप्टो चोरी १० अरब डॉलर से अधिक हो गई, जो २०२५ से दोगुनी है, जिसमें उत्तर कोरिया ८६% हमलों के लिए जिम्मेदार है और सबसे अमीर वॉलेट्स को निशाना बना रहा है।"
+        "hi": "२०२६ में क्रिप्टो चोरी १० अरब डॉलर से अधिक हो गई, जो २०२५ से दोगुनी से भी ज़्यादा है, जिसमें उत्तर कोरिया ८६% हमलों के लिए ज़िम्मेदार है और सबसे अमीर वॉलेट्स को निशाना बना रहा है।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
@@ -93,14 +108,14 @@
     },
     {
       "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "summary": "Il y a 13 ans, une faute de frappe ivre est devenue une philosophie d'investissement Bitcoin, rapportant largement aux premiers adeptes du 'HODL'.",
+      "summary": "Il y a 13 ans, une faute de frappe ivre est devenue une philosophie d'investissement Bitcoin, récompensant généreusement les premiers adeptes du 'HODL'.",
       "summaries": {
-        "fr": "Il y a 13 ans, une faute de frappe ivre est devenue une philosophie d'investissement Bitcoin, rapportant largement aux premiers adeptes du 'HODL'.",
+        "fr": "Il y a 13 ans, une faute de frappe ivre est devenue une philosophie d'investissement Bitcoin, récompensant généreusement les premiers adeptes du 'HODL'.",
         "en": "Thirteen years ago, a drunken typo evolved into a Bitcoin investment philosophy, rewarding early 'HODL' adopters significantly.",
-        "es": "Hace 13 años, un error tipográfico borracho se convirtió en una filosofía de inversión en Bitcoin, beneficiando enormemente a los primeros 'HODLers'.",
+        "es": "Hace 13 años, un error tipográfico por embriaguez se convirtió en una filosofía de inversión en Bitcoin, recompensando generosamente a los primeros 'HODLers'.",
         "de": "Vor 13 Jahren wurde aus einem betrunkenen Tippfehler eine Bitcoin-Investitionsphilosophie, die frühe 'HODLer' stark belohnte.",
         "pt-BR": "Há 13 anos, um erro de digitação bêbado se tornou uma filosofia de investimento em Bitcoin, recompensando generosamente os primeiros 'HODLers'.",
-        "hi": "तेरह साल पहले, एक नशे में हुई टाइपिंग गलती बिटकॉइन निवेशकों के लिए एक दर्शन बन गई, जिसने शुरुआती 'HODL' करने वालों को खूब फायदा पहुंचाया।"
+        "hi": "तेरह साल पहले, एक नशे में हुई टाइपिंग गलती बिटकॉइन निवेशकों के लिए एक दर्शन बन गई, जिसने शुरुआती 'HODL' करने वालों को खूब फायदा पहुँचाया।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
@@ -111,11 +126,11 @@
       "summary": "Coinbase a cessé de collaborer avec un fournisseur de vérification d'identité après une faille de sécurité ayant exposé les données de certains clients, tout en assurant que les fonds restent sécurisés.",
       "summaries": {
         "fr": "Coinbase a cessé de collaborer avec un fournisseur de vérification d'identité après une faille de sécurité ayant exposé les données de certains clients, tout en assurant que les fonds restent sécurisés.",
-        "en": "Coinbase stopped sharing data with an identity verification provider following a security breach affecting some customers, while confirming that funds remain secure.",
-        "es": "Coinbase dejó de compartir información con un proveedor de verificación de identidad tras una brecha de seguridad que afectó a algunos clientes, asegurando que los fondos siguen protegidos.",
-        "de": "Coinbase hat die Zusammenarbeit mit einem Anbieter für Identitätsprüfung nach einer Sicherheitslücke eingestellt, die einige Kunden betraf, und bestätigt, dass die Gelder sicher bleiben.",
-        "pt-BR": "A Coinbase interrompeu o compartilhamento de dados com um provedor de verificação de identidade após uma violação de segurança que afetou alguns clientes, garantindo que os fundos permanecem seguros.",
-        "hi": "कॉइनबेस ने एक पहचान सत्यापन कंपनी के साथ डेटा साझा करना बंद कर दिया है, जिसकी सुरक्षा में चूक के कारण कुछ ग्राहकों के डेटा प्रभावित हुए थे, जबकि यह सुनिश्चित किया गया कि ग्राहकों के फंड सुरक्षित हैं।"
+        "en": "Coinbase stopped working with an identity verification provider following a security breach affecting some customers, while confirming that funds remain secure.",
+        "es": "Coinbase dejó de colaborar con un proveedor de verificación de identidad tras una brecha de seguridad que afectó a algunos clientes, asegurando que los fondos siguen protegidos.",
+        "de": "Coinbase hat die Zusammenarbeit mit einem Anbieter für Identitätsprüfung nach einem Sicherheitsvorfall eingestellt, der einige Kunden betraf, und bestätigt, dass die Kundengelder sicher sind.",
+        "pt-BR": "A Coinbase interrompeu a parceria com um provedor de verificação de identidade após uma violação de segurança que afetou alguns clientes, garantindo que os fundos permanecem seguros.",
+        "hi": "कॉइनबेस ने एक सुरक्षा उल्लंघन के बाद पहचान सत्यापन कंपनी के साथ जानकारी साझा करना बंद कर दिया, जिसमें कुछ ग्राहकों के डेटा प्रभावित हुए, हालांकि ग्राहकों के फंड सुरक्षित बताए गए हैं।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
@@ -123,33 +138,18 @@
     },
     {
       "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "summary": "Un détenteur précoce de Bitcoin a transféré 23 millions de dollars en BTC après 15 ans d'inactivité, les pièces valant initialement 4 000 dollars en 2011.",
+      "summary": "Un détenteur précoce de Bitcoin a transféré 23 millions de dollars en BTC après 15 ans d'inactivité, ces pièces valant seulement 4 000 dollars en 2011.",
       "summaries": {
-        "fr": "Un détenteur précoce de Bitcoin a transféré 23 millions de dollars en BTC après 15 ans d'inactivité, les pièces valant initialement 4 000 dollars en 2011.",
-        "en": "An early Bitcoin holder moved $23 million in BTC after 15 years of dormancy, with the coins initially worth $4,000 in 2011.",
-        "es": "Un titular temprano de Bitcoin transfirió 23 millones de dólares en BTC tras 15 años de inactividad, cuando las monedas valían inicialmente 4,000 dólares en 2011.",
-        "de": "Ein früher Bitcoin-Inhaber hat nach 15 Jahren Inaktivität BTC im Wert von 23 Millionen Dollar transferiert, die 2011 ursprünglich 4.000 Dollar wert waren.",
-        "pt-BR": "Um detentor inicial de Bitcoin transferiu US$ 23 milhões em BTC após 15 anos de inatividade, quando as moedas valiam inicialmente US$ 4.000 em 2011.",
-        "hi": "एक प्रारंभिक बिटकॉइन धारक ने 15 वर्षों की निष्क्रियता के बाद 23 मिलियन डॉलर के बीटीसी को स्थानांतरित किया, जो 2011 में केवल 4,000 डॉलर के थे।"
+        "fr": "Un détenteur précoce de Bitcoin a transféré 23 millions de dollars en BTC après 15 ans d'inactivité, ces pièces valant seulement 4 000 dollars en 2011.",
+        "en": "An early Bitcoin holder moved $23 million in BTC after 15 years of dormancy, with the coins worth just over $4,000 in 2011.",
+        "es": "Un titular temprano de Bitcoin movió 23 millones de dólares en BTC tras 15 años de inactividad, monedas que valían poco más de 4,000 dólares en 2011.",
+        "de": "Ein früher Bitcoin-Inhaber hat nach 15 Jahren Inaktivität BTC im Wert von 23 Millionen Dollar transferiert, die 2011 nur etwas über 4.000 Dollar wert waren.",
+        "pt-BR": "Um detentor inicial de Bitcoin transferiu US$ 23 milhões em BTC após 15 anos de inatividade, moedas que valiam pouco mais de US$ 4.000 em 2011.",
+        "hi": "एक प्रारंभिक बिटकॉइन धारक ने 15 वर्षों की निष्क्रियता के बाद 23 मिलियन डॉलर के बीटीसी को स्थानांतरित किया, जो 2011 में केवल 4,000 डॉलर से अधिक के थे।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
       "publishedAt": "Fri, 18 Dec 2026 17:08:44 +0000"
-    },
-    {
-      "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "summary": "Le FBI révèle que des hackers nord-coréens se sont fait passer pour l'entreprise crypto 'CITA Lab' via de fausses offres d'emploi et des tests de code pour infecter des systèmes et voler des cryptomonnaies.",
-      "summaries": {
-        "fr": "Le FBI révèle que des hackers nord-coréens se sont fait passer pour l'entreprise crypto 'CITA Lab' via de fausses offres d'emploi et des tests de code pour infecter des systèmes et voler des cryptomonnaies.",
-        "en": "The FBI reported that North Korean hackers impersonated crypto firm 'CITA Lab' using fake job listings and code review tests to deploy malware and steal cryptocurrency.",
-        "es": "El FBI informó que hackers norcoreanos se hicieron pasar por la empresa de cripto 'CITA Lab' usando falsas ofertas de empleo y pruebas de revisión de código para instalar malware y robar criptomonedas.",
-        "de": "Das FBI gab bekannt, dass nordkoreanische Hacker sich als Krypto-Firma 'CITA Lab' ausgaben, um mit gefälschten Stellenangeboten und Code-Review-Tests Malware zu verbreiten und Kryptowährungen zu stehlen.",
-        "pt-BR": "O FBI informou que hackers norte-coreanos se passaram pela empresa de cripto 'CITA Lab' usando falsas ofertas de emprego e testes de revisão de código para instalar malware e roubar criptomoedas.",
-        "hi": "एफबीआई ने बताया कि उत्तर कोरियाई हैकर्स ने 'सिटा लैब' नामक क्रिप्टो फर्म के रूप में फर्जी नौकरी के विज्ञापन और कोड समीक्षा परीक्षणों का उपयोग करके मालवेयर फैलाया और क्रिप्टोकरेंसी चुराई।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-      "publishedAt": "Fri, 18 Dec 2026 13:18:36 +0000"
     }
   ]
 }
