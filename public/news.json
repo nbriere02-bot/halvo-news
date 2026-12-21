@@ -1,5 +1,5 @@
 {
-  "generatedAt": "20/12/2026 13:07 UTC",
+  "generatedAt": "21/12/2026 16:44 UTC",
   "items": [
     {
       "title": "Here’s what happened in crypto today",
@@ -9,147 +9,147 @@
         "en": "Summary of daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3, and crypto regulation.",
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
-        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulamentação de criptomoedas.",
-        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन को प्रभावित करने वाली दैनिक घटनाओं और रुझानों का सारांश।"
+        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
+        "hi": "क्रिप्टो में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन पर प्रभाव डालने वाली दैनिक घटनाओं और रुझानों का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 20 Dec 2026 12:15:00 +0000"
+      "publishedAt": "Mon, 21 Dec 2026 14:08:40 +0000"
     },
     {
-      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-      "summary": "Microsoft avance son passage à la cryptographie post-quantique hybride à fin 2027, au lieu de 2029 initialement prévu.",
+      "title": "Aptos community approves post-quantum signatures with 100% support",
+      "summary": "La communauté Aptos a approuvé à l'unanimité l'adoption de signatures post-quantiques pour sécuriser les comptes contre les attaques quantiques.",
       "summaries": {
-        "fr": "Microsoft avance son passage à la cryptographie post-quantique hybride à fin 2027, au lieu de 2029 initialement prévu.",
-        "en": "Microsoft is accelerating its shift to hybrid post-quantum cryptography, moving the target to late 2027 instead of 2029.",
-        "es": "Microsoft adelanta su transición a la criptografía híbrida post-cuántica para fines de 2027, en lugar de 2029.",
-        "de": "Microsoft beschleunigt den Übergang zur hybriden Post-Quanten-Kryptographie und verlegt das Ziel auf Ende 2027 statt 2029.",
-        "pt-BR": "A Microsoft está antecipando sua transição para a criptografia híbrida pós-quântica para o final de 2027, em vez de 2029.",
-        "hi": "माइक्रोसॉफ्ट ने अपनी हाइब्रिड पोस्ट-क्वांटम क्रिप्टोग्राफी की ओर संक्रमण को 2029 के बजाय 2027 के अंत तक तेजी से आगे बढ़ाया है।"
+        "fr": "La communauté Aptos a approuvé à l'unanimité l'adoption de signatures post-quantiques pour sécuriser les comptes contre les attaques quantiques.",
+        "en": "The Aptos community unanimously approved post-quantum signatures to secure accounts against quantum computing threats.",
+        "es": "La comunidad de Aptos aprobó por unanimidad firmas post-cuánticas para proteger cuentas contra amenazas de computación cuántica.",
+        "de": "Die Aptos-Community hat einstimmig quantensichere Signaturen zur Absicherung von Konten gegen Quantencomputer-Bedrohungen genehmigt.",
+        "pt-BR": "A comunidade Aptos aprovou por unanimidade assinaturas pós-quânticas para proteger contas contra ameaças de computação quântica.",
+        "hi": "एप्टोस समुदाय ने क्वांटम कंप्यूटिंग खतरों से खातों को सुरक्षित करने के लिए सर्वसम्मति से पोस्ट-क्वांटम हस्ताक्षर को मंजूरी दी।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 20 Dec 2026 11:53:00 +0000"
+      "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 21 Dec 2026 13:51:00 +0000"
     },
     {
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "summary": "Les développeurs d'Ethereum prévoient des mises à niveau en 2027 pour rendre les portefeuilles quantiques-sûrs sans nécessiter le déplacement des fonds.",
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+      "summary": "Une stratégie d'investissement a triplé ses achats de Bitcoin à 1 500 BTC, tout en dépensant 328,3 millions de dollars pour racheter des actions privilégiées après avoir levé 630 millions de dollars.",
       "summaries": {
-        "fr": "Les développeurs d'Ethereum prévoient des mises à niveau en 2027 pour rendre les portefeuilles quantiques-sûrs sans nécessiter le déplacement des fonds.",
-        "en": "Ethereum developers plan upgrades for 2027 to make wallets quantum-safe without requiring fund transfers.",
-        "es": "Los desarrolladores de Ethereum planean actualizaciones para 2027 que harán que las billeteras sean seguras contra computadoras cuánticas sin mover fondos.",
-        "de": "Ethereum-Entwickler planen Upgrades für 2027, um Wallets quantensicher zu machen, ohne dass Gelder bewegt werden müssen.",
-        "pt-BR": "Desenvolvedores do Ethereum planejam atualizações para 2027 para tornar as carteiras seguras contra computadores quânticos sem mover fundos.",
-        "hi": "एथेरियम के डेवलपर्स 2027 तक वॉलेट को क्वांटम-सुरक्षित बनाने के लिए अपग्रेड की योजना बना रहे हैं, बिना फंड ट्रांसफर किए।"
+        "fr": "Une stratégie d'investissement a triplé ses achats de Bitcoin à 1 500 BTC, tout en dépensant 328,3 millions de dollars pour racheter des actions privilégiées après avoir levé 630 millions de dollars.",
+        "en": "An investment strategy tripled its Bitcoin purchases to 1,500 BTC while spending $328.3 million on preferred share buybacks after raising $630 million.",
+        "es": "Una estrategia de inversión triplicó sus compras de Bitcoin a 1,500 BTC, gastando 328.3 millones de dólares en recompras de acciones preferentes tras recaudar 630 millones.",
+        "de": "Eine Investmentstrategie verdreifachte ihre Bitcoin-Käufe auf 1.500 BTC und gab 328,3 Millionen Dollar für den Rückkauf von Vorzugsaktien aus, nachdem 630 Millionen Dollar eingeworben wurden.",
+        "pt-BR": "Uma estratégia de investimento triplicou suas compras de Bitcoin para 1.500 BTC, gastando US$ 328,3 milhões em recompras de ações preferenciais após levantar US$ 630 milhões.",
+        "hi": "एक निवेश रणनीति ने बिटकॉइन की खरीद को तीन गुना बढ़ाकर 1,500 BTC कर दिया, और 630 मिलियन डॉलर जुटाने के बाद 328.3 मिलियन डॉलर प्राथमिक शेयरों की पुनर्खरीद पर खर्च किए।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 20 Dec 2026 09:05:00 +0000"
+      "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 21 Dec 2026 13:28:07 +0000"
     },
     {
-      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-      "summary": "En Corée du Sud, 80 % des détenteurs de cryptomonnaies ont plus de 40 ans et expriment des inquiétudes liées à la retraite et aux risques technologiques comme l’informatique quantique.",
+      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+      "summary": "Hong Kong ordonne aux courtiers en crypto de suspendre les retraits s'ils ne respectent pas les nouvelles mesures de sécurité, après plusieurs cyberattaques ayant entraîné des pertes pour les clients.",
       "summaries": {
-        "fr": "En Corée du Sud, 80 % des détenteurs de cryptomonnaies ont plus de 40 ans et expriment des inquiétudes liées à la retraite et aux risques technologiques comme l’informatique quantique.",
-        "en": "In South Korea, 80% of crypto holders are aged 40 and above, expressing concerns about retirement and technological risks like quantum computing.",
-        "es": "En Corea del Sur, el 80 % de los tenedores de criptomonedas tienen más de 40 años y muestran preocupación por la jubilación y riesgos tecnológicos como la computación cuántica.",
-        "de": "In Südkorea sind 80 % der Krypto-Investoren über 40 Jahre alt und äußern Bedenken hinsichtlich des Ruhestands und technologischer Risiken wie Quantencomputing.",
-        "pt-BR": "Na Coreia do Sul, 80% dos detentores de criptomoedas têm mais de 40 anos e demonstram preocupação com a aposentadoria e riscos tecnológicos, como a computação quântica.",
-        "hi": "दक्षिण कोरिया में, क्रिप्टोकरेंसी के 80% धारक 40 वर्ष या उससे अधिक आयु के हैं और वे सेवानिवृत्ति तथा क्वांटम कंप्यूटिंग जैसे तकनीकी जोखिमों को लेकर चिंतित हैं।"
+        "fr": "Hong Kong ordonne aux courtiers en crypto de suspendre les retraits s'ils ne respectent pas les nouvelles mesures de sécurité, après plusieurs cyberattaques ayant entraîné des pertes pour les clients.",
+        "en": "Hong Kong instructs crypto brokers to halt withdrawals unless they comply with new safeguards, following multiple cyberattacks that resulted in client asset losses.",
+        "es": "Hong Kong ordena a los corredores de cripto detener los retiros si no cumplen con nuevas medidas de seguridad, tras varios ciberataques que causaron pérdidas a clientes.",
+        "de": "Hongkong weist Krypto-Broker an, Auszahlungen einzustellen, sofern sie keine neuen Sicherheitsvorkehrungen erfüllen, nach mehreren Cyberangriffen mit Verlusten für Kunden.",
+        "pt-BR": "Hong Kong determina que corretoras de cripto suspendam saques se não cumprirem novas medidas de segurança, após vários ciberataques que resultaram em perdas para clientes.",
+        "hi": "हॉन्गकॉन्ग ने क्रिप्टो ब्रोकर्स को नई सुरक्षा उपायों का पालन न करने पर निकासी रोकने का निर्देश दिया है, पिछले साल कई साइबर हमलों के बाद ग्राहकों की संपत्ति का नुकसान हुआ था।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Sun, 20 Dec 2026 07:43:00 +0000"
+      "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 21 Dec 2026 12:53:55 +0000"
     },
     {
-      "title": "Binance restricts KuCoin transactions following EU sanctions",
-      "summary": "Binance limite les transactions avec KuCoin après les sanctions de l'UE, avertissant que les échanges avec des entités sanctionnées pourraient entraîner des restrictions de portefeuilles.",
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "summary": "Coinbase et Kakao Pay collaborent pour développer un stablecoin adossé au won sud-coréen et étendre sa présence sur les marchés mondiaux.",
       "summaries": {
-        "fr": "Binance limite les transactions avec KuCoin après les sanctions de l'UE, avertissant que les échanges avec des entités sanctionnées pourraient entraîner des restrictions de portefeuilles.",
-        "en": "Binance restricts transactions with KuCoin following EU sanctions, warning that dealings with sanctioned entities may lead to wallet restrictions.",
-        "es": "Binance limita las transacciones con KuCoin tras las sanciones de la UE, advirtiendo que las operaciones con entidades sancionadas podrían derivar en restricciones de billeteras.",
-        "de": "Binance schränkt Transaktionen mit KuCoin nach EU-Sanktionen ein und warnt, dass Geschäfte mit sanktionierten Entitäten zu Wallet-Beschränkungen führen könnten.",
-        "pt-BR": "Binance restringe transações com a KuCoin após sanções da UE, alertando que operações com entidades sancionadas podem resultar em restrições de carteiras.",
-        "hi": "ईयू प्रतिबंधों के बाद बिनेंस ने कूकॉइन के साथ लेनदेन पर प्रतिबंध लगाया, चेतावनी दी कि प्रतिबंधित संस्थाओं के साथ लेनदेन से वॉलेट पर प्रतिबंध लग सकता है।"
+        "fr": "Coinbase et Kakao Pay collaborent pour développer un stablecoin adossé au won sud-coréen et étendre sa présence sur les marchés mondiaux.",
+        "en": "Coinbase and Kakao Pay are partnering to develop a Korean won-backed stablecoin and expand its global market reach.",
+        "es": "Coinbase y Kakao Pay colaboran para desarrollar un stablecoin respaldado por el won surcoreano y expandir su alcance en mercados globales.",
+        "de": "Coinbase und Kakao Pay arbeiten an einem durch den südkoreanischen Won gedeckten Stablecoin und dessen globaler Markterschließung.",
+        "pt-BR": "Coinbase e Kakao Pay estão colaborando para desenvolver um stablecoin lastreado no won sul-coreano e expandir seu alcance nos mercados globais.",
+        "hi": "कोइनबेस और काकाओ पे दक्षिण कोरियाई वोन द्वारा समर्थित एक स्टेबलकॉइन विकसित करने और वैश्विक बाजारों में इसकी पहुंच बढ़ाने के लिए साझेदारी कर रहे हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Fri, 18 Dec 2026 22:05:48 +0000"
+      "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Mon, 21 Dec 2026 12:14:52 +0000"
     },
     {
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "summary": "Les réseaux de scaling Ethereum Base et Arbitrum accélèrent les mises à niveau pour résister aux ordinateurs quantiques d'ici 2027.",
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "summary": "Bitmine détient désormais 6,1 millions d'ETH, soit 5% de l'offre d'Ethereum, après 17 mois de stratégie d'achat hebdomadaire sans annonce d'arrêt.",
       "summaries": {
-        "fr": "Les réseaux de scaling Ethereum Base et Arbitrum accélèrent les mises à niveau pour résister aux ordinateurs quantiques d'ici 2027.",
-        "en": "Ethereum scaling networks Base and Arbitrum are accelerating upgrades to become quantum-resistant by 2027.",
-        "es": "Las redes de escalado de Ethereum Base y Arbitrum aceleran actualizaciones para resistir a computadoras cuánticas para 2027.",
-        "de": "Die Ethereum-Skalierungsnetzwerke Base und Arbitrum beschleunigen Upgrades, um bis 2027 quantenresistent zu werden.",
-        "pt-BR": "As redes de escalonamento Ethereum Base e Arbitrum estão acelerando atualizações para se tornarem resistentes a computadores quânticos até 2027.",
-        "hi": "एथेरियम स्केलिंग नेटवर्क Base और Arbitrum 2027 तक क्वांटम-प्रतिरोधी बनने के लिए अपग्रेड में तेजी ला रहे हैं।"
+        "fr": "Bitmine détient désormais 6,1 millions d'ETH, soit 5% de l'offre d'Ethereum, après 17 mois de stratégie d'achat hebdomadaire sans annonce d'arrêt.",
+        "en": "Bitmine now holds 6.1 million ETH, representing 5% of Ethereum's supply, after 17 months of weekly purchases with no indication of stopping.",
+        "es": "Bitmine posee ahora 6,1 millones de ETH, el 5% del suministro de Ethereum, tras 17 meses de compras semanales sin anunciar su fin.",
+        "de": "Bitmine hält nun 6,1 Millionen ETH, was 5% des Ethereum-Angebots entspricht, nach 17 Monaten wöchentlicher Käufe ohne Ankündigung eines Stopps.",
+        "pt-BR": "Bitmine agora possui 6,1 milhões de ETH, 5% do suprimento de Ethereum, após 17 meses de compras semanais sem anunciar interrupção.",
+        "hi": "बिटमाइन अब 61 लाख ईटीएच रखता है, जो एथेरियम की आपूर्ति का 5% है, 17 महीने के साप्ताहिक खरीदारी के बाद बिना रोक की घोषणा के।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-      "publishedAt": "Sat, 19 Dec 2026 15:01:03 +0000"
+      "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+      "publishedAt": "Mon, 21 Dec 2026 14:28:41 +0000"
     },
     {
-      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "summary": "Les vols de cryptomonnaies ont dépassé 10 milliards de dollars en 2026, plus du double de 2025, la Corée du Nord étant responsable de 86 % des attaques ciblant surtout les portefeuilles les plus riches.",
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "summary": "Adam Back a suscité des spéculations en évoquant sur X un possible mouvement des bitcoins de Satoshi Nakamoto, soulevant des questions sur les conséquences.",
       "summaries": {
-        "fr": "Les vols de cryptomonnaies ont dépassé 10 milliards de dollars en 2026, plus du double de 2025, la Corée du Nord étant responsable de 86 % des attaques ciblant surtout les portefeuilles les plus riches.",
-        "en": "Crypto thefts surpassed $10 billion in 2026, more than double 2025's total, with North Korea accounting for 86% of attacks, increasingly targeting the wealthiest wallets.",
-        "es": "Los robos de criptomonedas superaron los 10 mil millones de dólares en 2026, más del doble que en 2025, con Corea del Norte detrás del 86% de los ataques, enfocados en las billeteras más ricas.",
-        "de": "Kryptodiebstähle überstiegen 2026 die 10-Milliarden-Dollar-Marke, mehr als doppelt so viel wie 2025, wobei Nordkorea für 86 % der Angriffe verantwortlich war und vor allem die reichsten Wallets ins Visier nahm.",
-        "pt-BR": "Os roubos de criptomoedas ultrapassaram US$ 10 bilhões em 2026, mais que o dobro de 2025, com a Coreia do Norte responsável por 86% dos ataques, visando principalmente as carteiras mais ricas.",
-        "hi": "२०२६ में क्रिप्टो चोरी १० अरब डॉलर से अधिक हो गई, जो २०२५ से दोगुनी से भी ज़्यादा है, जिसमें उत्तर कोरिया ८६% हमलों के लिए ज़िम्मेदार है और सबसे अमीर वॉलेट्स को निशाना बना रहा है।"
+        "fr": "Adam Back a suscité des spéculations en évoquant sur X un possible mouvement des bitcoins de Satoshi Nakamoto, soulevant des questions sur les conséquences.",
+        "en": "Adam Back sparked speculation on X by suggesting Satoshi Nakamoto’s bitcoins may be moving, raising questions about potential implications.",
+        "es": "Adam Back generó especulaciones en X al sugerir que los bitcoins de Satoshi Nakamoto podrían estar moviéndose, planteando dudas sobre las consecuencias.",
+        "de": "Adam Back löste auf X Spekulationen aus, indem er andeutete, dass Satoshi Nakamotos Bitcoins möglicherweise bewegt werden, was Fragen zu möglichen Folgen aufwirft.",
+        "pt-BR": "Adam Back gerou especulações no X ao sugerir que os bitcoins de Satoshi Nakamoto podem estar se movendo, levantando questões sobre as possíveis consequências.",
+        "hi": "एडम बैक ने एक्स पर सतोशी नाकामोतो के बिटकॉइन के संभावित हिलने की बात कहकर अटकलें पैदा कीं, जिससे इसके संभावित प्रभावों पर सवाल उठे।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "publishedAt": "Fri, 18 Dec 2026 21:36:02 +0000"
+      "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+      "publishedAt": "Mon, 21 Dec 2026 13:35:36 +0000"
     },
     {
-      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-      "summary": "Il y a 13 ans, une faute de frappe ivre est devenue une philosophie d'investissement Bitcoin, récompensant généreusement les premiers adeptes du 'HODL'.",
+      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+      "summary": "Une entreprise de Michael Saylor a acheté 1 500 BTC pour 68,3 millions de dollars et a dépensé 328 millions pour racheter des actions préférées STRC, financés par 630 millions de ventes d'actions MSTR.",
       "summaries": {
-        "fr": "Il y a 13 ans, une faute de frappe ivre est devenue une philosophie d'investissement Bitcoin, récompensant généreusement les premiers adeptes du 'HODL'.",
-        "en": "Thirteen years ago, a drunken typo evolved into a Bitcoin investment philosophy, rewarding early 'HODL' adopters significantly.",
-        "es": "Hace 13 años, un error tipográfico por embriaguez se convirtió en una filosofía de inversión en Bitcoin, recompensando generosamente a los primeros 'HODLers'.",
-        "de": "Vor 13 Jahren wurde aus einem betrunkenen Tippfehler eine Bitcoin-Investitionsphilosophie, die frühe 'HODLer' stark belohnte.",
-        "pt-BR": "Há 13 anos, um erro de digitação bêbado se tornou uma filosofia de investimento em Bitcoin, recompensando generosamente os primeiros 'HODLers'.",
-        "hi": "तेरह साल पहले, एक नशे में हुई टाइपिंग गलती बिटकॉइन निवेशकों के लिए एक दर्शन बन गई, जिसने शुरुआती 'HODL' करने वालों को खूब फायदा पहुँचाया।"
+        "fr": "Une entreprise de Michael Saylor a acheté 1 500 BTC pour 68,3 millions de dollars et a dépensé 328 millions pour racheter des actions préférées STRC, financés par 630 millions de ventes d'actions MSTR.",
+        "en": "Michael Saylor's firm purchased 1,500 BTC for $68.3 million and spent $328 million to buy back STRC preferred stock, funded by $630 million in MSTR stock sales.",
+        "es": "La empresa de Michael Saylor compró 1.500 BTC por 68,3 millones de dólares y gastó 328 millones en recomprar acciones preferentes de STRC, financiados con 630 millones en ventas de acciones de MSTR.",
+        "de": "Michael Saylor's Unternehmen kaufte 1.500 BTC für 68,3 Millionen Dollar und gab 328 Millionen für den Rückkauf von STRC-Vorzugsaktien aus, finanziert durch den Verkauf von MSTR-Aktien im Wert von 630 Millionen Dollar.",
+        "pt-BR": "A empresa de Michael Saylor comprou 1.500 BTC por US$ 68,3 milhões e gastou US$ 328 milhões para recomprar ações preferenciais da STRC, financiados pela venda de US$ 630 milhões em ações da MSTR.",
+        "hi": "माइकल सaylor की कंपनी ने 1,500 BTC 68.3 मिलियन डॉलर में खरीदे और STRC की पसंदीदा स्टॉक को वापस खरीदने के लिए 328 मिलियन डॉलर खर्च किए, जिसे MSTR के 630 मिलियन डॉलर के स्टॉक बिक्री से वित्तपोषित किया गया।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-      "publishedAt": "Fri, 18 Dec 2026 19:36:02 +0000"
+      "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+      "publishedAt": "Mon, 21 Dec 2026 13:27:48 +0000"
     },
     {
-      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "summary": "Coinbase a cessé de collaborer avec un fournisseur de vérification d'identité après une faille de sécurité ayant exposé les données de certains clients, tout en assurant que les fonds restent sécurisés.",
+      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+      "summary": "Le Sénat a confirmé quatre nouveaux commissaires bipartisans à la SEC et la CFTC, incluant des régulateurs axés sur les cryptomonnaies.",
       "summaries": {
-        "fr": "Coinbase a cessé de collaborer avec un fournisseur de vérification d'identité après une faille de sécurité ayant exposé les données de certains clients, tout en assurant que les fonds restent sécurisés.",
-        "en": "Coinbase stopped working with an identity verification provider following a security breach affecting some customers, while confirming that funds remain secure.",
-        "es": "Coinbase dejó de colaborar con un proveedor de verificación de identidad tras una brecha de seguridad que afectó a algunos clientes, asegurando que los fondos siguen protegidos.",
-        "de": "Coinbase hat die Zusammenarbeit mit einem Anbieter für Identitätsprüfung nach einem Sicherheitsvorfall eingestellt, der einige Kunden betraf, und bestätigt, dass die Kundengelder sicher sind.",
-        "pt-BR": "A Coinbase interrompeu a parceria com um provedor de verificação de identidade após uma violação de segurança que afetou alguns clientes, garantindo que os fundos permanecem seguros.",
-        "hi": "कॉइनबेस ने एक सुरक्षा उल्लंघन के बाद पहचान सत्यापन कंपनी के साथ जानकारी साझा करना बंद कर दिया, जिसमें कुछ ग्राहकों के डेटा प्रभावित हुए, हालांकि ग्राहकों के फंड सुरक्षित बताए गए हैं।"
+        "fr": "Le Sénat a confirmé quatre nouveaux commissaires bipartisans à la SEC et la CFTC, incluant des régulateurs axés sur les cryptomonnaies.",
+        "en": "The Senate confirmed four bipartisan commissioners to the SEC and CFTC, including crypto-focused regulators.",
+        "es": "El Senado confirmó cuatro nuevos comisionados bipartidistas para la SEC y la CFTC, incluyendo reguladores enfocados en criptomonedas.",
+        "de": "Der Senat bestätigte vier parteiübergreifende Kommissare für die SEC und CFTC, darunter auf Krypto spezialisierte Regulierer.",
+        "pt-BR": "O Senado confirmou quatro novos comissários bipartidários para a SEC e a CFTC, incluindo reguladores focados em cripto.",
+        "hi": "सीनेट ने एसईसी और सीएफटीसी के लिए चार द्विदलीय आयुक्तों की पुष्टि की, जिनमें क्रिप्टो पर केंद्रित नियामक शामिल हैं।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-      "publishedAt": "Fri, 18 Dec 2026 17:52:03 +0000"
+      "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+      "publishedAt": "Mon, 21 Dec 2026 12:48:18 +0000"
     },
     {
-      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "summary": "Un détenteur précoce de Bitcoin a transféré 23 millions de dollars en BTC après 15 ans d'inactivité, ces pièces valant seulement 4 000 dollars en 2011.",
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "summary": "Brian Armstrong, PDG de Coinbase, déclare que la majorité des tokens crypto étaient du 'bruit et de la spéculation', désormais révolus, citant Bitcoin, les stablecoins, les actions tokenisées, le prêt DeFi et l'IA comme solutions viables.",
       "summaries": {
-        "fr": "Un détenteur précoce de Bitcoin a transféré 23 millions de dollars en BTC après 15 ans d'inactivité, ces pièces valant seulement 4 000 dollars en 2011.",
-        "en": "An early Bitcoin holder moved $23 million in BTC after 15 years of dormancy, with the coins worth just over $4,000 in 2011.",
-        "es": "Un titular temprano de Bitcoin movió 23 millones de dólares en BTC tras 15 años de inactividad, monedas que valían poco más de 4,000 dólares en 2011.",
-        "de": "Ein früher Bitcoin-Inhaber hat nach 15 Jahren Inaktivität BTC im Wert von 23 Millionen Dollar transferiert, die 2011 nur etwas über 4.000 Dollar wert waren.",
-        "pt-BR": "Um detentor inicial de Bitcoin transferiu US$ 23 milhões em BTC após 15 anos de inatividade, moedas que valiam pouco mais de US$ 4.000 em 2011.",
-        "hi": "एक प्रारंभिक बिटकॉइन धारक ने 15 वर्षों की निष्क्रियता के बाद 23 मिलियन डॉलर के बीटीसी को स्थानांतरित किया, जो 2011 में केवल 4,000 डॉलर से अधिक के थे।"
+        "fr": "Brian Armstrong, PDG de Coinbase, déclare que la majorité des tokens crypto étaient du 'bruit et de la spéculation', désormais révolus, citant Bitcoin, les stablecoins, les actions tokenisées, le prêt DeFi et l'IA comme solutions viables.",
+        "en": "Coinbase CEO Brian Armstrong states that most crypto tokens were 'noise and speculation,' now over, highlighting Bitcoin, stablecoins, tokenized stocks, DeFi lending, and AI as viable solutions.",
+        "es": "Brian Armstrong, CEO de Coinbase, afirma que la mayoría de los tokens cripto eran 'ruido y especulación', fase ya superada, destacando Bitcoin, stablecoins, acciones tokenizadas, préstamos DeFi e IA como soluciones viables.",
+        "de": "Coinbase-CEO Brian Armstrong erklärt, dass die meisten Krypto-Tokens 'Lärm und Spekulation' waren, diese Phase nun vorbei sei, und nennt Bitcoin, Stablecoins, tokenisierte Aktien, DeFi-Kredite und KI als funktionierende Lösungen.",
+        "pt-BR": "Brian Armstrong, CEO da Coinbase, afirma que a maioria dos tokens de cripto eram 'ruído e especulação', fase agora encerrada, destacando Bitcoin, stablecoins, ações tokenizadas, empréstimos DeFi e IA como soluções viáveis.",
+        "hi": "कॉइनबेस के सीईओ ब्रायन आर्मस्ट्रांग ने कहा कि अधिकांश क्रिप्टो टोकन 'शोर और सट्टेबाजी' थे, जो अब खत्म हो चुकी है, और बिटकॉइन, स्टेबलकॉइन्स, टोकनाइज्ड स्टॉक्स, डेफी लेंडिंग और एआई को व्यावहारिक समाधान बताया।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-      "publishedAt": "Fri, 18 Dec 2026 17:08:44 +0000"
+      "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "publishedAt": "Mon, 21 Dec 2026 10:37:09 +0000"
     }
   ]
 }
