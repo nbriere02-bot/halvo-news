@@ -1,91 +1,136 @@
 {
-  "generatedAt": "23/12/2026 14:43 UTC",
+  "generatedAt": "24/12/2026 14:44 UTC",
   "items": [
     {
-      "title": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-      "summary": "Un investisseur des Émirats arabes unis, soutenu par la famille royale, a cédé sa participation de 49 % dans World Liberty Financial à un fonds caritatif américain, après un accord d'achat de 500 millions de dollars en 2025.",
+      "title": "Here’s what happened in crypto today",
+      "summary": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
       "summaries": {
-        "fr": "Un investisseur des Émirats arabes unis, soutenu par la famille royale, a cédé sa participation de 49 % dans World Liberty Financial à un fonds caritatif américain, après un accord d'achat de 500 millions de dollars en 2025.",
-        "en": "A UAE royal-backed investor donated its 49% stake in World Liberty Financial to a US charitable trust after agreeing to pay $500 million for it in 2025.",
-        "es": "Un inversor respaldado por la realeza de los Emiratos Árabes Unidos donó su participación del 49 % en World Liberty Financial a un fideicomiso benéfico estadounidense tras acordar pagar 500 millones de dólares en 2025.",
-        "de": "Ein von der königlichen Familie der VAE unterstützter Investor hat seinen 49 %-Anteil an World Liberty Financial nach einer Kaufvereinbarung über 500 Millionen Dollar im Jahr 2025 an einen US-Wohltätigkeitsfonds übertragen.",
-        "pt-BR": "Um investidor apoiado pela realeza dos Emirados Árabes Unidos doou sua participação de 49% na World Liberty Financial para um fundo de caridade dos EUA após concordar em pagar US$ 500 milhões por ela em 2025.",
-        "hi": "संयुक्त अरब अमीरात के शाही परिवार द्वारा समर्थित एक निवेशक ने 2025 में 50 करोड़ डॉलर में खरीदने के समझौते के बाद वर्ल्ड लिबर्टी फाइनेंशियल में अपनी 49% हिस्सेदारी एक अमेरिकी धर्मार्थ ट्रस्ट को दान कर दी।"
+        "fr": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
+        "en": "Summary of daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3, and crypto regulation.",
+        "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
+        "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
+        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
+        "hi": "बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन को प्रभावित करने वाली दैनिक प्रवृत्तियों और घटनाओं का सारांश।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 12:54:54 +0000"
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 13:25:01 +0000"
     },
     {
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "summary": "Les développeurs d'Ethereum soutiennent PQ Orbit, une mise à niveau post-quantique pour renforcer la résistance des signatures des validateurs, mais cela pourrait entraîner des variations accrues des récompenses de staking pour les petits validateurs.",
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "summary": "La plus grande banque russe, Sberbank, a lancé le trading de Bitcoin et d'Ether dans son application bancaire, après avoir reçu plus de 40 000 demandes de portefeuilles crypto depuis début décembre.",
       "summaries": {
-        "fr": "Les développeurs d'Ethereum soutiennent PQ Orbit, une mise à niveau post-quantique pour renforcer la résistance des signatures des validateurs, mais cela pourrait entraîner des variations accrues des récompenses de staking pour les petits validateurs.",
-        "en": "Ethereum developers support PQ Orbit, a post-quantum upgrade to enhance validator signature resistance, though smaller validators may face greater staking reward fluctuations.",
-        "es": "Los desarrolladores de Ethereum respaldan PQ Orbit, una actualización post-cuántica para fortalecer la resistencia de las firmas de los validadores, aunque los validadores más pequeños podrían enfrentar mayores fluctuaciones en las recompensas de staking.",
-        "de": "Ethereum-Entwickler unterstützen PQ Orbit, ein Post-Quantum-Upgrade zur Stärkung der Widerstandsfähigkeit von Validator-Signaturen, wobei kleinere Validatoren jedoch größere Schwankungen bei den Staking-Belohnungen erleben könnten.",
-        "pt-BR": "Desenvolvedores do Ethereum apoiam o PQ Orbit, uma atualização pós-quântica para fortalecer a resistência das assinaturas dos validadores, mas pequenos validadores podem enfrentar maiores flutuações nas recompensas de staking.",
-        "hi": "एथेरियम के डेवलपर्स PQ Orbit का समर्थन कर रहे हैं, जो एक पोस्ट-क्वांटम अपग्रेड है ताकि वैलिडेटर्स की सिग्नेचर प्रतिरोधकता को मजबूत किया जा सके, हालांकि छोटे वैलिडेटर्स को स्टेकिंग रिवॉर्ड्स में अधिक उतार-चढ़ाव का सामना करना पड़ सकता है।"
+        "fr": "La plus grande banque russe, Sberbank, a lancé le trading de Bitcoin et d'Ether dans son application bancaire, après avoir reçu plus de 40 000 demandes de portefeuilles crypto depuis début décembre.",
+        "en": "Russia's largest bank, Sberbank, has launched Bitcoin and Ether trading in its banking app, following over 40,000 crypto wallet applications since early December.",
+        "es": "El banco más grande de Rusia, Sberbank, ha lanzado la negociación de Bitcoin y Ether en su aplicación bancaria, tras recibir más de 40.000 solicitudes de billeteras de criptomonedas desde principios de diciembre.",
+        "de": "Russlands größte Bank, Sberbank, hat den Handel mit Bitcoin und Ether in ihrer Banking-App eingeführt, nachdem seit Anfang Dezember über 40.000 Anträge auf Krypto-Wallets eingegangen sind.",
+        "pt-BR": "O maior banco da Rússia, Sberbank, lançou a negociação de Bitcoin e Ether em seu aplicativo bancário, após receber mais de 40.000 solicitações de carteiras de criptomoedas desde o início de dezembro.",
+        "hi": "रूस का सबसे बड़ा बैंक, स्बेरबैंक, ने अपने बैंकिंग ऐप में बिटकॉइन और एथर ट्रेडिंग शुरू की है, दिसंबर की शुरुआत से अब तक 40,000 से अधिक क्रिप्टो वॉलेट आवेदन प्राप्त होने के बाद।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 12:30:44 +0000"
+      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 12:24:16 +0000"
     },
     {
-      "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-      "summary": "Le PDG de Paribu annonce un vol de 13,6 millions de dollars dans les portefeuilles chauds de la plateforme en 12 minutes, avant que le système de sécurité ne bloque les accès non autorisés.",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "summary": "Le Trésor américain finalise des règles pour la supervision étatique des stablecoins, permettant aux émetteurs agréés par les États de continuer à opérer pendant 12 mois pendant l'examen fédéral.",
       "summaries": {
-        "fr": "Le PDG de Paribu annonce un vol de 13,6 millions de dollars dans les portefeuilles chauds de la plateforme en 12 minutes, avant que le système de sécurité ne bloque les accès non autorisés.",
-        "en": "Paribu CEO reports a $13.6 million theft from the exchange's hot wallets in 12 minutes before security systems halted further unauthorized access.",
-        "es": "El CEO de Paribu informa sobre un robo de 13,6 millones de dólares en las carteras calientes de la plataforma en 12 minutos, antes de que el sistema de seguridad bloqueara accesos no autorizados.",
-        "de": "Der CEO von Paribu meldet einen Diebstahl von 13,6 Millionen Dollar aus den Hot Wallets der Börse innerhalb von 12 Minuten, bevor das Sicherheitssystem weitere unautorisierte Zugriffe blockierte.",
-        "pt-BR": "O CEO da Paribu relata um roubo de 13,6 milhões de dólares das carteiras quentes da exchange em 12 minutos, antes que o sistema de segurança bloqueasse acessos não autorizados.",
-        "hi": "पैरिबु के सीईओ ने बताया कि हैकर्स ने एक्सचेंज के हॉट वॉलेट से 12 मिनट में 13.6 मिलियन डॉलर चुराए, इससे पहले कि सुरक्षा प्रणाली ने अनधिकृत पहुंच को रोक दिया।"
+        "fr": "Le Trésor américain finalise des règles pour la supervision étatique des stablecoins, permettant aux émetteurs agréés par les États de continuer à opérer pendant 12 mois pendant l'examen fédéral.",
+        "en": "The US Treasury finalizes rules for state oversight of stablecoins, allowing state-licensed issuers to operate for up to 12 months while federal regulators review state frameworks.",
+        "es": "El Tesoro de EE.UU. finaliza normas para la supervisión estatal de stablecoins, permitiendo a los emisores con licencia estatal operar hasta 12 meses mientras los reguladores federales revisan los marcos estatales.",
+        "de": "Das US-Finanzministerium schließt Regeln für die staatliche Aufsicht über Stablecoins ab und ermöglicht lizenzierten Emittenten, bis zu 12 Monate weiterzuarbeiten, während Bundesregulierer die staatlichen Rahmenwerke prüfen.",
+        "pt-BR": "O Tesouro dos EUA finaliza regras para supervisão estadual de stablecoins, permitindo que emissores licenciados pelos estados operem por até 12 meses enquanto reguladores federais revisam os frameworks estaduais.",
+        "hi": "अमेरिकी ट्रेजरी ने स्टेबलकॉइन्स की राज्य स्तरीय निगरानी के लिए नियमों को अंतिम रूप दिया है, जिससे राज्य लाइसेंस प्राप्त जारीकर्ता संघीय नियामकों द्वारा राज्य ढांचे की समीक्षा के दौरान 12 महीने तक काम कर सकते हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 11:46:08 +0000"
+      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 10:56:22 +0000"
     },
     {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "summary": "Des experts en crypto fournissent des conseils pour répondre aux questions gênantes sur les pertes en Bitcoin, les menaces quantiques et les liens avec Wall Street lors des repas de Noël.",
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "summary": "Le Bitcoin et les actions asiatiques ont légèrement progressé après que les États-Unis et la Chine ont prolongé leur trêve commerciale de six mois, réduisant les craintes de nouvelles hausses de tarifs.",
       "summaries": {
-        "fr": "Des experts en crypto fournissent des conseils pour répondre aux questions gênantes sur les pertes en Bitcoin, les menaces quantiques et les liens avec Wall Street lors des repas de Noël.",
-        "en": "Crypto experts offer tips on handling awkward Christmas dinner questions about Bitcoin losses, quantum threats, and Wall Street connections.",
-        "es": "Expertos en cripto dan consejos para responder preguntas incómodas sobre pérdidas en Bitcoin, amenazas cuánticas y vínculos con Wall Street durante las cenas navideñas.",
-        "de": "Krypto-Experten geben Tipps, wie man unangenehme Fragen zu Bitcoin-Verlusten, Quantenbedrohungen und Verbindungen zu Wall Street beim Weihnachtsessen beantwortet.",
-        "pt-BR": "Especialistas em cripto dão dicas sobre como lidar com perguntas constrangedoras sobre perdas com Bitcoin, ameaças quânticas e ligações com Wall Street durante o jantar de Natal.",
-        "hi": "क्रिप्टो विशेषज्ञ बिटकॉइन के नुकसान, क्वांटम खतरों और वॉल स्ट्रीट से संबंधित क्रिसमस डिनर के दौरान पूछे जाने वाले असहज सवालों का जवाब देने के सुझाव देते हैं।"
+        "fr": "Le Bitcoin et les actions asiatiques ont légèrement progressé après que les États-Unis et la Chine ont prolongé leur trêve commerciale de six mois, réduisant les craintes de nouvelles hausses de tarifs.",
+        "en": "Bitcoin and Asian stocks rose slightly after the US and China extended their trade truce by six months, easing concerns over further tariff increases.",
+        "es": "El Bitcoin y las acciones asiáticas subieron levemente tras la extensión de la tregua comercial entre EE.UU. y China por seis meses, aliviando temores de nuevos aumentos arancelarios.",
+        "de": "Bitcoin und asiatische Aktien stiegen leicht, nachdem die USA und China ihren Handelswaffenstillstand um sechs Monate verlängert hatten, was die Befürchtungen weiterer Zollerhöhungen verringerte.",
+        "pt-BR": "O Bitcoin e as ações asiáticas subiram levemente após os EUA e a China estenderem sua trégua comercial por seis meses, aliviando temores de novos aumentos de tarifas.",
+        "hi": "अमेरिका और चीन के बीच व्यापार युद्ध में छह महीने की राहत के बाद बिटकॉइन और एशियाई शेयरों में मामूली वृद्धि हुई, जिससे नए टैरिफ बढ़ोतरी की चिंताएं कम हुईं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 11:00:00 +0000"
+      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 09:08:08 +0000"
     },
     {
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "summary": "Un groupe de travail français propose de faire de Paris un hub pour les actions tokenisées d'ici 2030, nécessitant une harmonisation juridique européenne pour les titres et droits des actionnaires sur la blockchain.",
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "summary": "Une enquête de la Banque de Corée révèle que plus de 70 % des banques et courtiers interrogés envisagent des transactions avec des stablecoins, et 40 % prévoient d'augmenter leurs investissements en actions dans les exchanges crypto.",
       "summaries": {
-        "fr": "Un groupe de travail français propose de faire de Paris un hub pour les actions tokenisées d'ici 2030, nécessitant une harmonisation juridique européenne pour les titres et droits des actionnaires sur la blockchain.",
-        "en": "A French working group proposes making Paris a tokenized stock hub by 2030, requiring EU-wide legal harmonization for securities and shareholder rights on the blockchain.",
-        "es": "Un grupo de trabajo francés propone convertir a París en un centro de acciones tokenizadas para 2030, requiriendo una armonización legal en la UE para valores y derechos de accionistas en blockchain.",
-        "de": "Eine französische Arbeitsgruppe schlägt vor, Paris bis 2030 zu einem Zentrum für tokenisierte Aktien zu machen, was eine EU-weite rechtliche Harmonisierung für Wertpapiere und Aktionärsrechte auf der Blockchain erfordert.",
-        "pt-BR": "Um grupo de trabalho francês propõe transformar Paris em um centro de ações tokenizadas até 2030, exigindo harmonização jurídica na UE para títulos e direitos dos acionistas na blockchain.",
-        "hi": "फ़्रांस का एक कार्य समूह 2030 तक पेरिस को टोकनाइज़्ड स्टॉक हब बनाने का प्रस्ताव रखता है, इसके लिए यूरोपीय संघ में टोकनाइज़्ड प्रतिभूतियों और शेयरधारकों के अधिकारों को ब्लॉकचेन पर मान्यता देने के लिए कानूनी सामंजस्य की आवश्यकता होगी।"
+        "fr": "Une enquête de la Banque de Corée révèle que plus de 70 % des banques et courtiers interrogés envisagent des transactions avec des stablecoins, et 40 % prévoient d'augmenter leurs investissements en actions dans les exchanges crypto.",
+        "en": "A Bank of Korea survey found that over 70% of surveyed banks and brokers are considering stablecoin deals, with 40% planning to increase equity investments in crypto exchanges.",
+        "es": "Una encuesta del Banco de Corea reveló que más del 70% de los bancos y corredores encuestados consideran acuerdos con stablecoins, y el 40% planea aumentar sus inversiones en acciones de exchanges de cripto.",
+        "de": "Eine Umfrage der Bank of Korea ergab, dass über 70 % der befragten Banken und Broker Stablecoin-Geschäfte in Betracht ziehen und 40 % planen, ihre Eigenkapitalinvestitionen in Krypto-Börsen zu erhöhen.",
+        "pt-BR": "Uma pesquisa do Banco da Coreia revelou que mais de 70% dos bancos e corretoras pesquisados consideram acordos com stablecoins, e 40% planejam aumentar seus investimentos em ações de exchanges de cripto.",
+        "hi": "कोरिया बैंक के एक सर्वेक्षण में पाया गया कि सर्वेक्षण में शामिल 70% से अधिक बैंक और ब्रोकर स्टेबलकॉइन सौदों पर विचार कर रहे हैं, और 40% क्रिप्टो एक्सचेंजों में इक्विटी निवेश बढ़ाने की योजना बना रहे हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 23 Dec 2026 10:44:56 +0000"
+      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 24 Dec 2026 04:27:05 +0000"
+    },
+    {
+      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "summary": "Solana a déployé sa plus grande mise à jour historique et séduit Western Union, mais le SOL n'a pas échappé à la baisse du marché.",
+      "summaries": {
+        "fr": "Solana a déployé sa plus grande mise à jour historique et séduit Western Union, mais le SOL n'a pas échappé à la baisse du marché.",
+        "en": "Solana rolled out its largest upgrade ever and partnered with Western Union, yet SOL still faced the market downturn.",
+        "es": "Solana implementó su mayor actualización histórica y se asoció con Western Union, pero el SOL no evitó la caída del mercado.",
+        "de": "Solana führte das größte Upgrade seiner Geschichte durch und gewann Western Union als Partner, doch SOL blieb vom Marktrückgang nicht verschont.",
+        "pt-BR": "Solana lançou sua maior atualização histórica e fechou parceria com a Western Union, mas o SOL não escapou da queda do mercado.",
+        "hi": "सोलाना ने अपना सबसे बड़ा अपग्रेड लॉन्च किया और वेस्टर्न यूनियन के साथ साझेदारी की, लेकिन SOL बाजार की गिरावट से बच नहीं सका।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+      "publishedAt": "Thu, 24 Dec 2026 14:01:03 +0000"
+    },
+    {
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "summary": "En 2026, les développeurs d'Ethereum ont planifié une refonte majeure du protocole pour contrer les menaces croissantes de l'informatique quantique et de l'IA.",
+      "summaries": {
+        "fr": "En 2026, les développeurs d'Ethereum ont planifié une refonte majeure du protocole pour contrer les menaces croissantes de l'informatique quantique et de l'IA.",
+        "en": "In 2026, Ethereum developers planned a major overhaul of the protocol to address growing threats from quantum computing and AI.",
+        "es": "En 2026, los desarrolladores de Ethereum planearon una remodelación importante del protocolo para enfrentar las crecientes amenazas de la computación cuántica y la IA.",
+        "de": "Im Jahr 2026 planten die Entwickler von Ethereum eine umfassende Überarbeitung des Protokolls, um den wachsenden Bedrohungen durch Quantencomputing und KI zu begegnen.",
+        "pt-BR": "Em 2026, os desenvolvedores do Ethereum planejaram uma grande reformulação do protocolo para enfrentar as crescentes ameaças da computação quântica e da IA.",
+        "hi": "२०२६ में, एथेरियम के डेवलपर्स ने क्वांटम कंप्यूटिंग और एआई से बढ़ते खतरों का सामना करने के लिए प्रोटोकॉल के बड़े सुधार की योजना बनाई।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "publishedAt": "Wed, 23 Dec 2026 21:01:03 +0000"
+    },
+    {
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "summary": "Le Bitcoin a chuté en 2026 en raison des guerres, de la hausse des taux et des craintes liées aux menaces cryptographiques pilotées par l'IA, inquiétant les investisseurs.",
+      "summaries": {
+        "fr": "Le Bitcoin a chuté en 2026 en raison des guerres, de la hausse des taux et des craintes liées aux menaces cryptographiques pilotées par l'IA, inquiétant les investisseurs.",
+        "en": "Bitcoin declined in 2026 due to wars, rising interest rates, and AI-driven cryptography threats, unsettling investors.",
+        "es": "El Bitcoin cayó en 2026 por guerras, el aumento de tasas de interés y temores sobre amenazas criptográficas impulsadas por IA, alarmando a los inversores.",
+        "de": "Bitcoin fiel 2026 aufgrund von Kriegen, steigenden Zinsen und KI-gestützten Kryptographie-Bedrohungen, was Investoren verunsicherte.",
+        "pt-BR": "O Bitcoin caiu em 2026 devido a guerras, aumento das taxas de juros e ameaças criptográficas impulsionadas por IA, preocupando investidores.",
+        "hi": "२०२६ में युद्ध, बढ़ती ब्याज दरों और एआई-संचालित क्रिप्टोग्राफी खतरों के कारण बिटकॉइन में गिरावट आई, जिससे निवेशक चिंतित हो गए।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "publishedAt": "Wed, 23 Dec 2026 20:01:02 +0000"
     },
     {
       "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-      "summary": "Un échange d'actions tokenisées peut afficher un prix différent de celui en bourse, en raison du processus impliquant l'émetteur, le solveur et le portefeuille.",
+      "summary": "Un échange d'actions tokenisées peut afficher un prix différent de celui à l'écran en raison des mécanismes de conversion entre l'émetteur, le solveur et le portefeuille.",
       "summaries": {
-        "fr": "Un échange d'actions tokenisées peut afficher un prix différent de celui en bourse, en raison du processus impliquant l'émetteur, le solveur et le portefeuille.",
-        "en": "A tokenized stock swap may show a different price than the on-screen share price due to the process involving the issuer, solver, and wallet.",
-        "es": "El precio de un intercambio de acciones tokenizadas puede diferir del precio en pantalla debido al proceso que involucra al emisor, solucionador y billetera.",
-        "de": "Der Wechselkurs einer tokenisierten Aktie kann sich vom angezeigten Aktienkurs unterscheiden, da der Prozess Emittent, Solver und Wallet umfasst.",
-        "pt-BR": "A cotação de uma troca de ações tokenizadas pode diferir do preço exibido na tela devido ao processo envolvendo emissor, solucionador e carteira.",
-        "hi": "टोकनाइज्ड स्टॉक की अदला-बदली का मूल्य स्क्रीन पर दिखाए गए शेयर मूल्य से अलग हो सकता है, क्योंकि इसमें जारीकर्ता, समाधानकर्ता और वॉलेट की प्रक्रिया शामिल होती है।"
+        "fr": "Un échange d'actions tokenisées peut afficher un prix différent de celui à l'écran en raison des mécanismes de conversion entre l'émetteur, le solveur et le portefeuille.",
+        "en": "A tokenized stock swap may show a different price than the on-screen quote due to conversion mechanisms between the issuer, solver, and wallet.",
+        "es": "Un intercambio de acciones tokenizadas puede mostrar un precio distinto al de la pantalla debido a los mecanismos de conversión entre el emisor, el solucionador y la billetera.",
+        "de": "Ein Tausch tokenisierter Aktien kann einen anderen Preis als den Bildschirmkurs anzeigen, bedingt durch Umwandlungsmechanismen zwischen Emittent, Solver und Wallet.",
+        "pt-BR": "Uma troca de ações tokenizadas pode exibir um preço diferente do mostrado na tela devido aos mecanismos de conversão entre emissor, solucionador e carteira.",
+        "hi": "टोकनाइज़्ड स्टॉक की अदला-बदली स्क्रीन पर दिखने वाले मूल्य से अलग हो सकती है, क्योंकि इसमें जारीकर्ता, समाधानकर्ता और वॉलेट के बीच रूपांतरण प्रक्रिया शामिल होती है।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
@@ -93,63 +138,18 @@
     },
     {
       "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-      "summary": "Le prix du Zcash (ZEC) a fortement augmenté après des éloges sur sa cryptographie avancée, entraînant brièvement une hausse du reste du marché crypto.",
+      "summary": "Le cours du Zcash (ZEC) a fortement augmenté après qu'Anthropic ait qualifié son cryptage de 'le plus sophistiqué jamais créé', entraînant brièvement le reste du marché crypto.",
       "summaries": {
-        "fr": "Le prix du Zcash (ZEC) a fortement augmenté après des éloges sur sa cryptographie avancée, entraînant brièvement une hausse du reste du marché crypto.",
-        "en": "Zcash (ZEC) surged after receiving praise for its advanced cryptography, briefly lifting the broader crypto market.",
-        "es": "El precio de Zcash (ZEC) subió fuertemente tras elogios por su criptografía avanzada, impulsando brevemente al resto del mercado crypto.",
-        "de": "Der Preis von Zcash (ZEC) stieg stark an, nachdem es für seine fortschrittliche Kryptographie gelobt wurde, was kurzzeitig den restlichen Kryptomarkt mitzog.",
-        "pt-BR": "O preço do Zcash (ZEC) disparou após elogios à sua criptografia avançada, impulsionando brevemente o restante do mercado de cripto.",
-        "hi": "ज़ीकैश (ZEC) की उन्नत क्रिप्टोग्राफी की प्रशंसा के बाद इसकी कीमत में तेज़ी आई, जिससे कुछ समय के लिए बाकी क्रिप्टो बाज़ार भी ऊपर गया।"
+        "fr": "Le cours du Zcash (ZEC) a fortement augmenté après qu'Anthropic ait qualifié son cryptage de 'le plus sophistiqué jamais créé', entraînant brièvement le reste du marché crypto.",
+        "en": "Zcash (ZEC) surged after Anthropic called its encryption 'the most sophisticated ever,' briefly lifting the broader crypto market.",
+        "es": "El precio de Zcash (ZEC) se disparó después de que Anthropic calificara su cifrado como 'el más sofisticado jamás creado', impulsando brevemente al resto del mercado crypto.",
+        "de": "Der Zcash-Kurs (ZEC) stieg stark an, nachdem Anthropic seine Verschlüsselung als 'die fortschrittlichste aller Zeiten' bezeichnete und kurzzeitig den gesamten Kryptomarkt mitzog.",
+        "pt-BR": "O preço do Zcash (ZEC) disparou depois que a Anthropic chamou sua criptografia de 'a mais sofisticada já criada', impulsionando brevemente o restante do mercado de cripto.",
+        "hi": "एंथ्रोपिक द्वारा ज़कैश (ZEC) की एन्क्रिप्शन को 'अब तक की सबसे परिष्कृत' कहा जाने के बाद इसका मूल्य तेजी से बढ़ा, जिससे अस्थायी रूप से पूरे क्रिप्टो बाजार में उछाल आया।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
       "publishedAt": "Wed, 23 Dec 2026 13:16:26 +0000"
-    },
-    {
-      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-      "summary": "Une nouvelle plateforme appelée The Trenches, créée par Phantom, suit en direct les prix, lancements et flux financiers des memecoins sur Solana, Robinhood Chain et Arc.",
-      "summaries": {
-        "fr": "Une nouvelle plateforme appelée The Trenches, créée par Phantom, suit en direct les prix, lancements et flux financiers des memecoins sur Solana, Robinhood Chain et Arc.",
-        "en": "A new platform called The Trenches, created by Phantom, tracks live prices, launches, and financial flows of memecoins on Solana, Robinhood Chain, and Arc.",
-        "es": "Una nueva plataforma llamada The Trenches, creada por Phantom, rastrea en vivo los precios, lanzamientos y flujos financieros de los memecoins en Solana, Robinhood Chain y Arc.",
-        "de": "Eine neue Plattform namens The Trenches, erstellt von Phantom, verfolgt Live-Preise, Starts und Finanzströme von Memecoins auf Solana, Robinhood Chain und Arc.",
-        "pt-BR": "Uma nova plataforma chamada The Trenches, criada pela Phantom, acompanha em tempo real os preços, lançamentos e fluxos financeiros de memecoins nas redes Solana, Robinhood Chain e Arc.",
-        "hi": "फैंटम द्वारा बनाया गया एक नया प्लेटफॉर्म 'द ट्रेंचेस', सोलाना, रॉबिनहुड चेन और आर्क पर मीमकॉइन्स के लाइव प्राइस, लॉन्च और फंड्स के मूवमेंट को ट्रैक करता है।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-      "publishedAt": "Wed, 23 Dec 2026 12:40:51 +0000"
-    },
-    {
-      "title": "Emirati Royal Gives Away 49% Stake in Trump-Backed World Liberty Financial",
-      "summary": "Un membre de la famille royale émiratie cède 49 % de sa participation dans World Liberty Financial, soutenue par Trump, à un trust dirigé par un ancien sénateur démocrate, après des révélations sur des flux financiers liés à Trump.",
-      "summaries": {
-        "fr": "Un membre de la famille royale émiratie cède 49 % de sa participation dans World Liberty Financial, soutenue par Trump, à un trust dirigé par un ancien sénateur démocrate, après des révélations sur des flux financiers liés à Trump.",
-        "en": "An Emirati royal gives away a 49% stake in Trump-backed World Liberty Financial to a trust run by a former Democratic senator, following reports of $366 million flowing into Trump-linked wallets.",
-        "es": "Un miembro de la realeza emiratí cede el 49 % de su participación en World Liberty Financial, respaldada por Trump, a un fideicomiso dirigido por un exsenador demócrata, tras revelaciones sobre fondos vinculados a Trump.",
-        "de": "Ein Mitglied der emiratischen Königsfamilie überträgt 49 % seiner Anteile an der von Trump unterstützten World Liberty Financial an einen Trust, der von einem ehemaligen demokratischen Senator geführt wird, nachdem Geldflüsse in Trump-nahe Wallets bekannt wurden.",
-        "pt-BR": "Um membro da realeza dos Emirados Árabes cede 49% de sua participação na World Liberty Financial, apoiada por Trump, a um truste administrado por um ex-senador democrata, após revelações sobre fluxos financeiros ligados a Trump.",
-        "hi": "एक अमीराती शाही परिवार के सदस्य ने ट्रम्प समर्थित वर्ल्ड लिबर्टी फाइनेंशियल में अपनी 49% हिस्सेदारी एक पूर्व डेमोक्रेटिक सांसद द्वारा संचालित ट्रस्ट को सौंप दी, जिसके एक दिन बाद ट्रम्प से जुड़े वॉलेट में 366 मिलियन डॉलर के प्रवाह का खुलासा हुआ।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385626/emirati-royal-gives-away-49-stake-in-trump-backed-world-liberty-financial",
-      "publishedAt": "Wed, 23 Dec 2026 11:38:12 +0000"
-    },
-    {
-      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-      "summary": "Zcash et Bitcoin ont connu une hausse après qu'Anthropic a souligné les efforts de cryptographie post-quantique de Zcash, qualifiant sa technologie de 'peut-être la plus sophistiquée' utilisée.",
-      "summaries": {
-        "fr": "Zcash et Bitcoin ont connu une hausse après qu'Anthropic a souligné les efforts de cryptographie post-quantique de Zcash, qualifiant sa technologie de 'peut-être la plus sophistiquée' utilisée.",
-        "en": "Zcash and Bitcoin surged after Anthropic highlighted Zcash's post-quantum cryptography efforts, calling its technology 'perhaps the most sophisticated' in use.",
-        "es": "Zcash y Bitcoin subieron después de que Anthropic destacara los esfuerzos de criptografía post-cuántica de Zcash, calificando su tecnología como 'quizás la más sofisticada' en uso.",
-        "de": "Zcash und Bitcoin stiegen, nachdem Anthropic die Post-Quantum-Kryptographie-Bemühungen von Zcash hervorhob und deren Technologie als 'vielleicht die fortschrittlichste' bezeichnete.",
-        "pt-BR": "Zcash e Bitcoin tiveram alta após a Anthropic destacar os esforços de criptografia pós-quântica do Zcash, chamando sua tecnologia de 'talvez a mais sofisticada' em uso.",
-        "hi": "ज़ैकैश और बिटकॉइन में उछाल आया जब एंथ्रोपिक ने ज़ैकैश की पोस्ट-क्वांटम क्रिप्टोग्राफी प्रयासों को 'संभवतः सबसे परिष्कृत' तकनीक बताया।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-      "publishedAt": "Wed, 23 Dec 2026 10:43:50 +0000"
     }
   ]
 }
