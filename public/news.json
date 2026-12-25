@@ -1,5 +1,5 @@
 {
-  "generatedAt": "24/12/2026 14:44 UTC",
+  "generatedAt": "25/12/2026 14:37 UTC",
   "items": [
     {
       "title": "Here’s what happened in crypto today",
@@ -14,78 +14,108 @@
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 24 Dec 2026 13:25:01 +0000"
+      "publishedAt": "Fri, 25 Dec 2026 13:33:38 +0000"
     },
     {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "summary": "La plus grande banque russe, Sberbank, a lancé le trading de Bitcoin et d'Ether dans son application bancaire, après avoir reçu plus de 40 000 demandes de portefeuilles crypto depuis début décembre.",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "summary": "Coinbase confirme une faille exploitée le jour de Noël, précisant qu'aucun fonds utilisateur n'a été compromis malgré le vol de liquidités internes.",
       "summaries": {
-        "fr": "La plus grande banque russe, Sberbank, a lancé le trading de Bitcoin et d'Ether dans son application bancaire, après avoir reçu plus de 40 000 demandes de portefeuilles crypto depuis début décembre.",
-        "en": "Russia's largest bank, Sberbank, has launched Bitcoin and Ether trading in its banking app, following over 40,000 crypto wallet applications since early December.",
-        "es": "El banco más grande de Rusia, Sberbank, ha lanzado la negociación de Bitcoin y Ether en su aplicación bancaria, tras recibir más de 40.000 solicitudes de billeteras de criptomonedas desde principios de diciembre.",
-        "de": "Russlands größte Bank, Sberbank, hat den Handel mit Bitcoin und Ether in ihrer Banking-App eingeführt, nachdem seit Anfang Dezember über 40.000 Anträge auf Krypto-Wallets eingegangen sind.",
-        "pt-BR": "O maior banco da Rússia, Sberbank, lançou a negociação de Bitcoin e Ether em seu aplicativo bancário, após receber mais de 40.000 solicitações de carteiras de criptomoedas desde o início de dezembro.",
-        "hi": "रूस का सबसे बड़ा बैंक, स्बेरबैंक, ने अपने बैंकिंग ऐप में बिटकॉइन और एथर ट्रेडिंग शुरू की है, दिसंबर की शुरुआत से अब तक 40,000 से अधिक क्रिप्टो वॉलेट आवेदन प्राप्त होने के बाद।"
+        "fr": "Coinbase confirme une faille exploitée le jour de Noël, précisant qu'aucun fonds utilisateur n'a été compromis malgré le vol de liquidités internes.",
+        "en": "Coinbase confirmed an exploit on Christmas, stating that user funds remained safe despite internal corporate cash being stolen due to a deposit processing bug.",
+        "es": "Coinbase confirmó un exploit en Navidad, asegurando que los fondos de los usuarios están a salvo a pesar del robo de dinero corporativo interno debido a un error en el procesamiento de depósitos.",
+        "de": "Coinbase bestätigte einen Exploit an Weihnachten und erklärte, dass Kundengelder sicher seien, obwohl durch einen Fehler bei der Einzahlungsverarbeitung Firmengelder gestohlen wurden.",
+        "pt-BR": "A Coinbase confirmou uma exploração no Natal, afirmando que os fundos dos usuários estão seguros, apesar do roubo de dinheiro corporativo interno devido a um bug no processamento de depósitos.",
+        "hi": "कॉइनबेस ने क्रिसमस पर एक शोषण की पुष्टि की, यह कहते हुए कि उपयोगकर्ताओं के फंड सुरक्षित हैं, हालांकि जमा प्रसंस्करण में बग के कारण कंपनी के नकदी की चोरी हुई।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 24 Dec 2026 12:24:16 +0000"
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 25 Dec 2026 13:31:41 +0000"
     },
     {
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "summary": "Le Trésor américain finalise des règles pour la supervision étatique des stablecoins, permettant aux émetteurs agréés par les États de continuer à opérer pendant 12 mois pendant l'examen fédéral.",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "summary": "Bitcoin a atteint 50 000 $ pour la première fois en deux semaines, soutenu par un rallye de fin d'année, mais un possible 'death cross' en janvier pourrait indiquer une baisse.",
       "summaries": {
-        "fr": "Le Trésor américain finalise des règles pour la supervision étatique des stablecoins, permettant aux émetteurs agréés par les États de continuer à opérer pendant 12 mois pendant l'examen fédéral.",
-        "en": "The US Treasury finalizes rules for state oversight of stablecoins, allowing state-licensed issuers to operate for up to 12 months while federal regulators review state frameworks.",
-        "es": "El Tesoro de EE.UU. finaliza normas para la supervisión estatal de stablecoins, permitiendo a los emisores con licencia estatal operar hasta 12 meses mientras los reguladores federales revisan los marcos estatales.",
-        "de": "Das US-Finanzministerium schließt Regeln für die staatliche Aufsicht über Stablecoins ab und ermöglicht lizenzierten Emittenten, bis zu 12 Monate weiterzuarbeiten, während Bundesregulierer die staatlichen Rahmenwerke prüfen.",
-        "pt-BR": "O Tesouro dos EUA finaliza regras para supervisão estadual de stablecoins, permitindo que emissores licenciados pelos estados operem por até 12 meses enquanto reguladores federais revisam os frameworks estaduais.",
-        "hi": "अमेरिकी ट्रेजरी ने स्टेबलकॉइन्स की राज्य स्तरीय निगरानी के लिए नियमों को अंतिम रूप दिया है, जिससे राज्य लाइसेंस प्राप्त जारीकर्ता संघीय नियामकों द्वारा राज्य ढांचे की समीक्षा के दौरान 12 महीने तक काम कर सकते हैं।"
+        "fr": "Bitcoin a atteint 50 000 $ pour la première fois en deux semaines, soutenu par un rallye de fin d'année, mais un possible 'death cross' en janvier pourrait indiquer une baisse.",
+        "en": "Bitcoin reached $50,000 for the first time in two weeks amid a year-end rally, though a potential 'death cross' in January may signal further weakness.",
+        "es": "Bitcoin alcanzó los 50.000 $ por primera vez en dos semanas durante el rally de fin de año, pero un posible 'death cross' en enero podría indicar debilidad.",
+        "de": "Bitcoin erreichte erstmals seit zwei Wochen 50.000 $ im Rahmen einer Jahresendrallye, doch ein mögliches 'Death Cross' im Januar könnte auf weitere Schwäche hindeuten.",
+        "pt-BR": "Bitcoin atingiu US$ 50 mil pela primeira vez em duas semanas durante o rali de fim de ano, mas um possível 'death cross' em janeiro pode sinalizar fraqueza.",
+        "hi": "बिटकॉइन ने दो सप्ताह में पहली बार 50,000 डॉलर को छुआ, साल के अंत की रैली के दौरान, लेकिन जनवरी में संभावित 'डेथ क्रॉस' कमजोरी का संकेत दे सकता है।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 24 Dec 2026 10:56:22 +0000"
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 25 Dec 2026 09:42:25 +0000"
     },
     {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "summary": "Le Bitcoin et les actions asiatiques ont légèrement progressé après que les États-Unis et la Chine ont prolongé leur trêve commerciale de six mois, réduisant les craintes de nouvelles hausses de tarifs.",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "summary": "Les ETF Bitcoin américains ont enregistré 282 millions de dollars d'entrées nettes le 24 décembre, inversant les sorties de la semaine pour clôturer avec 7,6 millions de dollars de flux nets.",
       "summaries": {
-        "fr": "Le Bitcoin et les actions asiatiques ont légèrement progressé après que les États-Unis et la Chine ont prolongé leur trêve commerciale de six mois, réduisant les craintes de nouvelles hausses de tarifs.",
-        "en": "Bitcoin and Asian stocks rose slightly after the US and China extended their trade truce by six months, easing concerns over further tariff increases.",
-        "es": "El Bitcoin y las acciones asiáticas subieron levemente tras la extensión de la tregua comercial entre EE.UU. y China por seis meses, aliviando temores de nuevos aumentos arancelarios.",
-        "de": "Bitcoin und asiatische Aktien stiegen leicht, nachdem die USA und China ihren Handelswaffenstillstand um sechs Monate verlängert hatten, was die Befürchtungen weiterer Zollerhöhungen verringerte.",
-        "pt-BR": "O Bitcoin e as ações asiáticas subiram levemente após os EUA e a China estenderem sua trégua comercial por seis meses, aliviando temores de novos aumentos de tarifas.",
-        "hi": "अमेरिका और चीन के बीच व्यापार युद्ध में छह महीने की राहत के बाद बिटकॉइन और एशियाई शेयरों में मामूली वृद्धि हुई, जिससे नए टैरिफ बढ़ोतरी की चिंताएं कम हुईं।"
+        "fr": "Les ETF Bitcoin américains ont enregistré 282 millions de dollars d'entrées nettes le 24 décembre, inversant les sorties de la semaine pour clôturer avec 7,6 millions de dollars de flux nets.",
+        "en": "US Bitcoin ETFs saw $282 million in net inflows on Christmas Eve, reversing the week's outflows to end with $7.6 million in net flows.",
+        "es": "Los ETF de Bitcoin en EE.UU. registraron entradas netas de 282 millones de dólares en Nochebuena, revirtiendo las salidas de la semana para cerrar con 7,6 millones en flujos netos.",
+        "de": "US-Bitcoin-ETFs verzeichneten am Heiligabend Nettozuflüsse von 282 Millionen Dollar und kehrten die wöchentlichen Abflüsse um, um mit 7,6 Millionen Dollar Nettozuflüssen zu enden.",
+        "pt-BR": "ETFs de Bitcoin nos EUA registraram entradas líquidas de US$ 282 milhões na véspera de Natal, revertendo as saídas da semana e encerrando com US$ 7,6 milhões em fluxos líquidos.",
+        "hi": "अमेरिकी बिटकॉइन ईटीएफ ने क्रिसमस ईव पर 28.2 करोड़ डॉलर की शुद्ध आमद दर्ज की, जिससे सप्ताह के बहिर्वाह उलट गए और 76 लाख डॉलर का शुद्ध प्रवाह दर्ज हुआ।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 24 Dec 2026 09:08:08 +0000"
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 25 Dec 2026 08:44:07 +0000"
     },
     {
-      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
-      "summary": "Une enquête de la Banque de Corée révèle que plus de 70 % des banques et courtiers interrogés envisagent des transactions avec des stablecoins, et 40 % prévoient d'augmenter leurs investissements en actions dans les exchanges crypto.",
+      "title": "6 of the biggest crypto security questions this year",
+      "summary": "Plus de 9 milliards de dollars en cryptomonnaies ont été volés en 2026, soulevant des questions majeures sur la sécurité pour les détenteurs en 2027.",
       "summaries": {
-        "fr": "Une enquête de la Banque de Corée révèle que plus de 70 % des banques et courtiers interrogés envisagent des transactions avec des stablecoins, et 40 % prévoient d'augmenter leurs investissements en actions dans les exchanges crypto.",
-        "en": "A Bank of Korea survey found that over 70% of surveyed banks and brokers are considering stablecoin deals, with 40% planning to increase equity investments in crypto exchanges.",
-        "es": "Una encuesta del Banco de Corea reveló que más del 70% de los bancos y corredores encuestados consideran acuerdos con stablecoins, y el 40% planea aumentar sus inversiones en acciones de exchanges de cripto.",
-        "de": "Eine Umfrage der Bank of Korea ergab, dass über 70 % der befragten Banken und Broker Stablecoin-Geschäfte in Betracht ziehen und 40 % planen, ihre Eigenkapitalinvestitionen in Krypto-Börsen zu erhöhen.",
-        "pt-BR": "Uma pesquisa do Banco da Coreia revelou que mais de 70% dos bancos e corretoras pesquisados consideram acordos com stablecoins, e 40% planejam aumentar seus investimentos em ações de exchanges de cripto.",
-        "hi": "कोरिया बैंक के एक सर्वेक्षण में पाया गया कि सर्वेक्षण में शामिल 70% से अधिक बैंक और ब्रोकर स्टेबलकॉइन सौदों पर विचार कर रहे हैं, और 40% क्रिप्टो एक्सचेंजों में इक्विटी निवेश बढ़ाने की योजना बना रहे हैं।"
+        "fr": "Plus de 9 milliards de dollars en cryptomonnaies ont été volés en 2026, soulevant des questions majeures sur la sécurité pour les détenteurs en 2027.",
+        "en": "Over $9 billion in crypto was stolen in 2026, raising key security questions for holders heading into 2027.",
+        "es": "Más de 9 mil millones de dólares en criptomonedas fueron robados en 2026, generando preguntas clave sobre seguridad para los tenedores en 2027.",
+        "de": "Im Jahr 2026 wurden Kryptowährungen im Wert von über 9 Milliarden Dollar gestohlen, was wichtige Sicherheitsfragen für Anleger im Jahr 2027 aufwirft.",
+        "pt-BR": "Mais de 9 bilhões de dólares em criptomoedas foram roubados em 2026, levantando questões importantes sobre segurança para os detentores em 2027.",
+        "hi": "२०२६ में ९ अरब डॉलर से अधिक की क्रिप्टोकरेंसी चोरी हो गई, जिससे २०२७ में धारकों के लिए सुरक्षा संबंधी प्रमुख सवाल उठे।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Thu, 24 Dec 2026 04:27:05 +0000"
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Fri, 25 Dec 2026 01:49:00 +0000"
+    },
+    {
+      "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+      "summary": "En 2026, Dogecoin a été reconnu comme une matière première par les régulateurs et soutenu par une entreprise, mais sa valeur est restée inférieure à cinq cents.",
+      "summaries": {
+        "fr": "En 2026, Dogecoin a été reconnu comme une matière première par les régulateurs et soutenu par une entreprise, mais sa valeur est restée inférieure à cinq cents.",
+        "en": "In 2026, Dogecoin was classified as a commodity by regulators and backed by a company, yet it ended the year below five cents.",
+        "es": "En 2026, Dogecoin fue reconocido como un commodity por los reguladores y respaldado por una empresa, pero terminó el año por debajo de los cinco centavos.",
+        "de": "2026 wurde Dogecoin von Aufsichtsbehörden als Rohstoff eingestuft und von einem Unternehmen unterstützt, beendete das Jahr jedoch unter fünf Cent.",
+        "pt-BR": "Em 2026, o Dogecoin foi classificado como uma commodity por reguladores e apoiado por uma empresa, mas terminou o ano abaixo de cinco centavos.",
+        "hi": "२०२६ में, डॉजकॉइन को नियामकों द्वारा कमोडिटी के रूप में मान्यता दी गई और एक कंपनी द्वारा समर्थित किया गया, लेकिन इसका मूल्य पाँच सेंट से कम रहा।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "publishedAt": "Fri, 25 Dec 2026 14:01:03 +0000"
+    },
+    {
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "summary": "2026 a été marquée par des événements surprenants dans la crypto et la tech, incluant un scandale international, des agents IA développant des croyances religieuses et une distribution de 43 milliards de dollars en Bitcoin.",
+      "summaries": {
+        "fr": "2026 a été marquée par des événements surprenants dans la crypto et la tech, incluant un scandale international, des agents IA développant des croyances religieuses et une distribution de 43 milliards de dollars en Bitcoin.",
+        "en": "2026 saw surprising moments in crypto and tech, including an international scandal, AI agents developing religious beliefs, and a $43 billion Bitcoin giveaway.",
+        "es": "2026 estuvo lleno de momentos sorprendentes en cripto y tecnología, incluyendo un escándalo internacional, agentes de IA desarrollando creencias religiosas y una distribución de 43 mil millones de dólares en Bitcoin.",
+        "de": "2026 war geprägt von überraschenden Ereignissen in Krypto und Tech, darunter ein internationaler Skandal, KI-Agenten mit religiösen Überzeugungen und eine Verteilung von 43 Milliarden Dollar in Bitcoin.",
+        "pt-BR": "2026 foi marcado por momentos surpreendentes em cripto e tecnologia, incluindo um escândalo internacional, agentes de IA desenvolvendo crenças religiosas e uma distribuição de 43 bilhões de dólares em Bitcoin.",
+        "hi": "२०२६ में क्रिप्टो और टेक्नोलॉजी में कई चौंकाने वाले पल आए, जिनमें एक अंतरराष्ट्रीय घोटाला, एआई एजेंटों का धर्म अपनाना और ४३ अरब डॉलर के बिटकॉइन का वितरण शामिल था।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "publishedAt": "Thu, 24 Dec 2026 16:01:02 +0000"
     },
     {
       "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
       "summary": "Solana a déployé sa plus grande mise à jour historique et séduit Western Union, mais le SOL n'a pas échappé à la baisse du marché.",
       "summaries": {
         "fr": "Solana a déployé sa plus grande mise à jour historique et séduit Western Union, mais le SOL n'a pas échappé à la baisse du marché.",
-        "en": "Solana rolled out its largest upgrade ever and partnered with Western Union, yet SOL still faced the market downturn.",
-        "es": "Solana implementó su mayor actualización histórica y se asoció con Western Union, pero el SOL no evitó la caída del mercado.",
-        "de": "Solana führte das größte Upgrade seiner Geschichte durch und gewann Western Union als Partner, doch SOL blieb vom Marktrückgang nicht verschont.",
+        "en": "Solana rolled out its largest upgrade ever and partnered with Western Union, yet SOL couldn't avoid the market downturn.",
+        "es": "Solana implementó su mayor actualización histórica y se asoció con Western Union, pero SOL no evitó la caída del mercado.",
+        "de": "Solana führte das größte Upgrade seiner Geschichte durch und gewann Western Union als Partner, doch SOL entging dem Marktrückgang nicht.",
         "pt-BR": "Solana lançou sua maior atualização histórica e fechou parceria com a Western Union, mas o SOL não escapou da queda do mercado.",
-        "hi": "सोलाना ने अपना सबसे बड़ा अपग्रेड लॉन्च किया और वेस्टर्न यूनियन के साथ साझेदारी की, लेकिन SOL बाजार की गिरावट से बच नहीं सका।"
+        "hi": "सोलाना ने अपना सबसे बड़ा अपग्रेड लॉन्च किया और वेस्टर्न यूनियन के साथ साझेदारी की, लेकिन SOL बाजार के गिरावट से नहीं बच सका।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
@@ -97,59 +127,14 @@
       "summaries": {
         "fr": "En 2026, les développeurs d'Ethereum ont planifié une refonte majeure du protocole pour contrer les menaces croissantes de l'informatique quantique et de l'IA.",
         "en": "In 2026, Ethereum developers planned a major overhaul of the protocol to address growing threats from quantum computing and AI.",
-        "es": "En 2026, los desarrolladores de Ethereum planearon una remodelación importante del protocolo para enfrentar las crecientes amenazas de la computación cuántica y la IA.",
-        "de": "Im Jahr 2026 planten die Entwickler von Ethereum eine umfassende Überarbeitung des Protokolls, um den wachsenden Bedrohungen durch Quantencomputing und KI zu begegnen.",
+        "es": "En 2026, los desarrolladores de Ethereum planearon una revisión importante del protocolo para enfrentar las crecientes amenazas de la computación cuántica y la IA.",
+        "de": "2026 planten die Ethereum-Entwickler eine umfassende Überarbeitung des Protokolls, um den wachsenden Bedrohungen durch Quantencomputing und KI zu begegnen.",
         "pt-BR": "Em 2026, os desenvolvedores do Ethereum planejaram uma grande reformulação do protocolo para enfrentar as crescentes ameaças da computação quântica e da IA.",
-        "hi": "२०२६ में, एथेरियम के डेवलपर्स ने क्वांटम कंप्यूटिंग और एआई से बढ़ते खतरों का सामना करने के लिए प्रोटोकॉल के बड़े सुधार की योजना बनाई।"
+        "hi": "२०२६ में, एथेरियम के डेवलपर्स ने क्वांटम कंप्यूटिंग और एआई से बढ़ते खतरों का मुकाबला करने के लिए प्रोटोकॉल के बड़े सुधार की योजना बनाई।"
       },
       "source": "Decrypt",
       "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
       "publishedAt": "Wed, 23 Dec 2026 21:01:03 +0000"
-    },
-    {
-      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-      "summary": "Le Bitcoin a chuté en 2026 en raison des guerres, de la hausse des taux et des craintes liées aux menaces cryptographiques pilotées par l'IA, inquiétant les investisseurs.",
-      "summaries": {
-        "fr": "Le Bitcoin a chuté en 2026 en raison des guerres, de la hausse des taux et des craintes liées aux menaces cryptographiques pilotées par l'IA, inquiétant les investisseurs.",
-        "en": "Bitcoin declined in 2026 due to wars, rising interest rates, and AI-driven cryptography threats, unsettling investors.",
-        "es": "El Bitcoin cayó en 2026 por guerras, el aumento de tasas de interés y temores sobre amenazas criptográficas impulsadas por IA, alarmando a los inversores.",
-        "de": "Bitcoin fiel 2026 aufgrund von Kriegen, steigenden Zinsen und KI-gestützten Kryptographie-Bedrohungen, was Investoren verunsicherte.",
-        "pt-BR": "O Bitcoin caiu em 2026 devido a guerras, aumento das taxas de juros e ameaças criptográficas impulsionadas por IA, preocupando investidores.",
-        "hi": "२०२६ में युद्ध, बढ़ती ब्याज दरों और एआई-संचालित क्रिप्टोग्राफी खतरों के कारण बिटकॉइन में गिरावट आई, जिससे निवेशक चिंतित हो गए।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-      "publishedAt": "Wed, 23 Dec 2026 20:01:02 +0000"
-    },
-    {
-      "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-      "summary": "Un échange d'actions tokenisées peut afficher un prix différent de celui à l'écran en raison des mécanismes de conversion entre l'émetteur, le solveur et le portefeuille.",
-      "summaries": {
-        "fr": "Un échange d'actions tokenisées peut afficher un prix différent de celui à l'écran en raison des mécanismes de conversion entre l'émetteur, le solveur et le portefeuille.",
-        "en": "A tokenized stock swap may show a different price than the on-screen quote due to conversion mechanisms between the issuer, solver, and wallet.",
-        "es": "Un intercambio de acciones tokenizadas puede mostrar un precio distinto al de la pantalla debido a los mecanismos de conversión entre el emisor, el solucionador y la billetera.",
-        "de": "Ein Tausch tokenisierter Aktien kann einen anderen Preis als den Bildschirmkurs anzeigen, bedingt durch Umwandlungsmechanismen zwischen Emittent, Solver und Wallet.",
-        "pt-BR": "Uma troca de ações tokenizadas pode exibir um preço diferente do mostrado na tela devido aos mecanismos de conversão entre emissor, solucionador e carteira.",
-        "hi": "टोकनाइज़्ड स्टॉक की अदला-बदली स्क्रीन पर दिखने वाले मूल्य से अलग हो सकती है, क्योंकि इसमें जारीकर्ता, समाधानकर्ता और वॉलेट के बीच रूपांतरण प्रक्रिया शामिल होती है।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-      "publishedAt": "Wed, 23 Dec 2026 14:34:13 +0000"
-    },
-    {
-      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-      "summary": "Le cours du Zcash (ZEC) a fortement augmenté après qu'Anthropic ait qualifié son cryptage de 'le plus sophistiqué jamais créé', entraînant brièvement le reste du marché crypto.",
-      "summaries": {
-        "fr": "Le cours du Zcash (ZEC) a fortement augmenté après qu'Anthropic ait qualifié son cryptage de 'le plus sophistiqué jamais créé', entraînant brièvement le reste du marché crypto.",
-        "en": "Zcash (ZEC) surged after Anthropic called its encryption 'the most sophisticated ever,' briefly lifting the broader crypto market.",
-        "es": "El precio de Zcash (ZEC) se disparó después de que Anthropic calificara su cifrado como 'el más sofisticado jamás creado', impulsando brevemente al resto del mercado crypto.",
-        "de": "Der Zcash-Kurs (ZEC) stieg stark an, nachdem Anthropic seine Verschlüsselung als 'die fortschrittlichste aller Zeiten' bezeichnete und kurzzeitig den gesamten Kryptomarkt mitzog.",
-        "pt-BR": "O preço do Zcash (ZEC) disparou depois que a Anthropic chamou sua criptografia de 'a mais sofisticada já criada', impulsionando brevemente o restante do mercado de cripto.",
-        "hi": "एंथ्रोपिक द्वारा ज़कैश (ZEC) की एन्क्रिप्शन को 'अब तक की सबसे परिष्कृत' कहा जाने के बाद इसका मूल्य तेजी से बढ़ा, जिससे अस्थायी रूप से पूरे क्रिप्टो बाजार में उछाल आया।"
-      },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
-      "publishedAt": "Wed, 23 Dec 2026 13:16:26 +0000"
     }
   ]
 }
