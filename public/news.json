@@ -1,21 +1,6 @@
 {
-  "generatedAt": "30/12/2026 14:58 UTC",
+  "generatedAt": "31/12/2026 15:09 UTC",
   "items": [
-    {
-      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-      "summary": "Le cofondateur de Zcash vise à rendre les preuves de confidentialité résistantes aux ordinateurs quantiques dans les prochaines semaines via la mise à jour Hinoki.",
-      "summaries": {
-        "fr": "Le cofondateur de Zcash vise à rendre les preuves de confidentialité résistantes aux ordinateurs quantiques dans les prochaines semaines via la mise à jour Hinoki.",
-        "en": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks through the Hinoki upgrade.",
-        "es": "El cofundador de Zcash busca hacer resistentes a la computación cuántica las pruebas de privacidad en semanas con la actualización Hinoki.",
-        "de": "Der Mitbegründer von Zcash strebt an, die Datenschutzbeweise innerhalb weniger Wochen durch das Hinoki-Upgrade quantenresistent zu machen.",
-        "pt-BR": "O cofundador do Zcash pretende tornar as provas de privacidade resistentes a computadores quânticos em algumas semanas com a atualização Hinoki.",
-        "hi": "ज़ीकैश के सह-संस्थापक हिनोकी अपग्रेड के माध्यम से कुछ हफ्तों में गोपनीयता प्रमाणों को क्वांटम-प्रतिरोधी बनाने का लक्ष्य रख रहे हैं।"
-      },
-      "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 13:48:57 +0000"
-    },
     {
       "title": "Here’s what happened in crypto today",
       "summary": "Récapitulatif des tendances et événements quotidiens influençant le prix du Bitcoin, la blockchain, la DeFi, le Web3 et la régulation des cryptomonnaies.",
@@ -24,132 +9,147 @@
         "en": "Summary of daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3, and crypto regulation.",
         "es": "Resumen de las tendencias y eventos diarios que afectan el precio de Bitcoin, blockchain, DeFi, Web3 y la regulación de criptomonedas.",
         "de": "Zusammenfassung der täglichen Trends und Ereignisse, die den Bitcoin-Preis, Blockchain, DeFi, Web3 und die Krypto-Regulierung beeinflussen.",
-        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulamentação de criptomoedas.",
-        "hi": "क्रिप्टोकरेंसी में आज क्या हुआ: बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और नियमन पर प्रभाव डालने वाली दैनिक घटनाओं और रुझानों का सारांश।"
+        "pt-BR": "Resumo das tendências e eventos diários que impactam o preço do Bitcoin, blockchain, DeFi, Web3 e a regulação de criptomoedas.",
+        "hi": "आज के बिटकॉइन की कीमत, ब्लॉकचेन, डेफी, वेब3 और क्रिप्टो नियमन को प्रभावित करने वाली दैनिक प्रवृत्तियों और घटनाओं का सारांश।"
       },
       "source": "Cointelegraph.com News",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 13:20:30 +0000"
+      "publishedAt": "Thu, 31 Dec 2026 14:10:18 +0000"
     },
     {
-      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-      "summary": "Un juge américain a gelé les approbations de contrats perpétuels sur actions proposés par Coinbase et Kalshi, une décision que la CFTC prévoit de contester.",
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "summary": "Un analyste a retracé des fonds vers des portefeuilles liés à 19 incidents depuis septembre, les gains des attaques précédentes finançant les suivantes.",
       "summaries": {
-        "fr": "Un juge américain a gelé les approbations de contrats perpétuels sur actions proposés par Coinbase et Kalshi, une décision que la CFTC prévoit de contester.",
-        "en": "A US judge has frozen approvals for stock perpetual contracts on Coinbase and Kalshi, a ruling the CFTC plans to appeal.",
-        "es": "Un juez estadounidense ha congelado las aprobaciones de contratos perpetuos de acciones en Coinbase y Kalshi, una decisión que la CFTC planea apelar.",
-        "de": "Ein US-Richter hat die Genehmigungen für Aktien-Perpetual-Kontrakte auf Coinbase und Kalshi eingefroren, eine Entscheidung, gegen die die CFTC Berufung einlegen will.",
-        "pt-BR": "Um juiz dos EUA congelou as aprovações de contratos perpétuos de ações na Coinbase e Kalshi, decisão que a CFTC planeja recorrer.",
-        "hi": "एक अमेरिकी न्यायाधीश ने कॉइनबेस और कल्शी पर स्टॉक पर्पेचुअल कॉन्ट्रैक्ट्स की मंजूरी को रोक दिया है, एक फैसला जिस पर CFTC अपील करने की योजना बना रहा है।"
+        "fr": "Un analyste a retracé des fonds vers des portefeuilles liés à 19 incidents depuis septembre, les gains des attaques précédentes finançant les suivantes.",
+        "en": "An analyst traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits funding subsequent attacks.",
+        "es": "Un analista rastreó fondos a billeteras vinculadas a 19 incidentes desde septiembre, donde las ganancias de ataques previos financiaron los siguientes.",
+        "de": "Ein Analyst verfolgte Gelder zu Wallets, die mit 19 Vorfällen seit September in Verbindung stehen, wobei Erlöse aus früheren Angriffen Folgeangriffe finanzierten.",
+        "pt-BR": "Um analista rastreou fundos para carteiras ligadas a 19 incidentes desde setembro, com lucros de ataques anteriores financiando os subsequentes.",
+        "hi": "एक विश्लेषक ने सितंबर से 19 घटनाओं से जुड़े वॉलेट्स में धन का पता लगाया, जहां पिछले हमलों से मिली राशि अगले हमलों के लिए इस्तेमाल की गई।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 13:07:52 +0000"
+      "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 31 Dec 2026 12:40:29 +0000"
     },
     {
-      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "summary": "Le réseau Bitcoin affiche un taux de disponibilité proche de 100 % depuis son lancement, ses partisans estimant qu'il résisterait même à une apocalypse zombie.",
+      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+      "summary": "La Lettonie attire les entreprises polonaises cherchant des licences crypto en raison du blocage de MiCA en Pologne après trois vetos présidentiels.",
       "summaries": {
-        "fr": "Le réseau Bitcoin affiche un taux de disponibilité proche de 100 % depuis son lancement, ses partisans estimant qu'il résisterait même à une apocalypse zombie.",
-        "en": "The Bitcoin network has maintained near 100% uptime since its launch, with advocates claiming it would survive even a zombie apocalypse.",
-        "es": "La red de Bitcoin ha mantenido un tiempo de actividad cercano al 100 % desde su lanzamiento, y sus defensores afirman que sobreviviría incluso a un apocalipsis zombie.",
-        "de": "Das Bitcoin-Netzwerk hat seit seinem Start eine nahezu 100%ige Betriebszeit aufrechterhalten, und Befürworter behaupten, es würde sogar eine Zombie-Apokalypse überstehen.",
-        "pt-BR": "A rede Bitcoin mantém um tempo de atividade próximo a 100% desde seu lançamento, com defensores afirmando que sobreviveria até a um apocalipse zumbi.",
-        "hi": "बिटकॉइन नेटवर्क ने अपने लॉन्च के बाद से लगभग 100% अपटाइम बनाए रखा है, और इसके समर्थक दावा करते हैं कि यह ज़ोंबी सर्वनाश में भी जीवित रहेगा।"
+        "fr": "La Lettonie attire les entreprises polonaises cherchant des licences crypto en raison du blocage de MiCA en Pologne après trois vetos présidentiels.",
+        "en": "Latvia is attracting Polish firms seeking crypto licenses due to Poland's MiCA deadlock following three presidential vetoes.",
+        "es": "Letonia atrae a empresas polacas que buscan licencias de cripto debido al bloqueo de MiCA en Polonia tras tres vetos presidenciales.",
+        "de": "Lettland zieht polnische Unternehmen an, die Krypto-Lizenzen suchen, da Polen aufgrund von drei Präsidialvetos im MiCA-Stau feststeckt.",
+        "pt-BR": "A Letônia está atraindo empresas polonesas em busca de licenças de cripto devido ao impasse do MiCA na Polônia após três vetos presidenciais.",
+        "hi": "लातविया पोलिश कंपनियों को आकर्षित कर रहा है जो MiCA के अवरोध के कारण पोलैंड में क्रिप्टो लाइसेंस की तलाश में हैं, जहाँ तीन राष्ट्रपति वीटो लगाए गए हैं।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 13:03:00 +0000"
+      "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 31 Dec 2026 12:30:00 +0000"
     },
     {
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "summary": "Un dirigeant de Coinbase a analysé l'activité minière précoce de Bitcoin et identifié 20 800 BTC supplémentaires pouvant appartenir à Satoshi Nakamoto.",
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "summary": "Le nombre d'adresses actives Bitcoin a chuté de 11 % en une semaine, atteignant son plus bas niveau depuis 2019, malgré une hausse de 37 % des transactions quotidiennes.",
       "summaries": {
-        "fr": "Un dirigeant de Coinbase a analysé l'activité minière précoce de Bitcoin et identifié 20 800 BTC supplémentaires pouvant appartenir à Satoshi Nakamoto.",
-        "en": "A Coinbase executive analyzed Bitcoin's early mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-        "es": "Un ejecutivo de Coinbase analizó la actividad minera temprana de Bitcoin e identificó otros 20.800 BTC que podrían pertenecer a Satoshi Nakamoto.",
-        "de": "Ein Coinbase-Manager analysierte die frühe Mining-Aktivität von Bitcoin und identifizierte weitere 20.800 BTC, die möglicherweise Satoshi Nakamoto gehören.",
-        "pt-BR": "Um executivo da Coinbase analisou a atividade inicial de mineração do Bitcoin e identificou mais 20.800 BTC que podem pertencer a Satoshi Nakamoto.",
-        "hi": "कॉइनबेस के एक कार्यकारी ने बिटकॉइन की प्रारंभिक माइनिंग गतिविधि का विश्लेषण किया और 20,800 BTC को संभावित रूप से सातोशी नाकामोतो से जोड़ा।"
+        "fr": "Le nombre d'adresses actives Bitcoin a chuté de 11 % en une semaine, atteignant son plus bas niveau depuis 2019, malgré une hausse de 37 % des transactions quotidiennes.",
+        "en": "Bitcoin active addresses dropped 11% in a week to their lowest level since 2019, despite a 37% increase in daily transactions.",
+        "es": "Las direcciones activas de Bitcoin cayeron un 11 % en una semana, alcanzando su nivel más bajo desde 2019, a pesar de un aumento del 37 % en transacciones diarias.",
+        "de": "Die Anzahl der aktiven Bitcoin-Adressen sank innerhalb einer Woche um 11 % auf den niedrigsten Stand seit 2019, trotz eines Anstiegs der täglichen Transaktionen um 37 %.",
+        "pt-BR": "O número de endereços ativos do Bitcoin caiu 11% em uma semana, atingindo o nível mais baixo desde 2019, apesar de um aumento de 37% nas transações diárias.",
+        "hi": "एक सप्ताह में बिटकॉइन के सक्रिय पते 11% गिरकर 2019 के बाद से सबसे निचले स्तर पर पहुंच गए, जबकि दैनिक लेनदेन में 37% की वृद्धि हुई।"
       },
       "source": "Cointelegraph.com News",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "publishedAt": "Wed, 30 Dec 2026 11:44:23 +0000"
+      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 31 Dec 2026 10:25:50 +0000"
     },
     {
-      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-      "summary": "En 2026, Morgan Stanley, BlackRock et Bitwise ont lancé de nouveaux fonds crypto, tandis que les ETF Bitcoin au comptant devraient enregistrer leur première année de sorties nettes.",
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "summary": "Les ETF Bitcoin américains ont enregistré des entrées de 53 millions de dollars lors de l'avant-dernier jour de trading de 2026, mais affichent des sorties nettes de 7,34 milliards depuis le début de l'année.",
       "summaries": {
-        "fr": "En 2026, Morgan Stanley, BlackRock et Bitwise ont lancé de nouveaux fonds crypto, tandis que les ETF Bitcoin au comptant devraient enregistrer leur première année de sorties nettes.",
-        "en": "In 2026, Morgan Stanley, BlackRock, and Bitwise launched new crypto funds, while spot Bitcoin ETFs are set to post their first year of net outflows.",
-        "es": "En 2026, Morgan Stanley, BlackRock y Bitwise lanzaron nuevos fondos de cripto, mientras que los ETF de Bitcoin al contado registrarán su primer año de salidas netas.",
-        "de": "2026 starteten Morgan Stanley, BlackRock und Bitwise neue Krypto-Fonds, während Bitcoin-ETFs im Spotmarkt ihr erstes Jahr mit Nettoabflüssen verzeichnen dürften.",
-        "pt-BR": "Em 2026, Morgan Stanley, BlackRock e Bitwise lançaram novos fundos de cripto, enquanto os ETFs de Bitcoin à vista devem registrar o primeiro ano de saídas líquidas.",
-        "hi": "2026 में, मॉर्गन स्टैनली, ब्लैकरॉक और बिटवाइज़ ने नए क्रिप्टो फंड लॉन्च किए, जबकि स्पॉट बिटकॉइन ईटीएफ अपने पहले शुद्ध निकासी के वर्ष को दर्ज करने वाले हैं।"
+        "fr": "Les ETF Bitcoin américains ont enregistré des entrées de 53 millions de dollars lors de l'avant-dernier jour de trading de 2026, mais affichent des sorties nettes de 7,34 milliards depuis le début de l'année.",
+        "en": "US Bitcoin ETFs saw $53 million in inflows on the penultimate trading day of 2026, yet remain on track for $7.34 billion in net outflows for the year.",
+        "es": "Los ETF de Bitcoin en EE.UU. registraron entradas de 53 millones de dólares en el penúltimo día de negociación de 2026, pero acumulan salidas netas de 7.340 millones este año.",
+        "de": "US-Bitcoin-ETFs verzeichneten am vorletzten Handelstag 2026 Zuflüsse von 53 Millionen Dollar, weisen jedoch im Jahresverlauf Nettoabflüsse von 7,34 Milliarden Dollar auf.",
+        "pt-BR": "Os ETFs de Bitcoin nos EUA registraram entradas de 53 milhões de dólares no penúltimo dia de negociação de 2026, mas acumulam saídas líquidas de 7,34 bilhões no ano.",
+        "hi": "2026 के व्यापार के आखिरी से पहले के दिन अमेरिकी बिटकॉइन ईटीएफ में 53 मिलियन डॉलर की आमद हुई, लेकिन इस साल अब तक कुल 7.34 अरब डॉलर की निकासी दर्ज की गई है।"
       },
-      "source": "Decrypt",
-      "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-      "publishedAt": "Wed, 30 Dec 2026 11:01:03 +0000"
+      "source": "Cointelegraph.com News",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "publishedAt": "Thu, 31 Dec 2026 08:38:29 +0000"
     },
     {
-      "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
-      "summary": "Un pirate a préparé pendant 19 mois le vol de 87 millions de dollars sur Coinbase, selon des analystes, via 340 opérations tests et 54 comptes compromis.",
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "summary": "Des experts estiment qu'un projet de loi sur la structure du marché crypto pourrait être adopté sous un Congrès démocrate, mais devrait être entièrement retravaillé.",
       "summaries": {
-        "fr": "Un pirate a préparé pendant 19 mois le vol de 87 millions de dollars sur Coinbase, selon des analystes, via 340 opérations tests et 54 comptes compromis.",
-        "en": "A hacker spent 19 months preparing to steal $87 million from Coinbase, analysts say, using 340 test transactions and 54 compromised accounts.",
-        "es": "Un hacker preparó durante 19 meses el robo de 87 millones de dólares en Coinbase, según analistas, mediante 340 operaciones de prueba y 54 cuentas comprometidas.",
-        "de": "Ein Hacker bereitete 19 Monate lang den Diebstahl von 87 Millionen Dollar von Coinbase vor, sagen Analysten, mit 340 Testtransaktionen und 54 kompromittierten Konten.",
-        "pt-BR": "Um hacker preparou por 19 meses o roubo de US$ 87 milhões da Coinbase, segundo analistas, usando 340 transações de teste e 54 contas comprometidas.",
-        "hi": "विश्लेषकों के अनुसार, एक हैकर ने 19 महीने तक तैयारी करके कॉइनबेस से 87 मिलियन डॉलर की चोरी की, जिसमें 340 परीक्षण लेनदेन और 54 समझौता किए गए खाते शामिल थे।"
+        "fr": "Des experts estiment qu'un projet de loi sur la structure du marché crypto pourrait être adopté sous un Congrès démocrate, mais devrait être entièrement retravaillé.",
+        "en": "Experts believe a crypto market structure bill could pass under a Democrat-controlled Congress but would need to be completely reworked.",
+        "es": "Expertos creen que un proyecto de ley sobre la estructura del mercado de criptomonedas podría aprobarse bajo un Congreso controlado por demócratas, pero tendría que rehacerse por completo.",
+        "de": "Experten gehen davon aus, dass ein Gesetz zur Struktur des Kryptomarktes unter einem demokratisch kontrollierten Kongress verabschiedet werden könnte, aber komplett überarbeitet werden müsste.",
+        "pt-BR": "Especialistas acreditam que um projeto de lei sobre a estrutura do mercado de criptoativos poderia ser aprovado sob um Congresso controlado pelos democratas, mas precisaria ser totalmente refeito.",
+        "hi": "विशेषज्ञों का मानना है कि डेमोक्रेट्स के नियंत्रण वाले कांग्रेस के तहत क्रिप्टो बाजार संरचना विधेयक पारित हो सकता है, लेकिन इसे पूरी तरह से नए सिरे से तैयार करना होगा।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
-      "publishedAt": "Tue, 29 Dec 2026 21:36:03 +0000"
+      "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "publishedAt": "Thu, 31 Dec 2026 14:01:02 +0000"
     },
     {
-      "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-      "summary": "Google a confirmé qu'un pirate a volé du code de deux modèles d'IA Gemini pendant Noël, sans préciser si les poids permettant de les recréer ont aussi été dérobés.",
+      "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+      "summary": "Le responsable de l'IA chez Meta s'excuse après des propos divulgués qualifiant les humains de « stupides » et évoquant un remplacement par l'IA.",
       "summaries": {
-        "fr": "Google a confirmé qu'un pirate a volé du code de deux modèles d'IA Gemini pendant Noël, sans préciser si les poids permettant de les recréer ont aussi été dérobés.",
-        "en": "Google confirmed a hacker stole code from two Gemini AI models over Christmas, without disclosing whether the weights enabling independent recreation were also taken.",
-        "es": "Google confirmó que un hacker robó código de dos modelos de IA Gemini durante Navidad, sin aclarar si también se sustrajeron los pesos que permitirían recrearlos.",
-        "de": "Google bestätigte, dass ein Hacker über Weihnachten Code von zwei Gemini-KI-Modellen stahl, ohne offenzulegen, ob auch die Gewichte für eine unabhängige Replikation entwendet wurden.",
-        "pt-BR": "Google confirmou que um hacker roubou código de dois modelos de IA Gemini durante o Natal, sem revelar se os pesos que permitem recriá-los também foram obtidos.",
-        "hi": "गूगल ने पुष्टि की कि क्रिसमस के दौरान एक हैकर ने जेमिनी के दो एआई मॉडल्स का कोड चुरा लिया, लेकिन यह नहीं बताया कि क्या उन मॉडल्स को स्वतंत्र रूप से फिर से बनाने के लिए आवश्यक वेट्स भी चुराए गए।"
+        "fr": "Le responsable de l'IA chez Meta s'excuse après des propos divulgués qualifiant les humains de « stupides » et évoquant un remplacement par l'IA.",
+        "en": "Meta’s AI chief apologizes after leaked comments called humans 'so stupid' and predicted AI replacing entrepreneurs.",
+        "es": "El jefe de IA de Meta se disculpa tras filtrarse comentarios donde llamaba a los humanos 'tan estúpidos' y predecía su reemplazo por IA.",
+        "de": "Metas KI-Chef entschuldigt sich nach geleakten Äußerungen, in denen er Menschen als 'so dumm' bezeichnete und eine Zukunft durch KI vorhersagte.",
+        "pt-BR": "Chefe de IA da Meta pede desculpas após áudio vazado revelar comentários chamando humanos de 'tão estúpidos' e prevendo substituição por IA.",
+        "hi": "मेटा के एआई प्रमुख ने माफी मांगी जब लीक हुए ऑडियो में उन्होंने इंसानों को 'बहुत मूर्ख' कहा और उद्यमियों की जगह एआई लेने की भविष्यवाणी की।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-      "publishedAt": "Tue, 29 Dec 2026 20:34:57 +0000"
+      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+      "publishedAt": "Wed, 30 Dec 2026 20:56:52 +0000"
     },
     {
-      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
-      "summary": "Un juge a suspendu l'approbation par la CFTC de contrats perpétuels sur actions, estimant que l'agence a probablement outrepassé ses compétences et que ces produits relèvent probablement de la SEC.",
+      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+      "summary": "Un utilisateur anonyme de GitHub aurait potentiellement résolu un problème mathématique majeur, avec une possible implication de l'IA Claude d'Anthropic, selon des vérifications préliminaires.",
       "summaries": {
-        "fr": "Un juge a suspendu l'approbation par la CFTC de contrats perpétuels sur actions, estimant que l'agence a probablement outrepassé ses compétences et que ces produits relèvent probablement de la SEC.",
-        "en": "A judge stayed the CFTC's approval of perpetual single-stock futures, ruling the agency likely overstepped its authority and that the products are probably SEC-regulated security-based swaps.",
-        "es": "Un juez suspendió la aprobación de la CFTC de futuros perpetuos sobre acciones individuales, dictaminando que la agencia probablemente excedió su autoridad y que los productos son probablemente swaps basados en valores regulados por la SEC.",
-        "de": "Ein Richter hat die Genehmigung der CFTC für unbefristete Einzelaktien-Futures ausgesetzt und entschieden, dass die Behörde wahrscheinlich ihre Befugnisse überschritten hat und die Produkte wahrscheinlich SEC-regulierte wertpapierbasierte Swaps sind.",
-        "pt-BR": "Uma juíza suspendeu a aprovação da CFTC para futuros perpétuos de ações individuais, decidindo que a agência provavelmente excedeu sua autoridade e que os produtos provavelmente são swaps baseados em valores mobiliários regulados pela SEC.",
-        "hi": "एक न्यायाधीश ने CFTC की एकल-स्टॉक स्थायी वायदा अनुबंधों की मंजूरी को रोक दिया, यह निर्धारित करते हुए कि एजेंसी ने संभवतः अपनी सीमा का उल्लंघन किया है और ये उत्पाद संभवतः SEC द्वारा विनियमित सुरक्षा-आधारित स्वैप हैं।"
+        "fr": "Un utilisateur anonyme de GitHub aurait potentiellement résolu un problème mathématique majeur, avec une possible implication de l'IA Claude d'Anthropic, selon des vérifications préliminaires.",
+        "en": "An anonymous GitHub user may have solved a major math problem, with preliminary checks suggesting possible involvement of Anthropic’s Claude AI.",
+        "es": "Un usuario anónimo de GitHub podría haber resuelto un gran problema matemático, con verificaciones preliminares que sugieren la posible participación de la IA Claude de Anthropic.",
+        "de": "Ein anonymer GitHub-Nutzer könnte ein großes mathematisches Problem gelöst haben, wobei vorläufige Überprüfungen auf eine mögliche Beteiligung der KI Claude von Anthropic hindeuten.",
+        "pt-BR": "Um usuário anônimo do GitHub pode ter resolvido um grande problema matemático, com verificações preliminares sugerindo possível envolvimento da IA Claude da Anthropic.",
+        "hi": "गिटहब का एक अनाम उपयोगकर्ता संभवतः एक बड़े गणितीय समस्या का समाधान कर चुका है, प्रारंभिक जाँच में एंथ्रोपिक के क्लॉड एआई की संभावित भागीदारी का संकेत मिला है।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase",
-      "publishedAt": "Tue, 29 Dec 2026 20:08:10 +0000"
+      "url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "publishedAt": "Wed, 30 Dec 2026 18:46:04 +0000"
     },
     {
-      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-      "summary": "Le Kazakhstan lance un programme de « minage stratégique » où les investisseurs cèdent 10 % des bitcoins minés à l'État pour constituer une réserve nationale.",
+      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "summary": "SpaceX a restreint l'accès à l'IA Claude pour ses employés après des plaintes d'Anthropic concernant son utilisation, affectant aussi brièvement les équipes de Tesla.",
       "summaries": {
-        "fr": "Le Kazakhstan lance un programme de « minage stratégique » où les investisseurs cèdent 10 % des bitcoins minés à l'État pour constituer une réserve nationale.",
-        "en": "Kazakhstan introduces a 'strategic mining' program where investors hand over 10% of mined Bitcoin to the state to build a national crypto reserve.",
-        "es": "Kazajistán implementa un programa de 'minería estratégica' donde los inversores entregan el 10% del Bitcoin minado al Estado para crear una reserva nacional.",
-        "de": "Kasachstan führt ein 'strategisches Mining'-Programm ein, bei dem Investoren 10 % des geschürften Bitcoins an den Staat abgeben, um eine nationale Kryptowährungsreserve aufzubauen.",
-        "pt-BR": "O Cazaquistão lança um programa de 'mineração estratégica' onde investidores entregam 10% do Bitcoin minerado ao Estado para formar uma reserva nacional.",
-        "hi": "कज़ाखस्तान ने एक 'रणनीतिक माइनिंग' कार्यक्रम शुरू किया है जिसमें निवेशक खनन किए गए बिटकॉइन का 10% राज्य को देते हैं ताकि राष्ट्रीय क्रिप्टो रिज़र्व बनाया जा सके।"
+        "fr": "SpaceX a restreint l'accès à l'IA Claude pour ses employés après des plaintes d'Anthropic concernant son utilisation, affectant aussi brièvement les équipes de Tesla.",
+        "en": "SpaceX restricted employee access to Claude AI after Anthropic complained about its usage, briefly impacting Tesla teams as well.",
+        "es": "SpaceX restringió el acceso de los empleados a la IA Claude tras las quejas de Anthropic por su uso, afectando brevemente también a los equipos de Tesla.",
+        "de": "SpaceX schränkte den Zugang der Mitarbeiter zu Claude AI ein, nachdem Anthropic sich über die Nutzung beschwert hatte, was auch kurzzeitig Tesla-Teams betraf.",
+        "pt-BR": "A SpaceX restringiu o acesso dos funcionários à IA Claude após reclamações da Anthropic sobre seu uso, afetando brevemente também as equipes da Tesla.",
+        "hi": "एंथ्रोपिक की शिकायत के बाद स्पेसएक्स ने कर्मचारियों के क्लॉड एआई के उपयोग पर रोक लगा दी, जिससे टेस्ला की टीमों पर भी कुछ समय के लिए असर पड़ा।"
       },
       "source": "Decrypt",
-      "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-      "publishedAt": "Tue, 29 Dec 2026 19:16:03 +0000"
+      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "publishedAt": "Wed, 30 Dec 2026 17:46:32 +0000"
+    },
+    {
+      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "summary": "21Shares va fermer ses ETF sur Dogecoin, Ethereum et Solana début février en raison d'une demande insuffisante, moins d'un an après leur lancement.",
+      "summaries": {
+        "fr": "21Shares va fermer ses ETF sur Dogecoin, Ethereum et Solana début février en raison d'une demande insuffisante, moins d'un an après leur lancement.",
+        "en": "21Shares will close its Dogecoin, Ethereum, and Solana ETFs in early February due to low demand, less than a year after their launch.",
+        "es": "21Shares cerrará sus ETF de Dogecoin, Ethereum y Solana a principios de febrero por baja demanda, menos de un año después de su lanzamiento.",
+        "de": "21Shares wird seine Dogecoin-, Ethereum- und Solana-ETFs Anfang Februar aufgrund geringer Nachfrage schließen, weniger als ein Jahr nach deren Einführung.",
+        "pt-BR": "21Shares encerrará seus ETFs de Dogecoin, Ethereum e Solana no início de fevereiro devido à baixa demanda, menos de um ano após o lançamento.",
+        "hi": "21शेयर्स फरवरी की शुरुआत में डॉगकॉइन, एथेरियम और सोलाना के अपने ईटीएफ को बंद करेगा, कम मांग के कारण लॉन्च के एक साल से भी कम समय में।"
+      },
+      "source": "Decrypt",
+      "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "publishedAt": "Wed, 30 Dec 2026 17:01:02 +0000"
     }
   ]
 }
